@@ -26,3 +26,10 @@
 - [향을 살피는 평가자](https://commons.wikimedia.org/wiki/File:Fancy_a_cupper.jpg) · DFID - UK Department for International Development · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
 - [그라인더와 원두](https://commons.wikimedia.org/wiki/File:Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg) · massage-techniques · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
 - 카페 조감도 · 커피교육 9차시용 생성 이미지
+
+## 1차시 v17
+
+- 볶은 원두는 위의 freestock.ca 사진을 공동 사용한다.
+- [빨갛게 익은 커피 열매](https://commons.wikimedia.org/wiki/File:Coffee_Ripe_Berries_Red.jpg) · Jyppe Quidores · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · WebP 변환
+- [오스만 이스탄불의 커피하우스 내부](https://commons.wikimedia.org/wiki/File:Depiction_of_an_Ottoman_Coffeehouse.jpg) · Antoine Ignace Melling · 앙투안 이냐스 멜링, 1819년 출간 기록화 · Wikimedia Commons, 퍼블릭 도메인 · WebP 변환
+- 나머지 1차시 이미지는 수업용 생성 자료다. 개별 출처는 image_catalog.json에 기록했다.

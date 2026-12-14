@@ -38,7 +38,8 @@
     "alt": "볶은 원두",
     "path": "assets/coffee/beans/roast.webp",
     "used": [
-      "09"
+      "09",
+      "01"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -497,5 +498,246 @@
       941
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "goat": {
+    "path": "assets/coffee/culture/goat.webp",
+    "alt": "활발하게 뛰어다니는 염소들",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 칼디 전설의 시각적 재현(실제 역사 기록 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "cafe": {
+    "path": "assets/coffee/culture/cafe.webp",
+    "alt": "현대 카페의 내부",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 사진풍 이미지(실제 촬영 사진 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "ottoman": {
+    "path": "assets/coffee/culture/ottoman.webp",
+    "alt": "오스만 이스탄불의 커피하우스 내부",
+    "license": "앙투안 이냐스 멜링, 1819년 출간 기록화 · Wikimedia Commons, 퍼블릭 도메인",
+    "author": "Antoine Ignace Melling",
+    "source": "https://commons.wikimedia.org/wiki/File:Depiction_of_an_Ottoman_Coffeehouse.jpg",
+    "used": [
+      "01"
+    ]
+  },
+  "monk": {
+    "path": "assets/coffee/culture/monk.webp",
+    "alt": "수도사와 열매",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 칼디 전설의 시각적 재현(실제 역사 기록 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "palace": {
+    "path": "assets/coffee/culture/palace.webp",
+    "alt": "고종과 궁중 커피를 표현한 장면",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 역사 재현(실제 기록물 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "kaldiClose": {
+    "path": "assets/coffee/culture/kaldiClose.webp",
+    "alt": "열매를 살펴보는 칼디",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 칼디 전설의 시각적 재현(실제 역사 기록 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "barista": {
+    "path": "assets/coffee/culture/barista.webp",
+    "alt": "커피를 준비하는 바리스타",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 사진풍 이미지(실제 촬영 사진 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "ethiopia": {
+    "path": "assets/coffee/culture/ethiopia.webp",
+    "alt": "에티오피아 고원 커피 재배 풍경",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 지역 특징을 표현한 사진풍 재현, 실제 특정 농장 사진 아님",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "latte": {
+    "path": "assets/coffee/culture/latte.webp",
+    "alt": "카페라떼",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 사진풍 이미지(실제 촬영 사진 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "mix": {
+    "path": "assets/coffee/culture/mix.webp",
+    "alt": "커피믹스",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 사진풍 이미지(실제 촬영 사진 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "cat": {
+    "path": "assets/coffee/culture/cat.webp",
+    "alt": "고양이",
+    "license": "OpenAI 생성 사진풍 이미지 · 2026-12-09 · 2×2 원본에서 개별 패널 분리, 실제 촬영 사진 아님",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "cup": {
+    "path": "assets/coffee/culture/cup.webp",
+    "alt": "아메리카노",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 사진풍 이미지(실제 촬영 사진 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "europe": {
+    "path": "assets/coffee/culture/europe.webp",
+    "alt": "초기 유럽 커피하우스",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 역사 재현(실제 기록물 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "water": {
+    "path": "assets/coffee/culture/water.webp",
+    "alt": "물",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 사진풍 이미지(실제 촬영 사진 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "ship": {
+    "path": "assets/coffee/culture/ship.webp",
+    "alt": "옛 모카항 커피 무역 풍경",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 역사 재현(실제 기록물 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "herder": {
+    "path": "assets/coffee/culture/herder.webp",
+    "alt": "목동 칼디와 염소",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 칼디 전설의 시각적 재현(실제 역사 기록 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "cow": {
+    "path": "assets/coffee/culture/cow.webp",
+    "alt": "소",
+    "license": "OpenAI 생성 사진풍 이미지 · 2026-12-09 · 2×2 원본에서 개별 패널 분리, 실제 촬영 사진 아님",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "dabang": {
+    "path": "assets/coffee/culture/dabang.webp",
+    "alt": "옛 한국 다방의 내부",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 역사 재현(실제 기록물 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "goatAnimal": {
+    "path": "assets/coffee/culture/goatAnimal.webp",
+    "alt": "염소",
+    "license": "OpenAI 생성 사진풍 이미지 · 2026-12-09 · 2×2 원본에서 개별 패널 분리, 실제 촬영 사진 아님",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "yemen": {
+    "path": "assets/coffee/culture/yemen.webp",
+    "alt": "예멘 산지의 계단식 커피 농장",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 지역 특징을 표현한 사진풍 재현, 실제 특정 농장 사진 아님",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "awake": {
+    "path": "assets/coffee/culture/awake.webp",
+    "alt": "블랙커피",
+    "license": "OpenAI 이미지 생성 · 2026-12-09 · 교육용 사진풍 이미지(실제 촬영 사진 아님)",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "horse": {
+    "path": "assets/coffee/culture/horse.webp",
+    "alt": "말",
+    "license": "OpenAI 생성 사진풍 이미지 · 2026-12-09 · 2×2 원본에서 개별 패널 분리, 실제 촬영 사진 아님",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v14 수록 이미지",
+    "used": [
+      "01"
+    ]
+  },
+  "new": {
+    "path": "assets/coffee/culture/new.webp",
+    "alt": "커피 열매에 다가간 염소",
+    "license": "교육용 전설 재현",
+    "author": "OpenAI 이미지 생성",
+    "source": "1차시 v15 표지",
+    "used": [
+      "01"
+    ]
+  },
+  "cherry": {
+    "path": "assets/coffee/culture/cherry.webp",
+    "alt": "빨갛게 익은 커피 열매",
+    "license": "CC BY-SA 4.0",
+    "author": "Jyppe Quidores",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Ripe_Berries_Red.jpg",
+    "used": [
+      "01"
+    ],
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
 }
