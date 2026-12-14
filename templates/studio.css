@@ -69,3 +69,8 @@
 .studio .st-slip strong{text-wrap:balance}
 .studio .st-panel strong{line-height:1.46}
 .studio .st-opt:active:not(:disabled){transform:none}
+
+.st-compare{display:flex;gap:15px;min-height:0;flex:1}
+.st-compare figure{flex:1;min-width:0;display:flex;flex-direction:column;gap:12px;justify-content:center;text-align:center}
+.st-compare figure img{height:165px;flex:none}
+.st-compare figcaption{font-size:27px;font-weight:bold}

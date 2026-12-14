@@ -1,4 +1,4 @@
-function halt(){playing.forEach(x=>x.cancel());playing=[];all('.ghost',$('book')).forEach(x=>x.remove())}
+function halt(){playing.forEach(x=>x.cancel());playing=[];all('.ghost,.lab-ghost',$('book')).forEach(x=>x.remove())}
 function animate(el,frames,ms=380,delay=0,pseudoElement=null){
  if(!enabled||!el)return;
  let a=el.animate(frames,{pseudoElement,duration:ms,delay,easing:'cubic-bezier(.25,.72,.25,1)',fill:'backwards'});playing.push(a);return a

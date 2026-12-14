@@ -110,7 +110,13 @@ function studioTickets(p,row){
  const slip=el('div','','st-slip',row)
  el('b',(demo?'시범　':'')+p.badge+'　'+(n+1)+' / '+p.tasks.length,'',slip)
  el('strong',q.text,'',slip)
- if(q.result&&ok)image(q.result,slip)
+ if(q.compare&&ok){
+  const compare=el('div','','st-compare',slip)
+  p.images.forEach((id,j)=>{
+   const figure=el('figure','','',compare)
+   image(id,figure);el('figcaption',q.compare[j],'',figure)
+  })
+ }else if(q.result&&ok)image(q.result,slip)
  else if(p.image)image(p.image,slip)
  const list=el('div','','st-list',row)
  if(q.photos)list.classList.add('st-pics')

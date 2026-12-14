@@ -992,5 +992,605 @@
     "used": [
       "02"
     ]
+  },
+  "menu3_roast": {
+    "title": "Roasted Coffee Beans Texture.jpg",
+    "author": "freestock.ca",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Coffee_Beans_Texture.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1760,
+      1173
+    ],
+    "originalSize": [
+      1800,
+      1200
+    ],
+    "imageType": "photo",
+    "alt": "볶은 원두",
+    "path": "assets/coffee/beans/roast.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "menu3_cafe": {
+    "title": "Busy people at a coffee shop (Unsplash).jpg",
+    "author": "Tim Gouw punttim",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Busy_people_at_a_coffee_shop_(Unsplash).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      1176
+    ],
+    "originalSize": [
+      2912,
+      1945
+    ],
+    "imageType": "photo",
+    "alt": "카페 바깥에서 바라본 실내",
+    "path": "assets/coffee/culture/l02-cafe.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "menu3_latte": {
+    "title": "Cappuccino (26857296790).jpg",
+    "author": "cotterillmike",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_(26857296790).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1304,
+      1440
+    ],
+    "originalSize": [
+      1820,
+      2010
+    ],
+    "imageType": "photo",
+    "alt": "풍성한 우유 거품이 보이는 카푸치노",
+    "path": "assets/coffee/culture/l02-latte.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "menu3_cup": {
+    "title": "A small cup of coffee.JPG",
+    "author": "Julius Schorzman",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "size": [
+      1600,
+      1200
+    ],
+    "originalSize": [
+      1600,
+      1200
+    ],
+    "imageType": "photo",
+    "alt": "블랙커피",
+    "path": "assets/coffee/culture/l02-cup.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "ch": {
+    "title": "Coffee_arabica_cherry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_arabica_cherry.jpg",
+    "author": "Roger Burger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3968,
+      2976
+    ],
+    "alt": "빨갛게 익은 커피 열매",
+    "path": "assets/coffee/culture/menu-ch.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "Es0": {
+    "title": "Espresso_BW_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_BW_1.jpg",
+    "author": "Berthold Werner",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "size": [
+      2200,
+      1473
+    ],
+    "originalSize": [
+      3872,
+      2592
+    ],
+    "alt": "작은 잔에 담긴 에스프레소",
+    "path": "assets/coffee/culture/menu-Es0.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "am": {
+    "title": "Caffè_americano_in_the_Philippines.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Caff%C3%A8_americano_in_the_Philippines.jpg",
+    "author": "Ramon FVelasquez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      4608,
+      3456
+    ],
+    "alt": "아메리카노",
+    "path": "assets/coffee/culture/menu-am.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "La5": {
+    "title": "2019-03-17_Caffè_latte.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-03-17_Caff%C3%A8_latte.jpg",
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      4032,
+      3024
+    ],
+    "alt": "얇은 우유 거품을 올린 카페라테",
+    "path": "assets/coffee/culture/menu-La5.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "counter": {
+    "title": "Two men at coffee shop counter (Unsplash).jpg",
+    "author": "Jazmin Quaynor jazminantoinette",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_men_at_coffee_shop_counter_(Unsplash).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      989
+    ],
+    "originalSize": [
+      5184,
+      2912
+    ],
+    "imageType": "photo",
+    "alt": "카페 카운터에서 주문하는 손님",
+    "path": "assets/coffee/culture/l02-counter.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "talk": {
+    "title": "Chatting in a coffee shop (Unsplash).jpg",
+    "author": "Nick Hillier nhillier",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chatting_in_a_coffee_shop_(Unsplash).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      1252
+    ],
+    "originalSize": [
+      5345,
+      3803
+    ],
+    "imageType": "photo",
+    "alt": "카페에서 이야기를 나누는 사람들",
+    "path": "assets/coffee/culture/l02-talk.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "ex": {
+    "title": "Café_coule.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_coule.jpg",
+    "author": "Galletta",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      1300,
+      1450
+    ],
+    "originalSize": [
+      1300,
+      1450
+    ],
+    "alt": "에스프레소가 잔으로 내려오는 모습",
+    "path": "assets/coffee/culture/menu-ex.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "art": {
+    "title": "Latte_art.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Latte_art.jpg",
+    "author": "Mortefot from Flickr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "size": [
+      1004,
+      723
+    ],
+    "originalSize": [
+      1004,
+      723
+    ],
+    "alt": "잔 위에 나뭇잎 모양을 그린 라테아트",
+    "path": "assets/coffee/culture/menu-art.webp",
+    "changes": "수업용 WebP 변환"
+  },
+  "tree4_a0": {
+    "title": "Coffee_Flowers.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Flowers.JPG",
+    "author": "Marcelo Corrêa",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      2048,
+      1536
+    ],
+    "originalSize": [
+      2048,
+      1536
+    ],
+    "alt": "잎 사이에 핀 흰 커피꽃",
+    "path": "assets/coffee/beans/tree4_a0.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_f80": {
+    "title": "Coffee_cherry_cross_section.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_cherry_cross_section.JPG",
+    "author": "Michael.C.Wright",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1280,
+      984
+    ],
+    "originalSize": [
+      1280,
+      984
+    ],
+    "alt": "손가락 위에 놓인 커피 열매 단면",
+    "path": "assets/coffee/beans/tree4_f80.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_a7": {
+    "title": "Green_arabica_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_arabica_coffee_beans.jpg",
+    "author": "Roger Burger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1425,
+      1900
+    ],
+    "originalSize": [
+      2976,
+      3968
+    ],
+    "alt": "볶기 전 아라비카 생두",
+    "path": "assets/coffee/beans/tree4_a7.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_b35": {
+    "title": "Coffee_tree_in_Hacienda_Guayabal,_Colombia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_tree_in_Hacienda_Guayabal%2C_Colombia.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "콜롬비아 농장의 커피나무",
+    "path": "assets/coffee/beans/tree4_b35.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_Es0": {
+    "title": "Espresso_BW_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_BW_1.jpg",
+    "author": "Berthold Werner",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "size": [
+      2200,
+      1473
+    ],
+    "originalSize": [
+      3872,
+      2592
+    ],
+    "alt": "작은 잔에 담긴 에스프레소",
+    "path": "assets/coffee/culture/menu-Es0.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_La5": {
+    "title": "2019-03-17_Caffè_latte.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-03-17_Caff%C3%A8_latte.jpg",
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      4032,
+      3024
+    ],
+    "alt": "얇은 우유 거품을 올린 카페라테",
+    "path": "assets/coffee/culture/menu-La5.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_ch": {
+    "title": "Coffee_arabica_cherry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_arabica_cherry.jpg",
+    "author": "Roger Burger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3968,
+      2976
+    ],
+    "alt": "빨갛게 익은 커피 열매",
+    "path": "assets/coffee/culture/menu-ch.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_nut": {
+    "title": "Peanuts_(Arachis_hypogaea)_-_in_shell,_shell_cracked_open,_shelled,_peeled.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Peanuts_%28Arachis_hypogaea%29_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_peeled.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "껍질과 알맹이가 보이는 땅콩",
+    "path": "assets/coffee/beans/tree4_nut.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_a12": {
+    "title": "Peas_in_pods_-_Studio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Peas_in_pods_-_Studio.jpg",
+    "author": "Bill Ebbesen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      2200,
+      1899
+    ],
+    "originalSize": [
+      3011,
+      2599
+    ],
+    "alt": "꼬투리 속 완두",
+    "path": "assets/coffee/beans/tree4_a12.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_wheat": {
+    "title": "Dried_wheat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dried_wheat.jpg",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1280,
+      1292
+    ],
+    "originalSize": [
+      1280,
+      1292
+    ],
+    "alt": "밀 이삭",
+    "path": "assets/coffee/beans/tree4_wheat.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_b31": {
+    "title": "Coffee_arabica_plant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_arabica_plant.jpg",
+    "author": "Ashokkumar para",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1425,
+      1900
+    ],
+    "originalSize": [
+      1920,
+      2560
+    ],
+    "alt": "가지에 달린 초록색 어린 열매",
+    "path": "assets/coffee/beans/tree4_b31.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_f74": {
+    "title": "Coffee_cherries_of_varying_ripeness,_on_a_tree_in_Colombia_(by_Brian_Smith).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg",
+    "author": "Brian Smith / USFWS",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "size": [
+      1920,
+      1440
+    ],
+    "originalSize": [
+      1920,
+      1440
+    ],
+    "alt": "콜롬비아 커피나무의 여러 색 열매",
+    "path": "assets/coffee/beans/tree4_f74.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_f79": {
+    "title": "Coffee_cherries.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_cherries.jpg",
+    "author": "Scot Nelson",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1280,
+      1707
+    ],
+    "originalSize": [
+      1280,
+      1707
+    ],
+    "alt": "붉게 익은 열매가 많은 가지",
+    "path": "assets/coffee/beans/tree4_f79.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_a5": {
+    "title": "Open_coffee_cherry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Open_coffee_cherry.jpg",
+    "author": "Roger Burger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3968,
+      2976
+    ],
+    "alt": "붉은 껍질을 벌려 꺼낸 씨",
+    "path": "assets/coffee/beans/tree4_a5.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_pack39": {
+    "title": "Supermarket_Coffee_Bags.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Supermarket_Coffee_Bags.jpg",
+    "author": "Jmcronald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1600,
+      1143
+    ],
+    "originalSize": [
+      1600,
+      1143
+    ],
+    "alt": "진열된 여러 종류의 커피 봉투",
+    "path": "assets/coffee/beans/tree4_pack39.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_rob1": {
+    "title": "Coffea_canephora_berries.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffea_canephora_berries.JPG",
+    "author": "Ksd5",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3264,
+      2448
+    ],
+    "alt": "카네포라종 커피나무의 초록 열매",
+    "path": "assets/coffee/beans/tree4_rob1.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_b16": {
+    "title": "Coffee_Berries.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Berries.jpg",
+    "author": "Jonathan Wilkins",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "농장에 열린 커피 체리",
+    "path": "assets/coffee/beans/tree4_b16.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
+  },
+  "tree4_e51": {
+    "title": "The_start_of_your_morning_coffee_(5984450578).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_start_of_your_morning_coffee_%285984450578%29.jpg",
+    "author": "DFID - UK Department for International Development",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3888,
+      2592
+    ],
+    "alt": "에티오피아에서 열매를 따는 모습",
+    "path": "assets/coffee/beans/tree4_e51.webp",
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "04"
+    ]
   }
 }

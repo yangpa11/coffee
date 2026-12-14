@@ -1,0 +1,37 @@
+#page.cover .picture img{object-position:65% center}
+#page.cover h1{font-size:93px;line-height:1.38}
+#page.cover .words{width:750px}
+#page .tile img{height:410px}
+#page .tile p{font-size:31px}
+#page[data-stop^=L04-29] .tiles{display:grid;grid-template-columns:1fr 1fr;gap:23px}
+#page[data-stop^=L04-29] .tile{display:grid;grid-template-columns:45% 55%;align-items:center;grid-template-rows:1fr 1fr;padding:16px;height:284px}
+#page[data-stop^=L04-29] .tile img{grid-row:1/3;height:237px;margin:0}
+#page[data-stop^=L04-29] strong{align-self:end}
+#page[data-stop^=L04-29] .tile p{align-self:start}
+#page.visual:not(.pair) .options button img{height:312px;aspect-ratio:auto}
+#page.visual:not(.pair) .caption{padding:0 12px;gap:9px;font-size:31px;letter-spacing:-1.3px}
+#page.visual:not(.pair) .caption strong{font-size:26px}
+#page.visual:not(.pair) .caption b{width:40px;line-height:40px}
+#page[data-stop^=L04-28] .options{grid-template-columns:1fr;gap:16px}
+#page[data-stop^=L04-28] .options button{font-size:39px;min-height:108px}
+#page[data-stop^=L04-16] h1,#page[data-stop^=L04-30] h1{font-size:61px;margin:18px 0}
+#page[data-stop^=L04-16] .small{font-weight:bold}
+#page[data-stop^=L04-12] .picture img{object-position:45% center}
+#page[data-stop^=L04-23] .extra{padding:20px 24px;background:#e2e7cf;border-radius:16px}
+#page[data-stop^=L04-14] .options{width:1100px;align-self:center}
+#page[data-stop^=L04-14] .options button img{aspect-ratio:1.12}
+#page[data-stop^=L04-09] .lab-zoom,#page[data-stop^=L04-13] .lab-zoom{object-position:50% 44%}
+#page[data-stop^=L04-08] .lab-art{border-radius:120px 28px 28px}
+#page[data-stop^=L04-13] .lab-tab:nth-child(4)[aria-current=true]{background:#903722}
+#page[data-stop^=L04-14] .options{width:988px}
+#page[data-stop^=L04-14] .options button.action img{aspect-ratio:auto;height:474px}
+#page[data-stop^=L04-20] .lab-copy .lab-insight{background:#543628;color:#fff6df;padding:53px 62px;border-radius:28px 28px 78px 28px;font-size:41px}
+#page[data-stop^=L04-20] .lab-copy{align-items:flex-start;padding-left:35px}
+#page[data-stop^=L04-23] .words p{border-left:9px solid #7e884b;padding:10px 0 10px 34px}
+#page[data-stop^=L04-19] .lab-insight{text-wrap:balance}
+#page[data-stop^=L04-14] .options{width:876px}
+#page[data-stop^=L04-14] .caption{font-size:35px;gap:13px;padding:0 17px;height:94px}
+#page[data-stop^=L04-14] .caption strong{font-size:28px}
+#page[data-stop^=L04-14] .caption b{width:44px;line-height:44px;font-size:27px}
+#page.visual .caption b{flex-shrink:0}
+#page[data-stop^=L04-06] .caption{font-size:29px;padding:0 10px}

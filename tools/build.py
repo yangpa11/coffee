@@ -12,6 +12,12 @@ def build(name='check',inline=False):
  assert d['id']==name and re.fullmatch('[a-z0-9_-]+',subject)
  catalog=json.loads(read(f'assets/{subject}/image_catalog.json'))
  prefix='engine-preview/' if name=='check' and not inline else ''
+ lab=any(p.get('lab') for p in d['pages'])
+ if lab:
+  import importlib.util as util
+  spec=util.spec_from_file_location('lab_schema',root/'tools/lab_schema.py')
+  schema=util.module_from_spec(spec)
+  spec.loader.exec_module(schema)
  extra=any(p.get('studio') for p in d['pages']) or bool(d.get('assessment'))
  ids=set();media={};files={};series={}
  assert d['pages']
@@ -41,6 +47,9 @@ def build(name='check',inline=False):
   if p.get('order'):assert sorted(p['order'])==list(range(len(p['options'])))
   if t=='quiz' and p.get('images'):assert modern and len(p['images'])==len(p['options']) and len(p['options']) in (2,4)
   if p.get('point'):assert modern and len(p['point'])==5
+  if p.get('lab'):
+   assert modern and t=='info' and not p.get('studio')
+   schema.validate_lab(p)
   st=p.get('studio')
   if st:
    assert modern and t=='info' and st in ('stack','tree','poll','tickets','reveal','pair'),p['id']
@@ -55,6 +64,7 @@ def build(name='check',inline=False):
     for q in p['tasks']:
      assert q['answer'] and len(set(q['answer']))==len(q['answer']) and all(0<=x<len(q['choices']) for x in q['answer'])
      if q.get('photos'):assert len(q['photos'])==len(q['choices']) and set(q['photos'])<=set(p['images'])
+     if q.get('compare'):assert len(q['compare'])==len(p['images'])==2
      if q.get('result'):assert q['result'] in p['images']
    elif st=='poll':assert p['options'] and p['image']
    else:assert p['image'] and p['detail']
@@ -80,10 +90,13 @@ def build(name='check',inline=False):
   css+=read('templates/studio.css')
   js=read('engine/studio.js')+'\n'+js
   for q in d.get('assessment',[]):assert 0<=q['answer']<len(q['options']) and q['reason']
+ if lab:
+  css+=read('templates/lab.css')
+  js=read('engine/lab.js')+'\n'+js
  shell=read('templates/shell.html')
  if any(q.get('point') for q in d['pages']):d['atlas']='data:image/svg+xml;base64,'+base64.b64encode(read('templates/atlas.svg').encode()).decode()
  d['inline']=inline
- d['engine']='0.3.0-rc5'
+ d['engine']='0.3.0-rc6.1'
  d['assetRoot']=('../' if prefix else './')+'assets/'
  d['version']=sha((js+css+shell+dump(d)+dump(media)).encode())[:20]
  text='<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(d['title'])+'</title><style>'+css+'</style>'+shell+'<script>const data='+dump(d)+',media='+dump(media)+';\n'+js+'</script></body></html>'

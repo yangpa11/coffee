@@ -1,0 +1,29 @@
+#page.cover .picture img{object-position:60% center}
+#page.cover h1{font-size:85px}
+#page[data-stop^="L03-02"] .tile img,#page[data-stop^="L03-30"] .tile img{height:400px}
+#page[data-stop^="L03-14"] .picture img,#page[data-stop^="L03-15"] .picture img{object-position:50% 50%}
+#page[data-stop^="L03-08"] .picture img,#page[data-stop^="L03-20"] .picture img{object-fit:contain}
+#page.visual:not(.pair) .options button img{height:305px;aspect-ratio:auto}
+#page.visual:not(.pair) .caption{padding:0 14px;gap:12px;font-size:32px}
+#page.visual:not(.pair) .caption strong{font-size:25px}
+#page[data-stop^="L03-27"] h1,#page[data-stop^="L03-28"] h1{font-size:61px}
+#page.cover .words{width:910px}
+#page.cover h1{font-size:83px;line-height:1.43}
+#page:is([data-stop^=L03-14],[data-stop^=L03-15]) .picture{inset:66px 70px 66px auto;width:965px;height:840px}
+#page:is([data-stop^=L03-14],[data-stop^=L03-15]) .picture img{object-fit:contain;mask-image:none;height:100%;border-radius:155px 32px}
+#page:is([data-stop^=L03-14],[data-stop^=L03-15]) .words p{width:790px}
+#page:is([data-stop^=L03-14],[data-stop^=L03-15]){background:linear-gradient(110deg,#f8eddf 36%,#dbe1c7)}
+#page[data-stop^=L03-19] .words h1{font-size:66px}
+#page[data-stop^=L03-20] .words h1{font-size:65px;margin:18px 0 23px}
+#page[data-stop^=L03-20] .picture img{height:800px;box-shadow:none}
+#page[data-stop^=L03-20] .words .action{margin:30px 0}
+#page[data-stop^=L03-20] .words .extra{margin-top:22px;font-size:34px}
+#page[data-stop^=L03-20] .words .small{font-weight:700}
+#page[data-stop^=L03-11] .st-panel{padding-left:56px;border-left:9px solid #7d8856;background:#ebe1cc;border-radius:0 120px 30px 0}
+#page[data-stop^=L03-11] .st-panel p{max-width:625px;font-weight:bold}
+#page[data-stop^=L03-08] .picture img{box-shadow:none;height:799px}
+#page[data-stop^=L03-29] .st-node img{border-radius:0}
+#page:is([data-stop^=L03-14],[data-stop^=L03-15]) h1{font-size:78px}
+#page[data-stop^=L03-30] .reveal{margin:0 0 0 auto;padding:16px 38px}
+#page[data-stop^=L03-30] .tile img{height:355px}
+#page[data-stop^=L03-30]{gap:18px}
