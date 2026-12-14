@@ -38,6 +38,11 @@ with sync_playwright() as pw:
    n=1 if page.get('point') else 2 if page['type']=='quiz' and guided else len(page['options']) if page['type']=='steps' else len(page['images'])-1 if page['type']=='process' else 0
    if page.get('lab'):
     stage=page['lab']
+    if stage=='compare':
+     count=len(page['rows'])
+     steps=range(3*count+1) if guided else [0]
+     expected.extend(page['id']+'-'+str(j) for j in steps)
+     continue
     if stage=='locate':
      expected.extend(page['id']+'-'+str(j) for j in range(0,2*len(page['tasks']),1 if guided else 2))
      continue
@@ -73,6 +78,7 @@ with sync_playwright() as pw:
     issues+=ev((root/"validation/activity.js").read_text(encoding="utf8"))
     issues+=ev((root/'validation/cards.js').read_text(encoding='utf8'))
     if ev('!!current().lab'):issues+=ev((root/'validation/lab.js').read_text())
+    issues+=ev((root/'validation/clarity.js').read_text())
     design.extend(classify(stop,issues))
     shots.append(Image.open(io.BytesIO(p.screenshot())).resize((400,225)))
    if name=='check' and effect and guided and stop=='sequence-1':assert ev('pg.querySelectorAll(".sample").length===2')

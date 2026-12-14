@@ -37,7 +37,10 @@ function jump(j,t=0,reverse=false){
   ms=550
   const r=token.getBoundingClientRect(),scale=$('book').getBoundingClientRect().width/1920
   animate(token,[{transform:'translateX('+((box.left-r.left)/scale)+'px)'},{transform:'none'}],ms)
- }else if(current().lab==='sort'&&prior[0]===i){ms=100}
+ }else if(prior[0]===i&&current().lab==='branch'){
+  ms=350
+  if(k>prior[1])animate(pg.querySelector('.fork-leaf:last-child .fork-line'),[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],ms)
+ }else if(prior[0]===i&&(['sort','compare','locate'].includes(current().lab)||current().type==='quiz'||current().studio==='tickets')){ms=100}
  else animate(pg,[{opacity:.72},{opacity:1}],ms)
  lock=performance.now()+(enabled?ms:100)
  pg.focus({preventScroll:true})

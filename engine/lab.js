@@ -5,6 +5,14 @@ function labState(id=key()){
  return labResponses.get(id)
 }
 function labTarget(p){
+ if(p.lab==='compare'){
+  const n=p.rows.length
+  if(k<n)return guided?k+1:null
+  if(k===n)return n+1
+  const j=Math.floor((k-n-1)/2),r=p.rows[j]
+  if(guided&&(k-n)%2===1&&labState().pick!==r.blank)return k+1
+  return j+1<n?n+3+j*2:null
+ }
  if(p.lab==='locate'){
   const n=Math.floor(k/2)
   if(guided&&k%2===0&&labState().pick!==p.tasks[n].target)return k+1
@@ -24,7 +32,7 @@ function labForward(p){
 }
 function labSelect(j){
  if(j===k||performance.now()<lock)return
- if(guided&&j!==k+1)return detour(i,j)
+ if(guided&&!current().overview&&j!==k+1)return detour(i,j)
  jump(i,j)
 }
 function labSvg(p,parent){
@@ -50,6 +58,8 @@ function labPath(svg,part,fn){
 function labView(p){
  pg.className='lab lab-'+p.lab
  el('div',p.section,'label');el('h1',p.title)
+ if(p.lab==='compare')return labCompare(p)
+ if(p.lab==='branch')return labBranch(p)
  if(p.lab==='sort')return labSort(p)
  const body=el('div','','lab-body'),art=el('div','','lab-art',body),copy=el('div','','lab-copy',body)
  if(p.lab==='locate')return labLocate(p,art,copy)
@@ -70,10 +80,19 @@ function labView(p){
   el('p',frame.text,'',copy)
   if(frame.detail)el('div',frame.detail,'lab-detail',copy)
  }else labLayers(p,art,copy)
+ labTabs(p)
+}
+function labTabs(p){
  const strip=el('div','','lab-strip')
  p.frames.forEach((f,j)=>{
-  const b=button('',()=>labSelect(j),strip,'lab-tab')
-  b.setAttribute('aria-current',k===j)
+  if(p.overview&&j%2===0&&j!==0)return
+  const target=p.overview&&j===0&&k%2?k+1:j
+  const b=button('',()=>labSelect(target),strip,'lab-tab')
+  if(p.overview){
+   if(j===0&&k%2===0){b.disabled=true;b.setAttribute('aria-current','true')}
+   if(j!==0&&k%2)b.disabled=true
+  }
+  b.setAttribute('aria-current',p.overview&&j===0?k%2===0:k===j)
   el('small',k===j?'현재':labSeen.has(p.id+'-'+j)?'✓':String(j+1).padStart(2,'0'),'',b)
   el('span',f.tag||f.name,'',b)
  })
@@ -133,11 +152,15 @@ function labLocate(p,art,copy){
  }
  p.parts.forEach((part,j)=>{
   const node=labPath(svg,part,demo?null:()=>choose(j))
+  if(p.labels)node.setAttribute('aria-label','표시 영역 '+(j+1))
   if(p.photo)node.classList.add('lab-region')
   if(picked===j)node.classList.add(ok?'lab-correct':'lab-miss')
  })
  el('b',(demo?'시범　':'')+q.question,'lab-name',copy)
- if(p.photo&&!ok&&p.prompt)el('p',p.prompt,'lab-insight',copy)
+ if(p.labels&&ok){
+  el('p',p.parts[q.target].name,'lab-insight',copy)
+  if(q.detail)el('div',q.detail,'lab-detail',copy)
+ }else if(p.photo&&!ok&&p.prompt)el('p',p.prompt,'lab-insight',copy)
  else image(p.images[p.photo&&ok?1:0],copy)
  const foot=el('div','','lab-feedback')
  foot.setAttribute('aria-live','polite')
@@ -165,4 +188,63 @@ function labSort(p){
  const foot=el('div','','lab-feedback')
  el('span',k?'시범　'+n+' / '+p.options.length:n===p.options.length?p.reason:state.pick!=null?'재도전　'+p.hints[n]:p.text,'',foot)
  button('다시 하기',()=>{labResponses.delete(p.id);jump(i)},foot)
+}
+
+// The same rows drive the progressive explanation and the independent practice.
+function labCompare(p){
+ const n=p.rows.length,practice=k>n,j=Math.floor((k-n-1)/2),demo=practice&&(k-n)%2===0
+ const grid=el('div','','compare-grid')
+ grid.style.setProperty('--rows',n)
+ grid.setAttribute('role','table')
+ const line=(header=false)=>{
+  const row=el('div','',header?'compare-head':'compare-row',grid)
+  row.setAttribute('role','row')
+  return row
+ }
+ const head=line(true)
+ for(const s of ['비교 항목',...p.columns])el('b',s,'',head).setAttribute('role','columnheader')
+ const state=labState(),r=p.rows[j],ok=practice&&(demo||state.pick===r.blank)
+ p.rows.forEach((item,t)=>{
+  const row=line()
+  el('b',item.name,'',row).setAttribute('role','rowheader')
+  item.values.forEach((v,a)=>{
+   const blank=practice&&t===j&&a===item.blank
+   const text=practice?(blank&&!ok?'？':v):t<k?v:''
+   el('span',text,blank?'compare-gap':'',row).setAttribute('role','cell')
+  })
+ })
+ const foot=el('div','','lab-feedback')
+ foot.setAttribute('aria-live','polite')
+ if(!practice){
+  el('span',k?p.rows[k-1].hint:p.text,'',foot)
+  button(k<n?'한 줄 더 보기':'빈칸 풀기',()=>{if(performance.now()>=lock)jump(i,k+1)},foot)
+ }else{
+  el('span',ok?(demo?'시범　':'✓ 정답　')+r.hint:state.pick==null?p.columns[r.blank]+'의 빈칸은?':'재도전　'+r.name+'을 비교해요.','',foot)
+  if(!ok)for(const a of [r.first,1-r.first]){
+   button(r.values[a],()=>{state.pick=a;paint()},foot,'action compare-option')
+  }
+  if(demo)button('직접 풀기',()=>jump(i,k-1),foot)
+  else if(ok&&j+1<n)button('다음 빈칸',()=>jump(i,k+2),foot)
+  if(ok&&!demo)button('다시 풀기',()=>{
+   for(let t=0;t<n;t++)labResponses.delete(p.id+'-'+(n+1+2*t))
+   jump(i,n+1)
+  },foot)
+ }
+}
+function labBranch(p){
+ const board=el('div','','fork-board'),root=el('div','','fork-root',board)
+ const f=p.frames[0]
+ image(f.asset,root)
+ el('b',f.name,'',root);el('span',f.text,'',root)
+ const list=el('div','','fork-list',board)
+ list.style.setProperty('--leaves',p.frames.length-1)
+ for(let a=1;a<=k;a++){
+  const leaf=el('div','','fork-leaf',list),v=p.frames[a]
+  el('i','','fork-line',leaf)
+  image(v.asset,leaf)
+  const caption=el('div','','',leaf)
+  el('b',v.name,'',caption);el('span',v.text,'',caption)
+ }
+ if(!k)el('p',p.text,'fork-start',list)
+ labSeen.add(key());labTabs(p)
 }

@@ -50,6 +50,10 @@ def build(name='check',inline=False):
   if p.get('lab'):
    assert modern and t=='info' and not p.get('studio')
    schema.validate_lab(p)
+   if p.get('labels') and p['lab']=='locate':
+    width,height=catalog[p['images'][0]]['size']
+    x,y=p['box']
+    assert abs(width*y/(height*x)-1)<.005,'라벨 사진과 선택 영역의 종횡비 불일치'
   st=p.get('studio')
   if st:
    assert modern and t=='info' and st in ('stack','tree','poll','tickets','reveal','pair'),p['id']
@@ -96,7 +100,7 @@ def build(name='check',inline=False):
  shell=read('templates/shell.html')
  if any(q.get('point') for q in d['pages']):d['atlas']='data:image/svg+xml;base64,'+base64.b64encode(read('templates/atlas.svg').encode()).decode()
  d['inline']=inline
- d['engine']='0.3.0-rc6.1'
+ d['engine']='0.3.0-rc7'
  d['assetRoot']=('../' if prefix else './')+'assets/'
  d['version']=sha((js+css+shell+dump(d)+dump(media)).encode())[:20]
  text='<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(d['title'])+'</title><style>'+css+'</style>'+shell+'<script>const data='+dump(d)+',media='+dump(media)+';\n'+js+'</script></body></html>'
