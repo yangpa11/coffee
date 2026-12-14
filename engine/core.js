@@ -36,6 +36,7 @@ function jump(j,t=0,reverse=false){
  pg.focus({preventScroll:true})
 }
 function back(){
+ if(current().studio&&performance.now()<lock)return
  if(historyStack.length){const [j,t,r]=historyStack.pop();resume=r;jump(j,t,true)}
 }
 function detour(j,t=0){
@@ -50,6 +51,7 @@ function restore(){
 function forward(){
  if(performance.now()<lock)return
  const p=current()
+ if(p.studio&&studioNext(p))return
  if(p.cases){
   const num=Math.floor(k/2)
   if(guided&&k%2===0&&casePicks[num]!==p.cases[num][1])return jump(i,k+1)
@@ -72,14 +74,17 @@ function paint(){
  $('home').hidden=!data.home
  $('num').textContent=(i+1)+' / '+pages.length
  $('bar').style.width=100*(i+1)/pages.length+'%'
- $('book').classList.toggle('active',['quiz','steps','cards'].includes(p.type)||!!p.cases||!!p.reveal)
+ $('book').classList.toggle('active',['quiz','steps','cards'].includes(p.type)||!!p.interactive||!!p.cases||!!p.reveal)
  $('method').textContent=guided?'순차 진행':'자유 탐색'
  $('method').setAttribute('aria-pressed',guided)
  $('prev').disabled=!historyStack.length
  $('resume').hidden=!resume
  $('atlas').hidden=!pages.some(q=>q.point||q.type==='map')
- $('next').disabled=!resume&&i===pages.length-1&&!(p.point&&!k||p.type==='process'&&k<p.images.length-1||p.type==='steps'&&Math.max(k,done[i]||0)<p.options.length||guided&&p.type==='quiz'&&k<2&&answers[i]!==p.answer)
- render(p);designPage(p);alignLines(pg)
+ $('next').disabled=!resume&&i===pages.length-1&&!(p.studio&&studioTarget(p)!=null||p.point&&!k||p.type==='process'&&k<p.images.length-1||p.type==='steps'&&Math.max(k,done[i]||0)<p.options.length||guided&&p.type==='quiz'&&k<2&&answers[i]!==p.answer)
+ if(p.studio)studioView(p)
+ else render(p)
+ if(p.restartLesson)button('처음으로',()=>{resume=null;jump(0)},pg,'reveal')
+ designPage(p);alignLines(pg)
 }
 $('method').onclick=()=>{halt();lock=0;guided=!guided;paint()}
 $('prev').onclick=back;$('next').onclick=forward;$('resume').onclick=restore

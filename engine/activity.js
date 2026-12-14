@@ -2,6 +2,7 @@ const store='edu:v1:'+data.subject+':'+data.id
 let log={}
 try{log=JSON.parse(localStorage.getItem(store))||{}}catch{}
 function shelf(){
+ if(data.assessment)return studioShelf()
  show('문제은행 · 오답 기록',()=>{
   const qs=pages.filter(p=>p.type==='quiz')
   el('p','첫 응답 정답 '+qs.filter(p=>log[p.id]?.first===true).length+' / '+qs.length,'',inside)

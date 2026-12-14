@@ -12,6 +12,7 @@ def build(name='check',inline=False):
  assert d['id']==name and re.fullmatch('[a-z0-9_-]+',subject)
  catalog=json.loads(read(f'assets/{subject}/image_catalog.json'))
  prefix='engine-preview/' if name=='check' and not inline else ''
+ extra=any(p.get('studio') for p in d['pages']) or bool(d.get('assessment'))
  ids=set();media={};files={};series={}
  assert d['pages']
  for p in d['pages']:
@@ -40,6 +41,23 @@ def build(name='check',inline=False):
   if p.get('order'):assert sorted(p['order'])==list(range(len(p['options'])))
   if t=='quiz' and p.get('images'):assert modern and len(p['images'])==len(p['options']) and len(p['options']) in (2,4)
   if p.get('point'):assert modern and len(p['point'])==5
+  st=p.get('studio')
+  if st:
+   assert modern and t=='info' and st in ('stack','tree','poll','tickets','reveal','pair'),p['id']
+   if st in ('stack','tree','pair'):
+    assert len(p['items'])==len(p['images']) and p['path'] and set(p['path'])==set(range(len(p['items'])))
+    for item in p['items']:
+     assert item['layers'] and sum(v[0] for v in item['layers'])<=100 and all(v[0]>0 and re.fullmatch(r'#[a-fA-F0-9]{6}',v[1]) for v in item['layers'])
+    if st=='pair':assert len(p['items'])==2
+    if st=='tree':assert len(p['items'])==4 and p['path']==list(range(4))
+   elif st=='tickets':
+    assert p['tasks']
+    for q in p['tasks']:
+     assert q['answer'] and len(set(q['answer']))==len(q['answer']) and all(0<=x<len(q['choices']) for x in q['answer'])
+     if q.get('photos'):assert len(q['photos'])==len(q['choices']) and set(q['photos'])<=set(p['images'])
+     if q.get('result'):assert q['result'] in p['images']
+   elif st=='poll':assert p['options'] and p['image']
+   else:assert p['image'] and p['detail']
   if 'url' in p:assert re.match(r'https://(www\.)?(youtube\.com/|youtu\.be/)',p['url'])
   for a in ([p['image']] if p.get('image') else [])+p.get('images',[]):
    if a in media:continue
@@ -58,10 +76,14 @@ def build(name='check',inline=False):
   if override.exists():css+=override.read_text(encoding='utf8')
  elif subject=='coffee':css=read('templates/coffee/base.css')
  js='\n'.join(read(f'{a}.js') for a in ['engine/ui','engine/core','engine/animation','engine/activity','templates/layout','templates/emphasis','engine/cache'])
+ if extra:
+  css+=read('templates/studio.css')
+  js=read('engine/studio.js')+'\n'+js
+  for q in d.get('assessment',[]):assert 0<=q['answer']<len(q['options']) and q['reason']
  shell=read('templates/shell.html')
  if any(q.get('point') for q in d['pages']):d['atlas']='data:image/svg+xml;base64,'+base64.b64encode(read('templates/atlas.svg').encode()).decode()
  d['inline']=inline
- d['engine']='0.3.0-rc4'
+ d['engine']='0.3.0-rc5'
  d['assetRoot']=('../' if prefix else './')+'assets/'
  d['version']=sha((js+css+shell+dump(d)+dump(media)).encode())[:20]
  text='<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(d['title'])+'</title><style>'+css+'</style>'+shell+'<script>const data='+dump(d)+',media='+dump(media)+';\n'+js+'</script></body></html>'

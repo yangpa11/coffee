@@ -36,6 +36,12 @@ with sync_playwright() as pw:
   expected=[]
   for page in d['pages']:
    n=1 if page.get('point') else 2 if page['type']=='quiz' and guided else len(page['options']) if page['type']=='steps' else len(page['images'])-1 if page['type']=='process' else 0
+   if page.get('studio'):
+    st=page['studio']
+    if st=='tickets':
+     expected.extend(page['id']+'-'+str(j) for j in range(0,2*len(page['tasks']),1 if guided else 2))
+     continue
+    n=(len(page['path'])-1 if st in ('stack','tree') else int(st=='reveal')) if guided else 0
    if page.get('cases'):
     expected.extend(page['id']+'-'+str(j) for j in range(0,len(page['cases'])*2,1 if guided else 2))
     continue
@@ -48,12 +54,14 @@ with sync_playwright() as pw:
   for j,stop in enumerate(expected):
    wait()
    assert ev('pg.dataset.stop')==stop,(stop,ev('pg.dataset.stop'),errors)
+   # A completed transition can precede offline cache delivery. Still fail missing or corrupt images.
+   p.wait_for_function('Array.from(pg.querySelectorAll("img")).every(a=>a.complete)',timeout=4000)
    assert ev('Array.from(pg.querySelectorAll("img")).every(a=>a.complete&&a.naturalWidth>0)'),stop
    assert ev('parseInt($("num").innerText)===i+1&&Math.abs(parseFloat($("bar").style.width)-100*(i+1)/pages.length)<0.01')
    if name=='check' and effect and guided and stop=='table-0':
     p.screenshot(path=str(root/'zoom.png'))
    if guided and not effect:
-    key('n');assert ev('dialog.open && inside.innerText.split(/\\s+/).join("").includes(current().note.split(/\\s+/).join(""))'),stop;key('n')
+    key('n');assert ev('dialog.open && inside.innerText.split(/\\s+/).join("").includes((current().notes?.[k]||current().note).split(/\\s+/).join(""))'),stop;key('n')
     issues=ev((root/"validation/design.js").read_text(encoding="utf8"))
     if d.get("template"):issues+=ev((root/"validation/palette.js").read_text(encoding="utf8"))
     issues+=ev((root/"validation/activity.js").read_text(encoding="utf8"))

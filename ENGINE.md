@@ -1,6 +1,18 @@
-# 교육 공통엔진 0.3.0-rc3 · 제작 원본
+# 교육 공통엔진 0.3.0-rc5 · 제작 원본
 
-공개된 수업 HTML과 시험 페이지는 이 업데이트에서 변경하지 않았다. 공개 1차시 v17은 RC2로 만든 배포본이다. 이 저장소의 RC3는 해당 수업과 기존 시험 데이터를 모두 조립할 수 있다. 공개 자료의 교체는 별도 승인 후 진행한다.
+RC4의 카드 배색과 분류 활동을 유지한다. 이번 변경은 조립 도구, 공통 동작, 화면 양식, 검증 코드에만 적용한다. 이미 게시한 HTML과 차시 데이터는 재조립하지 않는다.
+
+## 선택 활동 모듈
+
+coffee-v3의 info 페이지에 studio를 지정하면 조립 단계에서만 engine/studio.js와 templates/studio.css를 포함한다. interactive 값이 true이면 참여 진행바를 표시한다. notes 배열은 각 단계별 강의자 노트이며 note를 기본으로 쓴다. restartLesson은 첫 화면으로 이동할 버튼을 추가한다.
+
+- stack은 items, images와 path를 사용한다. 각 항목은 title, detail, action, layers로 구성한다. layers에는 아래부터 높이 백분율과 6자리 16진 색상을 쌍으로 나열한다. path는 항목 번호를 0부터 기록하며 같은 항목에 다시 들를 수 있다. photo가 true이면 그림 대신 연결한 사진을 표시한다.
+- pair는 두 단면을 비교한다. tree는 네 항목을 두 갈래로 연결한다. 첫 항목에서 둘째 항목과 branch로 갈라지고, branch에서 셋째와 넷째 항목으로 이어진다. 공개 순서는 path에 0부터 3까지를 넣는다.
+- poll은 채점하지 않는 복수 선택, reveal은 의미를 펼쳐 보는 활동이다. image, text, detail과 선택지 options를 사용한다.
+- tickets의 tasks에는 text, choices, answer, hint, reason을 넣는다. answer는 정답 번호 배열이다. photos는 보기별 이미지, result는 정답일 때 보여 줄 이미지다. 이들 이미지는 페이지의 images에도 등록한다. 학생 시도는 짝수 단계, 교사 시범은 홀수 단계이며 시범은 학생 선택과 기록을 덮어쓰지 않는다.
+- 선택 사항인 최상위 assessment는 개별 채점형 추가 문제를 제공한다. 각 문제에 고유 id, origin, title, options, answer와 reason을 넣는다. origin은 연계할 기본 문항 ID다. 모의 문항과 기본 문제의 첫 응답은 따로 기록한다.
+- python validation/studio_test.py 는 임시 예제로 활동과 잘못된 데이터 거절, 시범, 재시도, 이전 이동, 효과 켬·끔을 확인한다. validation/check.py는 정지 단계별 노트와 이미지 완료 여부를 점검한다. 이미지가 완료된 뒤 실제 너비가 없는 경우 실패한다.
+- RC4에서 추가한 일반 카드 네 장의 cardPalette 값은 A 또는 B이며 cardPurpose가 history, culture, story, review이면 A, 나머지는 B가 기본이다. 같은 series의 카드 수와 색 조합은 일치해야 한다.
 
 ## 새 차시 제작
 

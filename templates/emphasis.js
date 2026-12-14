@@ -8,7 +8,7 @@ function accent(node,word){
  node.append(str.slice(at+word.length))
 }
 function designPage(p){
- pg.dataset.layout=p.layout||(p.point?'atlas':p.group?'group':p.type)
+ pg.dataset.layout=p.layout||p.studio||(p.point?'atlas':p.group?'group':p.type)
  const label=one('.words .label')
  if(label&&p.layout)label.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 70 70" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 61Q35 37 54 10M30 39Q8 40 8 12Q34 10 30 39ZM36 31Q31 5 62 6Q60 27 36 31Z" fill="#a5b490"/><path d="M15 20L30 39L43 44M25 46L27 52M36 31L53 14"/><g fill="#b74c25" stroke="#f5ebd8"><circle cx="50" cy="42" r="12"/><circle cx="32" cy="52" r="12"/></g></svg>`)
  accent(one('h1'),p.focusWord)
