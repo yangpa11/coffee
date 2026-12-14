@@ -50,6 +50,7 @@ function restore(){
 function forward(){
  if(performance.now()<lock)return
  const p=current()
+ if(p.point&&!k)return jump(i,1)
  if(guided&&p.type==='quiz'&&k<2&&answers[i]!==p.answer){
   exposed.add(i);(log[p.id]??={miss:0,tries:0,practice:0}).shown=true;save();return jump(i,k+1)
  }
@@ -66,18 +67,20 @@ function paint(){
  $('home').hidden=!data.home
  $('num').textContent=(i+1)+' / '+pages.length
  $('bar').style.width=100*(i+1)/pages.length+'%'
- $('book').classList.toggle('active',['quiz','steps','cards'].includes(p.type))
+ $('book').classList.toggle('active',['quiz','steps','cards'].includes(p.type)||!!p.reveal)
  $('method').textContent=guided?'순차 진행':'자유 탐색'
  $('method').setAttribute('aria-pressed',guided)
  $('prev').disabled=!historyStack.length
  $('resume').hidden=!resume
- $('atlas').hidden=!pages.some(x=>x.type==='map')
- $('next').disabled=!resume&&i===pages.length-1&&!(p.type==='process'&&k<p.images.length-1||p.type==='steps'&&Math.max(k,done[i]||0)<p.options.length||guided&&p.type==='quiz'&&k<2&&answers[i]!==p.answer)
- render(p);alignLines(pg)
+ $('atlas').hidden=!pages.some(q=>q.point||q.type==='map')
+ $('next').disabled=!resume&&i===pages.length-1&&!(p.point&&!k||p.type==='process'&&k<p.images.length-1||p.type==='steps'&&Math.max(k,done[i]||0)<p.options.length||guided&&p.type==='quiz'&&k<2&&answers[i]!==p.answer)
+ render(p);designPage(p);alignLines(pg)
 }
 $('method').onclick=()=>{halt();lock=0;guided=!guided;paint()}
 $('prev').onclick=back;$('next').onclick=forward;$('resume').onclick=restore
-$('atlas').onclick=()=>current().type==='map'?back():detour(Math.max(pages.findLastIndex((p,j)=>p.type==='map'&&j<=i),pages.findIndex(p=>p.type==='map')))
+$('atlas').textContent=data.atlasLabel||'전체 지도'
+$('atlas').onclick=()=>current().point?(k?jump(i):back()):current().type==='map'?back():detour(
+ pages.some(q=>q.point)?pages.findIndex(q=>q.point):Math.max(pages.findLastIndex((q,j)=>q.type==='map'&&j<=i),pages.findIndex(q=>q.type==='map')))
 $('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
 $('close').onclick=()=>dialog.close()
 $('toc').onclick=()=>show('목차',()=>{
@@ -92,8 +95,15 @@ document.addEventListener('keydown',e=>{
   if(dialog.open)return dialog.close()
   return show('강의자 노트',()=>{
    el('h3',current().title,'',inside);el('p',current().notes?.[k]||current().note,'',inside)
+   if(data.references&&(i===0||i===pages.length-1)){
+    el('h3','자료 출처', '',inside)
+    for(const [name,url] of data.references){
+     const a=el('a',name,'',el('p','','',inside));a.href=url;a.target='_blank';a.rel='noopener'
+    }
+   }
+   if(current().point)el('p','지도 자료 · Natural Earth / world-atlas 110m','',inside)
    for(const a of pg.querySelectorAll('img')){
-    const m=media[a.dataset.asset]
+    const m=media[a.dataset.asset];if(!m)continue
     const item=el('p',[m.alt,m.author,m.changes].filter(Boolean).join(' · ')+'　','',inside)
     for(const [title,url] of [[m.license,m.licenseUrl],['원본',m.source]]){
      if(/^https:\/\//.test(url)){const link=el('a',title+'　','',item);link.href=url;link.target='_blank';link.rel='noopener noreferrer'}

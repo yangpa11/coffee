@@ -12,7 +12,7 @@ const $=id=>document.getElementById(id),pg=$('page'),dialog=$('popup'),inside=$(
 const one=(q,r=pg)=>r.querySelector(q),all=(q,r=pg)=>Array.from(r.querySelectorAll(q));
 function alignLines(root){
  const range=document.createRange();
- for(let el of root.querySelectorAll('h1:not(.herocopy h1),.prompt,.memo,.subline,.foot>div,.quiet,.caption,.opt span,.story p,.pad p,.band,#inside p,#inside h3')){
+ for(let el of root.querySelectorAll('h1:not(.herocopy h1),.prompt,.memo,.subline,.foot>div,.quiet,.caption,.opt span,.words p,.extra,.story p,.pad p,.band,#inside p,#inside h3')){
   if(el.querySelector('img,svg,button')||!el.textContent.includes(' '))continue;
   el.querySelectorAll('br.auto').forEach(b=>b.replaceWith(' '));el.normalize();
   if(el.querySelector('br'))continue;

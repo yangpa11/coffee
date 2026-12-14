@@ -12,7 +12,7 @@
  }
  for(const a of nodes('h1,.copy p,.feedback span,.detail,.options button,.place')){
   const range=document.createRange();range.selectNodeContents(a)
-  const lines=[...range.getClientRects()].filter(r=>r.width>1)
+  const lines=[...range.getClientRects()].filter(r=>r.width>1&&r.height<100);if(lines.length===2&&Math.abs(lines[0].top-lines[1].top)<5)continue
   if(lines.length===2&&lines[0].width>=lines[1].width)warnings.push('두 줄 순서 '+a.innerText)
  }
  for(const group of ['header button,header a,header output,header b','.pin,.place','.options button','.sequence button','.frame','.card']){

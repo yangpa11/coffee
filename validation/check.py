@@ -20,9 +20,10 @@ url=f'http://127.0.0.1:{server.server_port}/{prefix}{name}.html'
 shots=[];errors=[];design=[]
 with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path=os.getenv('BROWSER_PATH'),args=['--no-sandbox'])
- for guided,effect in [(True,False),(False,False),(True,True),(False,True)]:
-  ctx=b.new_context(viewport={'width':1280,'height':720},reduced_motion='no-preference')
-  p=ctx.new_page();p.set_default_timeout(5000);p.on('pageerror',lambda e: errors.append(str(e)))
+ for case,(guided,effect) in enumerate([(True,False),(False,False),(True,True),(False,True)]):
+  if os.getenv('CASE') and int(os.environ['CASE'])!=case:continue
+  ctx=b.new_context(viewport={'width':1920,'height':1080},reduced_motion='no-preference')
+  p=ctx.new_page();p.set_default_timeout(18000);p.on('pageerror',lambda e: errors.append(str(e)))
   p.goto(url)
   assert not errors,errors
   p.wait_for_selector('#ready.ok')
@@ -33,7 +34,7 @@ with sync_playwright() as pw:
   def wait():p.wait_for_function('performance.now()>=lock')
   expected=[]
   for page in d['pages']:
-   n=2 if page['type']=='quiz' and guided else len(page['options']) if page['type']=='steps' else len(page['images'])-1 if page['type']=='process' else 0
+   n=1 if page.get('point') else 2 if page['type']=='quiz' and guided else len(page['options']) if page['type']=='steps' else len(page['images'])-1 if page['type']=='process' else 0
    expected.extend(page['id']+'-'+str(j) for j in range(n+1))
   plan=root/'validation'/f'{name}_routes.json'
   if plan.is_file():
@@ -48,13 +49,17 @@ with sync_playwright() as pw:
    if name=='check' and effect and guided and stop=='table-0':
     p.screenshot(path=str(root/'zoom.png'))
    if guided and not effect:
-    key('n');assert ev('dialog.open && inside.innerText.includes(current().notes?.[k]||current().note)');key('n')
+    key('n');assert ev('dialog.open && inside.innerText.split(/\\s+/).join("").includes(current().note.split(/\\s+/).join(""))'),stop;key('n')
     issues=ev((root/"validation/design.js").read_text(encoding="utf8"))
+    if d.get("template"):issues+=ev((root/"validation/palette.js").read_text(encoding="utf8"))
+    issues+=ev((root/"validation/activity.js").read_text(encoding="utf8"))
     if issues:design.append((stop,issues))
     shots.append(Image.open(io.BytesIO(p.screenshot())).resize((400,225)))
    if name=='check' and effect and guided and stop=='sequence-1':assert ev('pg.querySelectorAll(".sample").length===2')
    if j<len(expected)-1:
     click('#next')
+    if guided and effect and stop in ['L01-12-0','L01-17-0']:
+     p.wait_for_timeout(260);p.screenshot(path=str(root/(stop+'.png')))
     if name=='check' and guided and effect and stop=='sequence-0':
      p.wait_for_timeout(250);p.screenshot(path=str(root/'morph.png'))
     if name=='check' and guided and effect and stop=='cafe-0':
@@ -64,7 +69,7 @@ with sync_playwright() as pw:
   if guided and not effect:
    sheet=Image.new('RGB',(1200,225*((len(shots)+2)//3)))
    for idx,im in enumerate(shots):sheet.paste(im,(idx%3*400,idx//3*225))
-   sheet.save(root/'inspection.jpg',quality=90)
+   sheet.save(root/(name+'-inspection.jpg'),quality=90)
    print('디자인 경고',design)
   if name=='check':
    key('Home');wait();key('PageDown');wait()

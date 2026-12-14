@@ -1,4 +1,38 @@
-# 교육 공통엔진 0.2.0 · PC 검증판
+# 교육 공통엔진 0.3.0-rc3 · 제작 원본
+
+공개된 수업 HTML과 시험 페이지는 이 업데이트에서 변경하지 않았다. 공개 1차시 v17은 RC2로 만든 배포본이다. 이 저장소의 RC3는 해당 수업과 기존 시험 데이터를 모두 조립할 수 있다. 공개 자료의 교체는 별도 승인 후 진행한다.
+
+## 새 차시 제작
+
+- 새 커피 수업은 lessons/lesson01.json의 구조를 참고하여 최상위 template 값을 coffee-v3로 지정한다. id와 파일명을 맞춘다. template이 없는 v0.2 형식은 기존 배치와 base.css를 사용한다.
+- 공통 배치와 색상은 templates/coffee/theme.css와 accent.css에 있다. 특정 차시만 필요한 예외는 lessons/차시ID.css에 둔다. engine에는 차시별 문구와 문항을 넣지 않는다.
+- 설명 화면의 layout은 A(사진과 짧은 설명), B(비정형 사진과 문화), C(개념 패널)를 지원한다. focusWord와 focusBody는 각각 제목과 본문에 있는 강조어다. titleBreak는 첫 줄 문구, bodyBreak는 본문 첫 줄의 마지막 구절이다. 표지는 coverLabel과 trail, 영상은 videoGuide를 지정할 수 있다.
+- 사진 퀴즈의 images와 options를 같은 순서로 2개 또는 4개 제공한다. 사진은 원본 비율을 유지한다. revealButton은 교사 공개 버튼을 표시하고 revealHint는 공개 단계에 hint를 보여 준다. retry가 있는 퀴즈는 재도전에 포함된다. 같은 보기와 정답을 사용할 수 있는 질문으로 지정한다.
+- 순서 활동의 order는 0부터 시작하는 보기 순열이고 hints는 단계별 단서다. 개별 선택은 화면별로 유지된다. group은 사진과 captions를 사용하는 비교 묶음이다.
+- 지리 지도는 info에 point 배열 [표시명, 경도, 위도, 가로 이동량, 세로 이동량]을 설정한다. atlasTitle, atlasAlt, atlasLabel과 references는 차시 데이터에서 설정한다. 첫 지도 지점으로 이동하는 버튼과 지도에서 상세 화면으로 진입하는 단계를 구분한다. 사진 기반 map과 zoom도 지원한다.
+
+## 검수
+
+기본 설치에 numpy를 추가한다. 아래 명령은 저장소 루트에서 실행한다.
+
+```sh
+python -m pip install pillow playwright numpy
+python -m playwright install chromium
+python validation/check.py check
+python validation/cache_test.py
+python validation/check.py lesson01
+python validation/lesson01_test.py
+python validation/visual_quiz.py
+python validation/area.py lesson01
+```
+
+check.py는 조립과 경로 검사 및 캡처를 실행한다. 검수 중 출력되는 디자인 경고와 캡처를 모두 검토한다. 사진 내부 여백이나 배경 분할은 자동 검사만으로 전부 판별할 수 없다. area.py는 상단과 사진을 제외하고 기본 화면별 색상 및 면적 합계를 추정한다. 지도는 상세 상태를 측정한다. lesson01_test와 visual_quiz는 1차시 전용이다. 새로운 수업은 별도 경로표와 활동 검사를 추가한다.
+
+RC3 확인 범위는 기존 시험 10화면(순차 17, 자유 15)과 1차시 30화면(순차 53, 자유 43)이다. 두 모드에서 효과 켬과 끔, 이미지 오류 후 재시도와 오프라인 복구를 검사했다. 2~9차시를 재조립하지 않았다.
+
+## 이전 버전 기록
+
+## 교육 공통엔진 0.2.0 · PC 검증판
 
 기존 1~9차시는 그대로 유지한다. check는 9차시에서 가져온 예시와 기술 검증용 활동이다. 새 강의나 1차시 리마스터가 아니다. 테스트 화면을 강의 목록에 등록하지 않는다.
 

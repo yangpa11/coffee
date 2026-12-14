@@ -8,6 +8,7 @@ def build(name='check',inline=False):
  assert re.fullmatch(r'[a-zA-Z0-9_-]+',name)
  d=json.loads(read(f'lessons/{name}.json'))
  subject=d['subject']
+ modern=d.get('template')=='coffee-v3'
  assert d['id']==name and re.fullmatch('[a-z0-9_-]+',subject)
  catalog=json.loads(read(f'assets/{subject}/image_catalog.json'))
  prefix='engine-preview/' if name=='check' and not inline else ''
@@ -23,6 +24,9 @@ def build(name='check',inline=False):
   if t=='steps':assert p['options']
   if t=='zoom':assert len(p['focus'])==3 and all(0<=x<=100 for x in p['focus'][:2]) and p['focus'][2]>=1 and any(q['type']=='map' and q['image']==p['image'] for q in d['pages'][:d['pages'].index(p)])
   if t in ('map','zoom'):assert p['image']
+  if p.get('order'):assert sorted(p['order'])==list(range(len(p['options'])))
+  if t=='quiz' and p.get('images'):assert modern and len(p['images'])==len(p['options']) and len(p['options']) in (2,4)
+  if p.get('point'):assert modern and len(p['point'])==5
   if 'url' in p:assert re.match(r'https://(www\.)?(youtube\.com/|youtu\.be/)',p['url'])
   for a in ([p['image']] if p.get('image') else [])+p.get('images',[]):
    if a in media:continue
@@ -33,11 +37,18 @@ def build(name='check',inline=False):
    else:
     m['url']=('../' if prefix else '')+path+'?v='+sha(b)[:16];files[path]=b
    media[a]=m
+ assert d.get('template') in (None,'coffee-v3')
  css=read('templates/'+subject+'/theme.css')
- js='\n'.join(read(f'{a}.js') for a in ['engine/ui','engine/core','engine/animation','engine/activity','templates/layout','engine/cache'])
+ if modern:
+  css+=read('templates/'+subject+'/accent.css')
+  override=root/'lessons'/(name+'.css')
+  if override.exists():css+=override.read_text(encoding='utf8')
+ elif subject=='coffee':css=read('templates/coffee/base.css')
+ js='\n'.join(read(f'{a}.js') for a in ['engine/ui','engine/core','engine/animation','engine/activity','templates/layout','templates/emphasis','engine/cache'])
  shell=read('templates/shell.html')
+ if any(q.get('point') for q in d['pages']):d['atlas']='data:image/svg+xml;base64,'+base64.b64encode(read('templates/atlas.svg').encode()).decode()
  d['inline']=inline
- d['engine']='0.2.0'
+ d['engine']='0.3.0-rc3'
  d['assetRoot']=('../' if prefix else './')+'assets/'
  d['version']=sha((js+css+shell+dump(d)+dump(media)).encode())[:20]
  text='<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(d['title'])+'</title><style>'+css+'</style>'+shell+'<script>const data='+dump(d)+',media='+dump(media)+';\n'+js+'</script></body></html>'
