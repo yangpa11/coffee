@@ -1,0 +1,54 @@
+from pathlib import Path
+import hashlib,base64,json,html,sys,re,mimetypes,shutil
+root=Path(__file__).resolve().parents[1]
+def sha(b):return hashlib.sha256(b).hexdigest()
+def read(path):return (root/path).read_text(encoding='utf8')
+def dump(obj):return json.dumps(obj,ensure_ascii=False).replace('</','<\\/')
+def build(name='check',inline=False):
+ assert re.fullmatch(r'[a-zA-Z0-9_-]+',name)
+ d=json.loads(read(f'lessons/{name}.json'))
+ subject=d['subject']
+ assert d['id']==name and re.fullmatch('[a-z0-9_-]+',subject)
+ catalog=json.loads(read(f'assets/{subject}/image_catalog.json'))
+ prefix='engine-preview/' if name=='check' and not inline else ''
+ ids=set();media={};files={}
+ assert d['pages']
+ for p in d['pages']:
+  assert p['id'] not in ids and p['note'] and p['title'],p
+  ids.add(p['id'])
+  t=p['type']
+  assert t in 'cover info quiz cards map zoom summary steps process'.split()
+  if t=='quiz':assert 0<=p['answer']<len(p['options']) and p['hint'] and p['reason']
+  if t in ('cards','process'):assert len(p['options'])==len(p['images'])>0
+  if t=='steps':assert p['options']
+  if t=='zoom':assert len(p['focus'])==3 and all(0<=x<=100 for x in p['focus'][:2]) and p['focus'][2]>=1 and any(q['type']=='map' and q['image']==p['image'] for q in d['pages'][:d['pages'].index(p)])
+  if t in ('map','zoom'):assert p['image']
+  if 'url' in p:assert re.match(r'https://(www\.)?(youtube\.com/|youtu\.be/)',p['url'])
+  for a in ([p['image']] if p.get('image') else [])+p.get('images',[]):
+   if a in media:continue
+   m=catalog[a].copy();path=m['path'];src=(root/path).resolve()
+   assert src.is_relative_to(root/'assets') and m['alt'] and m['source'] and m['license']
+   b=src.read_bytes()
+   if inline:m['url']='data:'+mimetypes.guess_type(path)[0]+';base64,'+base64.b64encode(b).decode()
+   else:
+    m['url']=('../' if prefix else '')+path+'?v='+sha(b)[:16];files[path]=b
+   media[a]=m
+ css=read('templates/'+subject+'/theme.css')
+ js='\n'.join(read(f'{a}.js') for a in ['engine/ui','engine/core','engine/animation','engine/activity','templates/layout','engine/cache'])
+ shell=read('templates/shell.html')
+ d['inline']=inline
+ d['engine']='0.2.0'
+ d['assetRoot']=('../' if prefix else './')+'assets/'
+ d['version']=sha((js+css+shell+dump(d)+dump(media)).encode())[:20]
+ text='<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(d['title'])+'</title><style>'+css+'</style>'+shell+'<script>const data='+dump(d)+',media='+dump(media)+';\n'+js+'</script></body></html>'
+ files[prefix+name+'.html']=text.encode()
+ if not inline:files[prefix+'edu-worker.js']=read('engine/edu-worker.js').encode()
+ out=root/('review' if inline else 'site')
+ for path,b in files.items():
+  dst=out/path
+  if not dst.exists() or dst.read_bytes()!=b:
+   dst.parent.mkdir(parents=True,exist_ok=True);dst.write_bytes(b);print('변경',path,len(b))
+ size=sum(map(len,files.values()))
+ print('총 바이트',size,'용량 검토 필요' if size>20000000 else '')
+ return out
+if __name__=='__main__':build(sys.argv[1] if len(sys.argv)>1 else 'check','--inline' in sys.argv)

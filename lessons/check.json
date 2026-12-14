@@ -1,0 +1,127 @@
+{
+  "id": "check",
+  "subject": "coffee",
+  "title": "엔진 점검",
+  "home": "https://yangpa11.github.io/coffee/",
+  "pages": [
+    {
+      "id": "start",
+      "type": "cover",
+      "title": "커피의 맛과 향",
+      "text": "한 잔에서 찾는 감각의 차이",
+      "image": "Es11",
+      "note": "9차시 자료를 활용한 엔진 점검용 화면입니다."
+    },
+    {
+      "id": "cafe",
+      "type": "map",
+      "title": "카페 둘러보기",
+      "image": "map",
+      "note": "전체를 보여 준 뒤 한 번 더 눌러 이동합니다."
+    },
+    {
+      "id": "table",
+      "type": "zoom",
+      "title": "커피 테이블",
+      "text": "한 모금 마시고 맛을 느껴요.",
+      "image": "map",
+      "focus": [
+        35,
+        61,
+        1.65
+      ],
+      "note": "테이블의 위치를 확인합니다."
+    },
+    {
+      "id": "return",
+      "type": "map",
+      "title": "카페 둘러보기",
+      "image": "map",
+      "note": "다음 공간을 찾아봅니다."
+    },
+    {
+      "id": "aroma",
+      "type": "zoom",
+      "title": "향 전시대",
+      "text": "꽃과 과일의 향을 떠올려요.",
+      "image": "map",
+      "focus": [
+        12,
+        56,
+        1.65
+      ],
+      "note": "향 전시대로 시선을 옮깁니다."
+    },
+    {
+      "id": "compare",
+      "type": "cards",
+      "title": "어떤 향이 떠오르나요?",
+      "options": [
+        "딸기",
+        "장미",
+        "아몬드"
+      ],
+      "images": [
+        "St1",
+        "petal",
+        "Almonds1"
+      ],
+      "note": "선호 의견에는 점수를 매기지 않습니다."
+    },
+    {
+      "id": "order",
+      "type": "steps",
+      "title": "향과 맛을 살펴봐요",
+      "options": [
+        "향 맡기",
+        "맛보기",
+        "느낌 말하기"
+      ],
+      "note": "진행한 부분 다음부터 시범을 보입니다."
+    },
+    {
+      "id": "taste",
+      "type": "quiz",
+      "title": "커피에서 느끼는 새콤한 맛을 무엇이라고 하나요?",
+      "options": [
+        "단맛",
+        "산미",
+        "바디",
+        "쓴맛"
+      ],
+      "answer": 1,
+      "reason": "산미는 새콤한 맛이에요. 바디는 입안의 무게감이에요.",
+      "hint": "레몬의 새콤함을 떠올려요.",
+      "note": "9차시 첫 번째 필기 문항입니다."
+    },
+    {
+      "id": "sequence",
+      "type": "process",
+      "title": "커피가 한 잔이 되기까지",
+      "images": [
+        "d75",
+        "r22",
+        "Es11"
+      ],
+      "options": [
+        "건조",
+        "로스팅",
+        "추출한 커피"
+      ],
+      "details": [
+        "커피 열매를 말려요.",
+        "생두에 열을 가해 볶아요.",
+        "볶은 원두를 갈고 커피를 내려요."
+      ],
+      "note": "세 장면을 골라 움직임을 점검합니다. 전체 가공 순서와 구분합니다."
+    },
+    {
+      "id": "end",
+      "type": "summary",
+      "title": "산미는 새콤한 맛이에요",
+      "text": "레몬의 새콤함을 기억해요.",
+      "image": "lemon",
+      "note": "오답 문항을 다시 확인합니다."
+    }
+  ]
+}

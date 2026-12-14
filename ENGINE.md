@@ -1,0 +1,70 @@
+# 교육 공통엔진 0.2.0 · PC 검증판
+
+기존 1~9차시는 그대로 유지한다. check는 9차시에서 가져온 예시와 기술 검증용 활동이다. 새 강의나 1차시 리마스터가 아니다. 테스트 화면을 강의 목록에 등록하지 않는다.
+
+## 구성
+
+- engine/ui.js와 animation.js는 9차시의 16:9 축척, 두 줄 정렬과 효과 제어를 재사용한다. core.js와 activity.js는 진행 경로, 복귀, 실제 응답과 시범을 구분한다.
+- templates/shell.html은 수업 조작바, layout.js는 데이터에 따른 화면 배치, coffee/theme.css는 과목 색과 크기를 맡는다.
+- lessons/check.json은 원본 데이터 예시다. 차시 이름은 lesson10 등의 lesson과 숫자 조합으로 정하고 파일명과 id를 일치시킨다. subject는 과목 폴더와 일치시킨다. home은 차시 목록 주소다.
+- assets/coffee/image_catalog.json에는 기존 9차시에서 추출한 WebP 24개와 원본에 남아 있던 출처 정보가 있다. map은 9차시용 생성 원본과 대조했다. 각설탕 사진의 저작자를 수정했다. 이미지별 표기는 assets/coffee/CREDITS.md에서 확인한다. 외부 게시 전에 사진별 조건과 표기를 확인한다. 사용 이력 09는 원본 수록을 뜻한다.
+- 배포물에 CSS와 JS를 조립하므로 공통 코드 수정 후 영향받는 차시는 다시 조립하고 검수한다. 외부 이미지에는 내용 해시를 붙인다. 이미지 경로가 같고 해시가 같으면 준비된 캐시를 가져온다.
+- check.html은 메인 목록으로 이동하는 외부 링크가 있다. 외부 영상과 목록은 인터넷 연결이 필요하다. 오프라인은 같은 브라우저와 동일 주소에서 준비 완료 표시 후에 사용한다. 캐시를 지우거나 브라우저에서 저장 공간을 회수하면 다시 준비해야 한다.
+
+## 제작 담당자용 실행법
+
+Python 3.10 이상에서 프로젝트 루트 기준으로 실행한다. 검수에는 Pillow, Playwright, Chromium이 필요하다. Chromium이 별도로 설치된 경우 BROWSER_PATH로 실행 파일을 지정한다.
+
+```sh
+python -m pip install pillow playwright
+python -m playwright install chromium
+python tools/build.py check
+python tools/build.py check --inline
+python validation/check.py check
+python validation/cache_test.py
+python tools/changes.py
+```
+
+site는 혼합형 출력, review는 인터넷 없이 직접 열 수 있는 단일 HTML 출력이다. site는 HTTPS 또는 localhost에서 제공한다. 로컬 테스트는 python -m http.server 8000 --bind 127.0.0.1 --directory site 실행 후 http://127.0.0.1:8000/engine-preview/check.html 로 확인한다. 서비스 워커는 해당 폴더 이하에 적용되므로 기존 서비스 워커가 있는 환경은 통합 전 충돌을 점검한다. 배포 전에는 별도의 빈 출력 폴더를 사용하고 시험용 파일을 제외한다.
+
+## 데이터 작성
+
+각 pages 항목은 고유 id, type, title, note를 가진다. notes 배열은 세부 정지 단계별 노트를 덮어쓴다. 배열 순서가 기본 경로다.
+
+| type | 추가 필드 |
+|---|---|
+| cover, info, summary | text, image, 선택적인 유튜브 url |
+| map | image, 다음 확대까지 전체 화면에서 정지 |
+| zoom | 같은 image, focus 배열에 가로와 세로 백분율 및 배율, text |
+| cards | images와 options를 같은 개수로 지정하는 의견 활동 |
+| steps | options 순서대로 누적 시범 및 직접 참여 |
+| process | images, options, details 순서가 같은 과정 사진과 설명. 2~3개 권장 |
+| quiz | options, 0부터 시작하는 answer, hint, reason |
+
+필기 문제는 직접 정답을 맞히면 다음에서 시범을 반복하지 않는다. 오답 재시도, 공개 후 연습, 첫 응답은 구분한다. 점수는 브라우저별로 보관한다. 별도 학생 계정이나 통합 성적 관리 기능은 없다. 목차 아래에서 해당 차시 문제은행을 연다.
+
+## 이미지와 변경 파일
+
+python tools/register.py incoming.json 은 명세 배열을 받아 WebP 변환, 내용 기반 이름 부여, 카탈로그 등록을 한다. 주제와 출처는 사람이든 제작 도우미든 원본을 보고 입력해야 한다. 경로는 명세 파일 기준이다. 사용 예시는 아래와 같다.
+
+```json
+[{"subject":"coffee","category":"beans","file":"sample.jpg","author":"촬영자명","source":"원본 주소","license":"확인한 이용 조건","alt":"생두","used":["10"],"max_side":2400,"quality":88}]
+```
+
+tools/changes.py는 site 파일 해시를 candidate.json에 기록한다. 게시가 끝난 목록만 별도로 보관한 뒤 다음 회차에 python tools/changes.py published.json 으로 비교한다. 누락은 검토용으로만 표시하며 삭제하거나 업로드하지 않는다.
+
+## 검수 범위
+
+validation/check.py는 오프라인 새로고침 후 두 모드와 효과 켬 및 끔을 조합하여 정지 순서, 이미지, 진행률, 노트, 기본 글자 크기, 넘침, 진행바 색상, 두 줄 길이, 주요 버튼 겹침을 점검한다. inspection.jpg는 전체 축소 보기다. check에만 지도 이탈, 원위치, 효과 중단, 전체화면, 시범과 기록 보존 등 추가 시나리오가 있다. 새 차시에는 해당 수업 설계표에 맞춘 경로 대조와 개별 활동 검사를 추가한다. 배치 균형, 이미지의 의미, 두 줄 구성, 색상과 전환 품질은 시각 검수한다. 공통 코드 변경 시 전체 재검수한다.
+
+동일 사진을 과정표 내부에서 이동·축소하는 모핑을 지원한다. 임의의 두 사진 사이 모핑, 과목별 신규 활동, 별도 모의시험, GitHub 원격 자동 게시 기능은 포함하지 않는다. 변환·조립·검사는 제작용이며 학생 PC에는 설치할 필요가 없다.
+
+
+## 0.2.0 변경과 검증
+
+- [엔진 시험 페이지](engine-preview/check.html)는 정규 차시 목록과 분리했다. 이 경로의 서비스 워커만 등록한다. 기존 차시와 메인에 스크립트를 추가하지 않는다.
+- validation/check_routes.json을 미리 정의한 경로로 사용한다. 새 차시에는 validation/lessonNN_routes.json을 작성한다. 지정 경로가 없으면 자동 추론 경로만 검사하므로 설계표와의 대조는 별도로 한다.
+- 시험 데이터는 10개 화면으로 구성했다. PC Chromium에서 순차 진행 17단계와 자유 탐색 기본 경로 15단계를 전환 효과 켬·끔으로 검사했다. 상단의 녹색 체크는 저장 완료, 황색 점은 준비 중, 붉은 회전 화살표는 다시 시도다.
+- 새 버전은 준비 완료 후에만 오프라인 경로로 사용한다. cache_test.py는 복사한 임시 사이트에서 이미지 응답 실패를 재현한다.
+- 변경 목록에 포함된 파일만 게시한다. 시험 페이지의 배포 위치는 site/engine-preview/를 저장소의 engine-preview/로 복사한 결과다. 같은 저장소의 assets/를 참조한다. 검토본은 배포용 디렉터리에 추가하지 않는다.
+- 원본 코드의 버전은 커밋과 조립된 data.engine으로 구분한다. 이미지 등록 시 실제 저작자, 이용 조건과 출처를 사용한다. 새 과목은 해당 과목의 테마와 카탈로그를 따로 둔다.

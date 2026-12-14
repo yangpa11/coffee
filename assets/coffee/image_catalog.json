@@ -1,0 +1,501 @@
+{
+  "d75": {
+    "title": "WAE_-_Coffee_cherries_drying_in_Wae_Rebo,_Flores,_Indonesia,_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WAE_-_Coffee_cherries_drying_in_Wae_Rebo%2C_Flores%2C_Indonesia%2C_2019.jpg",
+    "author": "Josep M. Gracia",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1461
+    ],
+    "originalSize": [
+      4288,
+      2848
+    ],
+    "alt": "통째로 말리는 커피 체리",
+    "path": "assets/coffee/beans/d75.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "roast": {
+    "title": "Roasted Coffee Beans Texture.jpg",
+    "author": "freestock.ca",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Coffee_Beans_Texture.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1760,
+      1173
+    ],
+    "originalSize": [
+      1800,
+      1200
+    ],
+    "imageType": "photo",
+    "alt": "볶은 원두",
+    "path": "assets/coffee/beans/roast.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "r22": {
+    "title": "A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg",
+    "author": "Jameswasswa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      6000,
+      4000
+    ],
+    "alt": "원두를 볶는 로스터",
+    "path": "assets/coffee/equipment/r22.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "St2": {
+    "title": "Strawberry_sliced.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Strawberry_sliced.jpg",
+    "author": "Paolo Neo",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "size": [
+      1048,
+      1385
+    ],
+    "originalSize": [
+      1048,
+      1385
+    ],
+    "alt": "딸기 단면",
+    "path": "assets/coffee/sensory/St2.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "lemon": {
+    "title": "Lemon_-_whole_and_split.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      6000,
+      4000
+    ],
+    "alt": "레몬",
+    "path": "assets/coffee/sensory/lemon.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Su1": {
+    "title": "Würfelzucker_--_2018_--_3582.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3582.jpg",
+    "author": "Dietmar Rabich / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      5472,
+      3648
+    ],
+    "alt": "각설탕",
+    "path": "assets/coffee/sensory/Su1.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Da1": {
+    "title": "2023_Gorzka_czekolada.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Gorzka_czekolada.jpg",
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1305
+    ],
+    "originalSize": [
+      3840,
+      2278
+    ],
+    "alt": "다크초콜릿",
+    "path": "assets/coffee/sensory/Da1.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "petal": {
+    "title": "Rose_flower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rose_flower.jpg",
+    "author": "Paolo Neo",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "size": [
+      2048,
+      1536
+    ],
+    "originalSize": [
+      2048,
+      1536
+    ],
+    "alt": "장미",
+    "path": "assets/coffee/sensory/petal.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "flower": {
+    "title": "Jasminum_sambac.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jasminum_sambac.jpg",
+    "author": "Jun's World",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "size": [
+      768,
+      1024
+    ],
+    "originalSize": [
+      768,
+      1024
+    ],
+    "alt": "재스민",
+    "path": "assets/coffee/sensory/flower.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "St1": {
+    "title": "Fraises_1_Luc_Viatour.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fraises_1_Luc_Viatour.jpg",
+    "author": "Luc Viatour",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      1575,
+      1900
+    ],
+    "originalSize": [
+      2345,
+      2828
+    ],
+    "alt": "딸기",
+    "path": "assets/coffee/sensory/St1.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Or1": {
+    "title": "Oranges_-_whole-halved-segment.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      6000,
+      4000
+    ],
+    "alt": "오렌지",
+    "path": "assets/coffee/sensory/Or1.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Ap1": {
+    "title": "Honeycrisp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Honeycrisp.jpg",
+    "author": "Jonathunder",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      1900,
+      1900
+    ],
+    "originalSize": [
+      2176,
+      2176
+    ],
+    "alt": "사과",
+    "path": "assets/coffee/sensory/Ap1.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Almonds1": {
+    "title": "Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "아몬드",
+    "path": "assets/coffee/sensory/Almonds1.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "spice": {
+    "title": "Cinnamomum_verum_spices.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+    "author": "Simon A. Eugster",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      2200,
+      1261
+    ],
+    "originalSize": [
+      4816,
+      2760
+    ],
+    "alt": "계피",
+    "path": "assets/coffee/sensory/spice.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Toast1": {
+    "title": "Toast-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toast-2.jpg",
+    "author": "Rainer Z ...",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      1991,
+      1822
+    ],
+    "originalSize": [
+      1991,
+      1822
+    ],
+    "alt": "구운 빵",
+    "path": "assets/coffee/sensory/Toast1.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Es11": {
+    "title": "Coffee_cup_in_hands_at_a_cafe_during_a_morning_break_with_a_focus_on_espresso_served_on_a_small_plate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_cup_in_hands_at_a_cafe_during_a_morning_break_with_a_focus_on_espresso_served_on_a_small_plate.jpg",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      6048,
+      4032
+    ],
+    "alt": "손에 든 커피잔",
+    "path": "assets/coffee/sensory/Es11.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Es25": {
+    "title": "Espresso_cup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_cup.jpg",
+    "author": "Balise42",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1468
+    ],
+    "originalSize": [
+      3840,
+      2563
+    ],
+    "alt": "에스프레소와 초콜릿",
+    "path": "assets/coffee/sensory/Es25.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Co2": {
+    "title": "CATACION_VALDESIA.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CATACION_VALDESIA.jpg",
+    "author": "Rpdecamps",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "size": [
+      2200,
+      1459
+    ],
+    "originalSize": [
+      2256,
+      1496
+    ],
+    "alt": "커핑 평가",
+    "path": "assets/coffee/sensory/Co2.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Co4": {
+    "title": "Coffee_Cupping-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Cupping-1.jpg",
+    "author": "Visitor7",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      4608,
+      3072
+    ],
+    "alt": "현장의 커핑 테이블",
+    "path": "assets/coffee/sensory/Co4.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Co5": {
+    "title": "Coffee_Cupping-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Cupping-2.jpg",
+    "author": "Visitor7",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      2200,
+      1466
+    ],
+    "originalSize": [
+      3367,
+      2244
+    ],
+    "alt": "커핑 평가자의 손",
+    "path": "assets/coffee/sensory/Co5.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Co6": {
+    "title": "Coffee_Cupping-3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Cupping-3.jpg",
+    "author": "Visitor7",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      2200,
+      1466
+    ],
+    "originalSize": [
+      2975,
+      1983
+    ],
+    "alt": "커핑 스푼",
+    "path": "assets/coffee/sensory/Co6.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Co9": {
+    "title": "Fancy_a_cupper.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fancy_a_cupper.jpg",
+    "author": "DFID - UK Department for International Development",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3888,
+      2592
+    ],
+    "alt": "향을 살피는 평가자",
+    "path": "assets/coffee/sensory/Co9.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "Es5": {
+    "title": "Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "size": [
+      1425,
+      1900
+    ],
+    "originalSize": [
+      3024,
+      4032
+    ],
+    "alt": "그라인더와 원두",
+    "path": "assets/coffee/equipment/Es5.webp",
+    "used": [
+      "09"
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  },
+  "map": {
+    "alt": "카페 조감도",
+    "source": "정교한 스페셜티 카페 디오라마.png · 9차시 제작 원본",
+    "author": "커피교육 프로젝트 · ChatGPT 생성",
+    "license": "프로젝트 수업용 생성 이미지",
+    "path": "assets/coffee/common/map.webp",
+    "used": [
+      "09"
+    ],
+    "size": [
+      1672,
+      941
+    ],
+    "changes": "수업용 WebP 변환 및 크기 최적화"
+  }
+}
