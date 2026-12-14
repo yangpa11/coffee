@@ -21,13 +21,18 @@ function quiz(p){
   if(k)pg.querySelector('.label').append(k===1?'　·　정답 보기':'　·　해설')
  }
  p.options.forEach((o,j)=>{
-  const b=button((j+1)+'　'+o,()=>{
+  const b=button('',()=>{
    answers[i]=j
    const r=log[p.id]??={miss:0,tries:0,practice:0}
    if(exposed.has(i)||r.shown)r.practice++
    else{r.first??=j===p.answer;r.tries++;if(j!==p.answer)r.miss++}
    save();paint()
   },result)
+  if(!p.images&&!data.optionBadges)b.textContent=(j+1)+'　'+o
+  else if(!p.images){
+   if(!o.includes(' · '))el('b',String(j+1),'numQ',b)
+   el('span',o,'optionText',b)
+  }
   if(p.images){
    b.replaceChildren()
    image(p.images[j],b)
@@ -35,8 +40,8 @@ function quiz(p){
    el('b',String(j+1),'',cap);cap.append(o)
   }
   b.disabled=!!k
-  if((k||v===p.answer)&&j===p.answer){b.classList.add('yes');p.images?el('strong','✓ 정답','',b.lastChild):b.append('　✓ 정답')}
-  if(!k&&j===v&&v!==p.answer){b.classList.add('no');p.images?el('strong','↻ 재도전','',b.lastChild):b.append('　↻ 재도전')}
+  if((k||v===p.answer)&&j===p.answer){b.classList.add('yes');p.images?el('strong','✓ 정답','',b.lastChild):data.optionBadges?el('strong','✓ 정답','markQ',b):b.append('　✓ 정답')}
+  if(!k&&j===v&&v!==p.answer){b.classList.add('no');p.images?el('strong','↻ 재도전','',b.lastChild):data.optionBadges?el('strong','재도전','markQ',b):b.append('　↻ 재도전')}
  })
  const row=el('div','','feedback')
  row.setAttribute('aria-live','polite')

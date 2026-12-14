@@ -33,7 +33,13 @@
 #page .feedback,#page .detail{color:#563e30}
 #page .feedback .action{color:#573b2c}
 #page .slots div:not(.filled),#page .options button:not(.yes,.no),#page .sequence button:not(.yes){background:#e0e7cf}
-#page .tiles .tile:nth-child(n+3):not([aria-pressed=true]),#page .tiles .tile:nth-child(2):last-child{background:#dbe3c9}
+/* Only explicitly resolved four-card sets receive a second background. */
+#page .tiles[data-palette]>.tile:not([aria-pressed=true]){background:#f8f0e3;color:#462e22}
+#page .tiles[data-palette=A]>.tile:nth-child(n+3):not([aria-pressed=true]){background:#eddfc9}
+#page .tiles[data-palette=B]>.tile:nth-child(n+3):not([aria-pressed=true]){background:#e4e9d8}
+#page .tiles[data-palette]>.tile[aria-pressed=true]{background:#315739;color:#fff}
+#page .tiles[data-palette]>.tile[aria-pressed=true] p{color:inherit}
+
 #page .reveal{background:#dbe3c9;color:#3c4d29}
 #page .frame[aria-current=true]{background:#c7d4af}
 #page .trail{color:#495634}

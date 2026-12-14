@@ -33,3 +33,18 @@
 - [빨갛게 익은 커피 열매](https://commons.wikimedia.org/wiki/File:Coffee_Ripe_Berries_Red.jpg) · Jyppe Quidores · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · WebP 변환
 - [오스만 이스탄불의 커피하우스 내부](https://commons.wikimedia.org/wiki/File:Depiction_of_an_Ottoman_Coffeehouse.jpg) · Antoine Ignace Melling · 앙투안 이냐스 멜링, 1819년 출간 기록화 · Wikimedia Commons, 퍼블릭 도메인 · WebP 변환
 - 나머지 1차시 이미지는 수업용 생성 자료다. 개별 출처는 image_catalog.json에 기록했다.
+
+## 2차시 · 추가 사진과 그림
+
+- [흰 잔과 받침에 담긴 검은 커피](https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG) · Julius Schorzman · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) · WebP 변환 · A small cup of coffee.JPG
+- [탁자에 놓인 커피 한 잔](https://commons.wikimedia.org/wiki/File:Black-and-white-coffee-cup-mug_(23698833853).jpg) · www.Pixel.la Free Stock Photos · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) · WebP 변환 · Black-and-white-coffee-cup-mug (23698833853).jpg
+- [볶은 커피 원두의 확대 사진](https://commons.wikimedia.org/wiki/File:Peaberry_coffee_beans,_close_up.jpg) · Ragesoss · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) · WebP 변환 · Peaberry coffee beans, close up.jpg
+- 밝은 바탕에 놓인 볶은 커피 원두 · Public domain · https://commons.wikimedia.org/wiki/File:Dark_roasted_coffee_on_white_background.jpg
+- [우유 거품을 얹은 카푸치노 한 잔](https://commons.wikimedia.org/wiki/File:Cappuccino_(26857296790).jpg) · cotterillmike · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) · WebP 변환 · Cappuccino (26857296790).jpg
+- [카페에 앉아 시간을 보내는 손님들](https://commons.wikimedia.org/wiki/File:Busy_people_at_a_coffee_shop_(Unsplash).jpg) · Tim Gouw punttim · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) · WebP 변환 · Busy people at a coffee shop (Unsplash).jpg
+- [카페에서 테이블을 사이에 두고 이야기하는 사람들](https://commons.wikimedia.org/wiki/File:Chatting_in_a_coffee_shop_(Unsplash).jpg) · Nick Hillier nhillier · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) · WebP 변환 · Chatting in a coffee shop (Unsplash).jpg
+- [나란히 놓인 두 잔의 튀르키예식 커피](https://commons.wikimedia.org/wiki/File:%C4%B0ki_fincan_T%C3%BCrk_kahvesi_02.jpg) · Satirdan kahraman · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) · WebP 변환 · İki fincan Türk kahvesi 02.jpg
+- [받침 위의 무늬가 있는 작은 커피 잔](https://commons.wikimedia.org/wiki/File:Fincan.jpg) · Arne Krueger from İstanbul, Turkey · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) · WebP 변환 · Fincan.jpg
+- 탁자에 모여 앉은 사람들을 담은 1674년 영국 커피하우스 기록화 · Public domain · https://commons.wikimedia.org/wiki/File:A_coffee_house_in_the_time_of_Charles_II%2C_1474.png
+- [커피숍 계산대 앞에 서 있는 손님](https://commons.wikimedia.org/wiki/File:Two_men_at_coffee_shop_counter_(Unsplash).jpg) · Jazmin Quaynor jazminantoinette · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) · WebP 변환 · Two men at coffee shop counter (Unsplash).jpg
+- 창가 테이블에 놓인 두 잔의 커피와 수첩 · 수업용 생성 이미지 · 2차시 신규 제작

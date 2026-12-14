@@ -1,0 +1,779 @@
+{
+  "template": "coffee-v3",
+  "optionBadges": true,
+  "id": "lesson02",
+  "title": "커피교육 · 2차시",
+  "subject": "coffee",
+  "home": "https://yangpa11.github.io/coffee/",
+  "references": [
+    [
+      "Specialty Coffee Association · Coffee Taster’s Flavor Wheel",
+      "https://sca.coffee/research/coffee-tasters-flavor-wheel"
+    ],
+    [
+      "World Coffee Research · Sensory Lexicon",
+      "https://worldcoffeeresearch.org/resources/sensory-lexicon"
+    ],
+    [
+      "FDA · Spilling the Beans: How Much Caffeine is Too Much?",
+      "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+    ],
+    [
+      "MedlinePlus · Caffeine",
+      "https://medlineplus.gov/caffeine.html"
+    ],
+    [
+      "Encyclopaedia Britannica · Coffee",
+      "https://www.britannica.com/topic/coffee"
+    ],
+    [
+      "UNESCO · Turkish coffee culture and tradition",
+      "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+    ],
+    [
+      "UNESCO 공식 영상 · Turkish coffee culture and tradition",
+      "https://www.youtube.com/watch?v=CLo_GwNxR1E"
+    ],
+    [
+      "한국커피협회 · 바리스타 2급 자격시험 규정",
+      "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"
+    ]
+  ],
+  "pages": [
+    {
+      "id": "L02-01",
+      "title": "사람들은 왜 커피에 빠졌을까?",
+      "section": "지난 시간과 오늘의 질문",
+      "type": "cover",
+      "note": "[0~1분] 화면을 보여 주고 “같은 카페에 가도 커피를 주문하는 이유가 모두 같을까요?”라고 묻는다. 커피를 마신 경험 없이 카페나 가게에서 본 경험도 이야기할 수 있다.",
+      "focusWord": "커피",
+      "sources": [],
+      "text": "맛과 향, 카페인, 그리고 카페에서 보내는 시간",
+      "detail": "",
+      "image": "table02",
+      "coverLabel": "커피와 일상　 /　 02",
+      "trail": "맛과 향　 /　 카페인　 /　 카페 문화",
+      "titleBreak": "사람들은 왜"
+    },
+    {
+      "id": "L02-02",
+      "title": "오늘 배울 세 가지",
+      "section": "지난 시간과 오늘의 질문",
+      "type": "info",
+      "note": "[1~2분] 학생에게 제목을 함께 읽어 준다. 커피를 찾는 이유를 하나 이상 말하거나 선택하기, 카페인을 쉬운 말로 설명하기, 커피하우스에서 사람들이 한 일을 찾기를 목표로 안내한다.",
+      "focusWord": "세 가지",
+      "sources": [],
+      "group": true,
+      "images": [
+        "l02bean",
+        "l02cup",
+        "l02cafe"
+      ],
+      "options": [
+        "맛과 향",
+        "카페인",
+        "카페 문화"
+      ],
+      "captions": [
+        "커피의 느낌을 말해요.",
+        "잠이 덜 오는 느낌과 연결해요.",
+        "사람들이 모인 이유를 찾아요."
+      ]
+    },
+    {
+      "id": "L02-03",
+      "title": "우리는 칼디 이야기를 어떻게 배웠나요?",
+      "section": "지난 시간 문제 · 칼디와 염소",
+      "type": "quiz",
+      "note": "[2~4분] 보기를 하나씩 읽는다. 전설은 오래 전부터 전해 온 이야기라는 뜻을 다시 확인한 뒤, 사람이 많이 마시게 된 이유로 넘어간다.",
+      "focusWord": "칼디 이야기",
+      "sources": [
+        [
+          "Encyclopaedia Britannica · Coffee",
+          "https://www.britannica.com/topic/coffee"
+        ]
+      ],
+      "options": [
+        "커피를 발견한 사람을 확인한 기록",
+        "커피 발견과 관련해 전해 오는 이야기",
+        "최초의 카페 메뉴에 관한 기록"
+      ],
+      "answer": 1,
+      "reason": "칼디와 염소 이야기는 전설이에요. 최초로 커피를 발견한 사람은 확인되지 않았어요.",
+      "hint": "칼디가 등장한 이야기를 전설이라고 불렀어요."
+    },
+    {
+      "id": "L02-04",
+      "title": "커피는 여러 곳으로 퍼졌어요",
+      "section": "지난 시간에 배운 큰 흐름",
+      "type": "process",
+      "note": "[4~5분] 1차시 경로를 간단히 복습한다. 지명이 어려우면 교사가 왼쪽에서 오른쪽으로 읽는다. 간략화한 흐름이며 역사적 전파 경로에는 여러 갈래가 있다.",
+      "focusWord": "여러 곳",
+      "sources": [
+        [
+          "Encyclopaedia Britannica · Coffee",
+          "https://www.britannica.com/topic/coffee"
+        ]
+      ],
+      "images": [
+        "ethiopia",
+        "yemen",
+        "europe"
+      ],
+      "options": [
+        "에티오피아",
+        "예멘",
+        "여러 지역"
+      ],
+      "details": [
+        "커피나무의 기원",
+        "초기 커피 재배와 음용",
+        "커피와 커피하우스가 퍼짐"
+      ]
+    },
+    {
+      "id": "L02-05",
+      "cardPurpose": "culture",
+      "title": "사람들은 언제 카페에 갈까요?",
+      "section": "지난 시간과 오늘의 질문",
+      "type": "cards",
+      "note": "[5~7분] 해당하는 보기를 여러 개 고를 수 있다. 한 가지 예만 말하거나 가리키는 것도 허용한다. 자기 경험을 밝히기가 부담스러우면 주위에서 본 장면을 선택하게 한다.",
+      "focusWord": "언제",
+      "sources": [],
+      "options": [
+        "좋아하는 음료를 마실 때",
+        "친구와 만날 때",
+        "조용히 쉬고 싶을 때",
+        "잠깐 기다릴 곳이 필요할 때"
+      ],
+      "images": [
+        "l02latte",
+        "l02talk",
+        "l02mug",
+        "l02cafe"
+      ],
+      "prompt": "주변에서 본 모습을 골라 보세요."
+    },
+    {
+      "id": "L02-06",
+      "title": "커피를 찾는 네 가지 이유",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[7~8분] 네 가지가 모든 사람에게 해당하는 것은 아니다. 다음에 맛과 향부터 시작해 차례로 이유를 찾아볼 것이라고 예고한다.",
+      "focusWord": "네 가지",
+      "sources": [],
+      "group": true,
+      "images": [
+        "l02bean",
+        "l02cup",
+        "l02mug",
+        "l02talk"
+      ],
+      "options": [
+        "맛과 향",
+        "카페인",
+        "습관",
+        "사람과 공간"
+      ],
+      "captions": [
+        "커피의 풍미를 좋아해요.",
+        "잠이 덜 오는 느낌을 기대해요.",
+        "쉬는 시간 같은 일과와 연결돼요.",
+        "만남이나 대화를 위해 찾아요."
+      ]
+    },
+    {
+      "id": "L02-07",
+      "title": "카페에 들어서자 향이 나요",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[8~9분] “민수가 카페 문을 열었어요. 음료를 마시기 전에 커피 냄새가 났어요.”라고 읽는다. 학생이 떠올리기 어렵다면 빵집의 냄새처럼 익숙한 예를 들고, 냄새를 맡기 어려운 학생에게도 말이나 보기로 답하도록 지원한다.",
+      "focusWord": "향",
+      "sources": [],
+      "text": "마시기 전에도 코로 향을 느낄 수 있어요.",
+      "detail": "민수는 카페 문을 열고 커피 향을 먼저 느꼈어요.",
+      "image": "l02counter",
+      "layout": "A",
+      "titleBreak": "카페에",
+      "bodyBreak": "마시기 전에도",
+      "focusBody": "코"
+    },
+    {
+      "id": "L02-08",
+      "title": "볶은 원두에서 커피 향이 나요",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[9~10분] 커피콩에 열을 가해 볶는 일을 로스팅이라고 부른다. 이 시간에는 과정이나 기계보다 ‘볶는다’와 ‘향이 생긴다’를 연결한다. 후반 차시에서 로스팅을 더 배운다.",
+      "focusWord": "원두",
+      "sources": [
+        [
+          "Encyclopaedia Britannica · Coffee",
+          "https://www.britannica.com/topic/coffee"
+        ],
+        [
+          "World Coffee Research · Sensory Lexicon",
+          "https://worldcoffeeresearch.org/resources/sensory-lexicon"
+        ]
+      ],
+      "text": "커피콩을 볶는 일을 로스팅이라고 해요.",
+      "detail": "볶는 동안 원두의 색과 향이 달라져요.",
+      "image": "l02bean",
+      "layout": "A",
+      "titleBreak": "볶은 원두에서",
+      "bodyBreak": "커피콩을 볶는 일을",
+      "focusBody": "로스팅"
+    },
+    {
+      "id": "L02-09",
+      "title": "향과 맛은 어떻게 느낄까요?",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[10~11분] 수업에서 향은 코로 느낀다고, 단맛·쓴맛 같은 기본 맛은 입에서 느낀다고 쉽게 설명한다. 마실 때에도 향이 함께 느껴져 전체 풍미가 만들어진다는 점을 덧붙인다.",
+      "focusWord": "향과 맛",
+      "sources": [
+        [
+          "Specialty Coffee Association · Coffee Taster’s Flavor Wheel",
+          "https://sca.coffee/research/coffee-tasters-flavor-wheel"
+        ],
+        [
+          "World Coffee Research · Sensory Lexicon",
+          "https://worldcoffeeresearch.org/resources/sensory-lexicon"
+        ]
+      ],
+      "group": true,
+      "images": [
+        "Co9",
+        "Es11"
+      ],
+      "options": [
+        "향",
+        "맛"
+      ],
+      "captions": [
+        "코로 맡는 커피 냄새",
+        "입에서 느끼는 쓴맛, 단맛 등"
+      ]
+    },
+    {
+      "id": "L02-10",
+      "title": "커피도 음료마다 느낌이 달라요",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[11~12분] 두 사진을 같은 기준으로 비교한다. 왼쪽은 우유를 넣지 않은 블랙커피의 예, 오른쪽은 우유 거품을 올린 카푸치노의 예다. 3차시 메뉴 비교의 맛보기로 활용한다.",
+      "focusWord": "느낌",
+      "sources": [],
+      "group": true,
+      "images": [
+        "l02cup",
+        "l02latte"
+      ],
+      "options": [
+        "블랙커피",
+        "카푸치노"
+      ],
+      "captions": [
+        "우유를 넣지 않은 커피",
+        "우유와 우유 거품이 들어간 커피"
+      ]
+    },
+    {
+      "id": "L02-11",
+      "title": "향을 익숙한 말로 표현해요",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[12~13분] 향을 고소하다, 과일을 떠올리게 한다, 초콜릿을 닮았다 등으로 표현할 수 있다고 안내한다. 비교하는 말이므로 실제 재료가 들어갔는지는 메뉴 설명이나 표시 사항을 따로 보아야 한다.",
+      "focusWord": "익숙한 말",
+      "sources": [
+        [
+          "Specialty Coffee Association · Coffee Taster’s Flavor Wheel",
+          "https://sca.coffee/research/coffee-tasters-flavor-wheel"
+        ],
+        [
+          "World Coffee Research · Sensory Lexicon",
+          "https://worldcoffeeresearch.org/resources/sensory-lexicon"
+        ]
+      ],
+      "text": "커피 향을 과일이나 초콜릿에 빗대어 말하기도 해요.",
+      "detail": "향을 떠올리기 쉬운 말로 설명하는 방법이에요.",
+      "image": "Es25",
+      "layout": "B",
+      "titleBreak": "향을",
+      "bodyBreak": "커피 향을 과일이나",
+      "focusBody": "초콜릿"
+    },
+    {
+      "id": "L02-12",
+      "title": "점심 뒤, 잠이 쏟아졌어요",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[13~14분] “점심을 먹고 졸린 지수는 커피를 찾았어요.”라고 읽는다. 졸릴 때 커피를 마시라고 안내하는 시간이 아니므로 쉬는 것, 물 마시기 등 다양한 행동을 편하게 이야기한다.",
+      "focusWord": "점심 뒤",
+      "sources": [],
+      "text": "지수는 잠이 덜 오기를 기대했어요.",
+      "detail": "사람들이 커피를 찾는 이유 중 하나예요.",
+      "image": "Es11",
+      "layout": "A",
+      "titleBreak": "점심 뒤,",
+      "bodyBreak": "지수는 잠이",
+      "focusBody": "덜 오기"
+    },
+    {
+      "id": "L02-13",
+      "title": "카페인은 어떤 성분일까요?",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[14~15분] 카페인은 커피에 자연적으로 들어 있을 수 있는 성분이다. 사람에 따라 느끼는 정도가 다르며, 커피 잔의 크기나 음료에 따라 함량도 달라질 수 있다. 섭취량을 정하거나 시음을 하는 시간이 아니다.",
+      "focusWord": "카페인",
+      "sources": [
+        [
+          "FDA · Spilling the Beans: How Much Caffeine is Too Much?",
+          "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+        ],
+        [
+          "MedlinePlus · Caffeine",
+          "https://medlineplus.gov/caffeine.html"
+        ]
+      ],
+      "text": "카페인은 커피에 들어 있는 성분이에요.",
+      "detail": "잠이 덜 오는 느낌이 일시적으로 나타날 수 있어요.",
+      "image": "l02cup",
+      "layout": "C",
+      "bodyBreak": "카페인은 커피에",
+      "focusBody": "성분"
+    },
+    {
+      "id": "L02-14",
+      "title": "카페인의 느낌은 잠깐이에요",
+      "section": "맛·향과 카페인",
+      "type": "process",
+      "note": "[15~16분] ‘덜 졸리게 느껴질 수 있다’를 함께 읽는다. 몸에는 휴식과 잠이 계속 필요하며, 늦게 마시면 잠드는 데 영향을 받을 수도 있다고 설명한다.",
+      "focusWord": "잠깐",
+      "sources": [
+        [
+          "FDA · Spilling the Beans: How Much Caffeine is Too Much?",
+          "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+        ],
+        [
+          "MedlinePlus · Caffeine",
+          "https://medlineplus.gov/caffeine.html"
+        ]
+      ],
+      "images": [
+        "l02cup",
+        "Es11",
+        "l02mug"
+      ],
+      "options": [
+        "카페인이 든 커피",
+        "덜 졸릴 수 있음",
+        "시간이 지남"
+      ],
+      "details": [
+        "음료를 마심",
+        "사람마다 느낌이 다름",
+        "몸에는 휴식과 잠이 필요함"
+      ]
+    },
+    {
+      "id": "L02-15",
+      "title": "디카페인은 무엇일까요?",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[16~17분] 디카페인은 카페인을 줄인 커피를 가리킨다. 소량이 남을 수 있으며, 메뉴를 주문할 때 ‘디카페인으로 바꿀 수 있나요?’라고 물어볼 수 있다. 사진은 일반적인 커피 잔 예시이다.",
+      "focusWord": "디카페인",
+      "sources": [
+        [
+          "FDA · Spilling the Beans: How Much Caffeine is Too Much?",
+          "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+        ]
+      ],
+      "text": "카페인을 줄인 커피를 디카페인 커피라고 해요.",
+      "detail": "카페인이 조금 남아 있을 수 있어요.",
+      "image": "table02",
+      "layout": "C",
+      "bodyBreak": "카페인을 줄인 커피를",
+      "focusBody": "디카페인"
+    },
+    {
+      "id": "L02-16",
+      "title": "디카페인 커피에는 카페인이 전혀 없어요.",
+      "section": "카페인 OX 퀴즈",
+      "type": "quiz",
+      "note": "[17~19분] 학생에게 O/X를 가리키거나 말하도록 하고, ‘줄였다’와 ‘완전히 없앴다’가 다른 상황임을 설명한다.",
+      "focusWord": "디카페인",
+      "sources": [
+        [
+          "FDA · Spilling the Beans: How Much Caffeine is Too Much?",
+          "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+        ]
+      ],
+      "options": [
+        "O · 맞아요",
+        "X · 아니에요"
+      ],
+      "answer": 1,
+      "reason": "디카페인은 카페인을 줄인 커피예요. 소량이 남아 있을 수 있어요.",
+      "hint": "카페인을 줄인다는 말과 전혀 없다는 말은 같을까요?"
+    },
+    {
+      "id": "L02-17",
+      "title": "향이 진하면 카페인도 많을까요?",
+      "section": "맛·향과 카페인",
+      "type": "info",
+      "note": "[19~20분] 향이나 맛의 강도는 카페인 양을 보여 주는 눈금이 아니다. 표시된 함량이 있다면 숫자를 확인하고, 필요하면 매장에 물어볼 수 있다고 설명한다.",
+      "focusWord": "카페인",
+      "sources": [
+        [
+          "FDA · Spilling the Beans: How Much Caffeine is Too Much?",
+          "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+        ]
+      ],
+      "text": "향이나 맛만으로 카페인 양을 알 수 없어요.",
+      "detail": "카페인 양은 음료 종류와 잔 크기에 따라 달라질 수 있어요.",
+      "image": "l02dark",
+      "layout": "C",
+      "bodyBreak": "향이나 맛만으로",
+      "focusBody": "알 수 없어요"
+    },
+    {
+      "id": "L02-18",
+      "title": "쉬는 시간에 떠오르는 음료",
+      "section": "일상의 습관과 커피 문화",
+      "type": "info",
+      "note": "[20~21분] “지수는 오후 쉬는 시간이 되면 따뜻한 음료가 떠올라요.”라고 읽는다. 매일 비슷한 시간에 되풀이하는 행동을 ‘일상의 습관’으로 설명한다. 물이나 차를 마시는 습관도 같은 예가 될 수 있다.",
+      "focusWord": "쉬는 시간",
+      "sources": [],
+      "text": "같은 시간에 반복하면 일상의 습관이 될 수 있어요.",
+      "detail": "따뜻한 음료 한 잔을 쉬는 시간과 연결하는 사람도 있어요.",
+      "image": "l02mug",
+      "layout": "A",
+      "titleBreak": "쉬는 시간에",
+      "bodyBreak": "같은 시간에 반복하면",
+      "focusBody": "습관"
+    },
+    {
+      "id": "L02-19",
+      "title": "손님에게 커피를 내어 주었어요",
+      "section": "일상의 습관과 커피 문화",
+      "type": "info",
+      "note": "[21~22분] 튀르키예식 커피 문화에서는 커피 대접이 환대와 우정을 표현하는 방법으로 여겨진다. ‘환대’는 손님을 반갑게 맞이한다는 뜻임을 설명한다. 모든 가정이나 가게가 같은 방식으로 대접한다고 일반화하지 않는다.",
+      "focusWord": "손님",
+      "sources": [
+        [
+          "UNESCO · Turkish coffee culture and tradition",
+          "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+        ],
+        [
+          "UNESCO 공식 영상 · Turkish coffee culture and tradition",
+          "https://www.youtube.com/watch?v=CLo_GwNxR1E"
+        ]
+      ],
+      "text": "튀르키예에서는 커피로 손님을 반갑게 맞이하는 문화가 있어요.",
+      "detail": "커피 한 잔으로 환영하는 마음을 보여 줘요.",
+      "image": "l02turkish",
+      "layout": "B",
+      "titleBreak": "손님에게",
+      "bodyBreak": "튀르키예에서는 커피로",
+      "focusBody": "반갑게"
+    },
+    {
+      "id": "L02-20",
+      "title": "옛 커피하우스에서 사람들은 뭘 했을까요?",
+      "section": "일상의 습관과 커피 문화",
+      "type": "info",
+      "note": "[22~23분] 1674년 영국 커피하우스를 그린 기록화다. 사람들의 자리와 손에 든 잔을 차례대로 짚는다. 여러 지역의 커피하우스에서 대화와 소식 교류가 이루어졌지만, 이 그림은 영국의 사례임을 명시한다.",
+      "focusWord": "커피하우스",
+      "sources": [
+        [
+          "Encyclopaedia Britannica · Coffee",
+          "https://www.britannica.com/topic/coffee"
+        ],
+        [
+          "UNESCO · Turkish coffee culture and tradition",
+          "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+        ]
+      ],
+      "text": "커피를 마시며 이야기하거나 소식을 나눴어요.",
+      "detail": "그림에서 사람들이 어디에 모여 있는지 찾아보세요.",
+      "image": "l02london",
+      "layout": "B",
+      "titleBreak": "옛 커피하우스에서",
+      "bodyBreak": "커피를 마시며",
+      "focusBody": "소식"
+    },
+    {
+      "id": "L02-21",
+      "title": "옛 커피하우스와 오늘날 카페",
+      "section": "일상의 습관과 커피 문화",
+      "type": "info",
+      "note": "[23~24분] 두 화면에서 사람의 행동을 관찰한다. 옛날에도 오늘날에도 모여 이야기를 할 수 있다는 공통점을 찾는다. 카페의 용도는 공간과 시대에 따라 다양하다고 안내한다.",
+      "focusWord": "오늘날 카페",
+      "sources": [
+        [
+          "Encyclopaedia Britannica · Coffee",
+          "https://www.britannica.com/topic/coffee"
+        ],
+        [
+          "UNESCO · Turkish coffee culture and tradition",
+          "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+        ]
+      ],
+      "group": true,
+      "images": [
+        "l02london",
+        "l02talk"
+      ],
+      "options": [
+        "옛 커피하우스",
+        "오늘날 카페"
+      ],
+      "captions": [
+        "대화하고 소식을 나눴어요.",
+        "만나거나 쉬는 시간을 보내요."
+      ]
+    },
+    {
+      "id": "L02-22",
+      "title": "영상에서 두 가지를 찾아보세요",
+      "section": "일상의 습관과 커피 문화",
+      "type": "info",
+      "note": "[24~25분] 시청 전에 관찰 과제 두 가지를 읽는다. 커피를 어떤 잔에 담는지, 사람들은 커피를 나누며 무엇을 하는지 찾아보도록 안내한다. 수업에서는 장면을 먼저 보고 필요한 말은 교사가 짧게 풀어 준다.",
+      "focusWord": "두 가지",
+      "sources": [
+        [
+          "UNESCO 공식 영상 · Turkish coffee culture and tradition",
+          "https://www.youtube.com/watch?v=CLo_GwNxR1E"
+        ]
+      ],
+      "text": "무엇에 커피를 담나요? 사람들은 커피와 함께 무엇을 하나요?",
+      "detail": "작은 잔과 커피를 나누는 모습에 주목해요.",
+      "image": "l02fincan",
+      "layout": "C",
+      "bodyBreak": "무엇에 커피를 담나요?",
+      "focusBody": "커피와 함께"
+    },
+    {
+      "id": "L02-23",
+      "title": "영상 · 튀르키예의 커피 문화",
+      "section": "영상으로 보는 커피 문화",
+      "type": "info",
+      "note": "[25~33분] UNESCO 공식 유튜브 영상 「Turkish coffee culture and tradition」(원본 10분)을 새 탭에서 연다. 수업에서는 0:00~8:00을 권장하며, 8:00에 교사가 멈춘 뒤 수업 화면으로 돌아온다. 작은 커피 잔과 사람들이 커피를 내고 나누는 모습에 주목시킨다. 시청에는 인터넷 연결이 필요하다.",
+      "focusWord": "튀르키예",
+      "sources": [
+        [
+          "UNESCO · Turkish coffee culture and tradition",
+          "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+        ],
+        [
+          "UNESCO 공식 영상 · Turkish coffee culture and tradition",
+          "https://www.youtube.com/watch?v=CLo_GwNxR1E"
+        ],
+        [
+          "Encyclopaedia Britannica · Coffee",
+          "https://www.britannica.com/topic/coffee"
+        ],
+        [
+          "World Coffee Research · Sensory Lexicon",
+          "https://worldcoffeeresearch.org/resources/sensory-lexicon"
+        ]
+      ],
+      "text": "작은 잔과 커피를 함께하는 모습을 찾아보세요.",
+      "detail": "",
+      "image": "l02turkish",
+      "url": "https://www.youtube.com/watch?v=CLo_GwNxR1E",
+      "videoGuide": "UNESCO · 권장 구간 00:00~08:00\n8분에 멈추고 수업 탭으로 돌아오세요.",
+      "layout": "B",
+      "titleBreak": "영상 ·",
+      "bodyBreak": "작은 잔과 커피를",
+      "focusBody": "작은 잔"
+    },
+    {
+      "id": "L02-24",
+      "title": "손님에게 커피를 내어 주는 행동은 무엇을 보여 줄까요?",
+      "section": "영상 뒤 질문 · 커피를 나누는 이유",
+      "type": "quiz",
+      "note": "[33~35분] 정답을 고른 뒤 두 번째 근거로 영상 속 잔, 함께 앉은 사람, 대접하는 동작 가운데 기억나는 것을 하나 고르게 한다.",
+      "focusWord": "커피",
+      "sources": [
+        [
+          "UNESCO · Turkish coffee culture and tradition",
+          "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+        ],
+        [
+          "UNESCO 공식 영상 · Turkish coffee culture and tradition",
+          "https://www.youtube.com/watch?v=CLo_GwNxR1E"
+        ]
+      ],
+      "options": [
+        "손님을 반갑게 맞는 마음",
+        "항상 같은 음료만 마시려는 마음",
+        "커피콩을 더 오래 보관하려는 마음"
+      ],
+      "answer": 0,
+      "reason": "커피를 대접해 손님을 반갑게 맞는 마음을 표현할 수 있어요.",
+      "hint": "손님을 맞이하는 장면을 떠올려 보세요."
+    },
+    {
+      "id": "L02-25",
+      "title": "카페에서 보내는 시간",
+      "section": "활동과 핵심정리",
+      "type": "info",
+      "note": "[35~36분] 커피를 즐기지 않아도 카페에서 만나거나 잠시 쉬는 사람의 예를 든다. 매장마다 이용 규칙이 다를 수 있지만 오늘의 핵심은 커피가 만남을 이어주는 문화가 되기도 했다는 점이다.",
+      "focusWord": "시간",
+      "sources": [],
+      "text": "카페는 사람을 만나거나 잠깐 쉬어 가는 곳이기도 해요.",
+      "detail": "같은 카페를 다른 이유로 이용할 수 있어요.",
+      "image": "l02talk",
+      "layout": "B",
+      "titleBreak": "카페에서",
+      "bodyBreak": "카페는 사람을 만나거나",
+      "focusBody": "쉬어 가는 곳"
+    },
+    {
+      "id": "L02-26",
+      "title": "어떤 이유에 더 가까울까요?",
+      "section": "활동과 핵심정리",
+      "type": "info",
+      "note": "[36~38분] 사례를 한 번에 하나씩 읽고 제목을 가리키거나 누르게 한다. 실제 생활에서는 이유가 겹칠 수 있지만 여기서는 각 문장에 직접 드러난 단서로 고른다. 학생이 다른 이유를 이야기하면 해당 단서를 다시 함께 찾는다.",
+      "focusWord": "이유",
+      "sources": [],
+      "cases": [
+        [
+          "커피의 고소한 냄새가 좋아요.",
+          0,
+          "커피 냄새를 좋아한다고 했어요."
+        ],
+        [
+          "졸려서 잠이 덜 오기를 기대해요.",
+          1,
+          "잠이 덜 오는 느낌을 기대한다고 했어요."
+        ],
+        [
+          "늘 같은 쉬는 시간에 음료를 마셔요.",
+          2,
+          "같은 시간에 반복한다고 했어요."
+        ],
+        [
+          "친구와 이야기하려고 카페에 갔어요.",
+          3,
+          "친구와 만나고 이야기한다고 했어요."
+        ]
+      ],
+      "options": [
+        "맛과 향",
+        "카페인",
+        "습관",
+        "사람과 공간"
+      ],
+      "prompt": "문장을 읽고 가장 가까운 이유를 고르세요."
+    },
+    {
+      "id": "L02-27",
+      "title": "커피에 들어 있고 잠이 덜 오는 느낌과 관련 있는 것은?",
+      "section": "바리스타 2급 예상문제 ① · 자체 제작",
+      "type": "quiz",
+      "note": "[38~40분] 학생용 자체 예상문제다. ‘느낌’, ‘일시적’에 주목시키고 카페인이 잠을 대신한다는 식으로 설명하지 않는다.",
+      "focusWord": "잠이 덜 오는",
+      "sources": [
+        [
+          "FDA · Spilling the Beans: How Much Caffeine is Too Much?",
+          "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+        ],
+        [
+          "MedlinePlus · Caffeine",
+          "https://medlineplus.gov/caffeine.html"
+        ],
+        [
+          "한국커피협회 · 바리스타 2급 자격시험 규정",
+          "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"
+        ]
+      ],
+      "options": [
+        "카페인",
+        "칼슘",
+        "전분",
+        "우유 거품"
+      ],
+      "answer": 0,
+      "reason": "카페인은 커피에 들어 있는 성분이에요. 잠이 덜 오는 느낌이 일시적으로 나타날 수 있어요.",
+      "hint": "디카페인 커피에서 줄이는 성분을 떠올려 보세요.",
+      "retry": "커피 속에서 일시적으로 졸음을 덜 느끼게 할 수 있는 성분은?"
+    },
+    {
+      "id": "L02-28",
+      "title": "커피의 향을 설명한 문장 중 알맞은 것은?",
+      "section": "바리스타 2급 예상문제 ② · 자체 제작",
+      "type": "quiz",
+      "note": "[40~42분] 학생용 자체 예상문제다. ① 향과 카페인 함량을 바로 연결할 수 없다. ② 과일 향은 향을 표현하는 말이 될 수 있다. ④ 향은 코로 느낀다.",
+      "focusWord": "커피의 향",
+      "sources": [
+        [
+          "Specialty Coffee Association · Coffee Taster’s Flavor Wheel",
+          "https://sca.coffee/research/coffee-tasters-flavor-wheel"
+        ],
+        [
+          "World Coffee Research · Sensory Lexicon",
+          "https://worldcoffeeresearch.org/resources/sensory-lexicon"
+        ],
+        [
+          "한국커피협회 · 바리스타 2급 자격시험 규정",
+          "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"
+        ]
+      ],
+      "options": [
+        "향이 진하면 카페인이 반드시 많다.",
+        "과일 향이 느껴지면 원두에 과일을 섞은 것이다.",
+        "원두를 볶는 과정에서 향이 달라질 수 있다.",
+        "쓴맛과 향은 모두 혀에서만 느낀다."
+      ],
+      "answer": 2,
+      "reason": "커피콩을 볶는 과정에서 향이 달라질 수 있어요.",
+      "hint": "원두를 볶기 전과 후의 향을 비교해 보세요.",
+      "retry": "원두의 향과 맛에 대한 설명으로 옳은 것은?"
+    },
+    {
+      "id": "L02-29",
+      "title": "오늘 꼭 기억할 네 가지",
+      "section": "활동과 핵심정리",
+      "type": "info",
+      "note": "[42~44분] 학생이 한 카드를 골라 자기 말로 설명하거나 카드 제목과 사진을 짝지어 말한다. 문장 틀 예시로 ‘사람들은 ___ 때문에 커피를 찾기도 해요’를 제시한다.",
+      "focusWord": "네 가지",
+      "sources": [],
+      "group": true,
+      "images": [
+        "l02bean",
+        "l02cup",
+        "l02mug",
+        "l02talk"
+      ],
+      "options": [
+        "맛과 향",
+        "카페인",
+        "습관",
+        "사람과 공간"
+      ],
+      "captions": [
+        "커피의 풍미를 좋아해요.",
+        "잠이 덜 오는 느낌이 잠시 날 수 있어요.",
+        "일상의 쉬는 시간과 연결돼요.",
+        "만나고 대화하기도 해요."
+      ]
+    },
+    {
+      "id": "L02-30",
+      "title": "다음 시간 · 카페 메뉴",
+      "section": "활동과 핵심정리",
+      "type": "summary",
+      "note": "[44~45분] “다음 시간에는 카페 메뉴를 살펴봅니다. 한 번 본 적 있는 메뉴를 말하거나 떠올려 보세요.”라고 마무리한다. 특정 음료를 구매하거나 마시게 하는 과제는 제시하지 않는다.",
+      "focusWord": "카페 메뉴",
+      "sources": [],
+      "text": "카페에는 왜 이렇게 많은 메뉴가 있을까?",
+      "detail": "커피가 어떤 재료를 만나 여러 음료가 되는지 알아봐요.",
+      "image": "l02latte",
+      "layout": "B",
+      "titleBreak": "다음 시간 ·",
+      "bodyBreak": "카페에는 왜 이렇게",
+      "focusBody": "많은 메뉴"
+    }
+  ]
+}

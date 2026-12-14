@@ -65,7 +65,7 @@ button.pin:active:not(:disabled){transform:translate(-50%,-50%)}
 .tiles,.slots{display:flex;gap:30px}.tile,.slots div{flex:1;min-width:0;text-align:center;font-size:40px;background:#fffaf1;border-radius:26px;padding:25px}
 .tile img{width:100%;height:390px;object-fit:contain;border-radius:16px;display:block;margin-bottom:20px}
 .tile p{font-size:31px;margin-top:18px}.tile[aria-pressed=true],.slots .filled{background:#395635;color:white}
-.tile:nth-last-child(4) img,.tile:nth-last-child(4)~.tile img{height:255px}
+.tiles:has(>:nth-child(4)) .tile img{height:255px}
 .reveal{align-self:center;min-width:350px;margin:6px 0;height:90px}
 .visual .options{display:flex}.visual .options button{flex:1;text-align:center;min-width:0;font-size:34px;padding:18px}
 .visual .options img{width:100%;object-fit:contain;height:260px;display:block;margin-bottom:14px}
@@ -84,7 +84,7 @@ button.pin:active:not(:disabled){transform:translate(-50%,-50%)}
 #page.visual .options button{text-align:left;padding-inline:28px;font-size:31px}
 #page.visual .options button img{margin-bottom:20px}
 #page .options button{white-space:nowrap}
-#page .options .no{font-size:30px}
+
 #page .options .yes{background:#315739}
 #page .options button:active{transform:none}
 #inside .review{width:100%}

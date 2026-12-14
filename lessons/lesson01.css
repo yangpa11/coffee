@@ -8,7 +8,6 @@
 #page[data-stop="L01-05-0"] .words p{font-size:53px}
 #page[data-stop="L01-06-0"] .picture img,#page[data-stop="L01-07-0"] .picture img{object-position:center;mask-image:linear-gradient(90deg,transparent,#000 26%)}
 #page[data-stop="L01-18-0"] h1{font-size:66px}
-#page[data-stop="L01-29-0"] .tiles .tile:nth-child(n+3){background:#d0dbba}
 #page[data-stop^="L01-08"] .extra{max-width:610px}
 #page[data-stop^="L01-22"] .extra{max-width:650px}
 #page[data-stop^="L01-22"] .words p{font-size:55px}

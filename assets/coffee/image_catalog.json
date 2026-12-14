@@ -739,5 +739,258 @@
       "01"
     ],
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "l02cup": {
+    "title": "A small cup of coffee.JPG",
+    "author": "Julius Schorzman",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "size": [
+      1600,
+      1200
+    ],
+    "originalSize": [
+      1600,
+      1200
+    ],
+    "imageType": "photo",
+    "alt": "흰 잔과 받침에 담긴 검은 커피",
+    "path": "assets/coffee/culture/l02-cup.webp",
+    "changes": "WebP 변환 · A small cup of coffee.JPG",
+    "used": [
+      "02"
+    ]
+  },
+  "l02mug": {
+    "title": "Black-and-white-coffee-cup-mug (23698833853).jpg",
+    "author": "www.Pixel.la Free Stock Photos",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black-and-white-coffee-cup-mug_(23698833853).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      1175
+    ],
+    "originalSize": [
+      7360,
+      4912
+    ],
+    "imageType": "photo",
+    "alt": "탁자에 놓인 커피 한 잔",
+    "path": "assets/coffee/culture/l02-mug.webp",
+    "changes": "WebP 변환 · Black-and-white-coffee-cup-mug (23698833853).jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "l02bean": {
+    "title": "Peaberry coffee beans, close up.jpg",
+    "author": "Ragesoss",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peaberry_coffee_beans,_close_up.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1760,
+      1172
+    ],
+    "originalSize": [
+      3122,
+      2079
+    ],
+    "imageType": "photo",
+    "alt": "볶은 커피 원두의 확대 사진",
+    "path": "assets/coffee/culture/l02-bean.webp",
+    "changes": "WebP 변환 · Peaberry coffee beans, close up.jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "l02dark": {
+    "title": "Dark roasted coffee on white background.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dark_roasted_coffee_on_white_background.jpg",
+    "licenseUrl": "",
+    "size": [
+      1280,
+      960
+    ],
+    "originalSize": [
+      1280,
+      960
+    ],
+    "imageType": "photo",
+    "alt": "밝은 바탕에 놓인 볶은 커피 원두",
+    "path": "assets/coffee/culture/l02-dark.webp",
+    "changes": "WebP 변환 · Dark roasted coffee on white background.jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "l02latte": {
+    "title": "Cappuccino (26857296790).jpg",
+    "author": "cotterillmike",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_(26857296790).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1304,
+      1440
+    ],
+    "originalSize": [
+      1820,
+      2010
+    ],
+    "imageType": "photo",
+    "alt": "우유 거품을 얹은 카푸치노 한 잔",
+    "path": "assets/coffee/culture/l02-latte.webp",
+    "changes": "WebP 변환 · Cappuccino (26857296790).jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "l02cafe": {
+    "title": "Busy people at a coffee shop (Unsplash).jpg",
+    "author": "Tim Gouw punttim",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Busy_people_at_a_coffee_shop_(Unsplash).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      1176
+    ],
+    "originalSize": [
+      2912,
+      1945
+    ],
+    "imageType": "photo",
+    "alt": "카페에 앉아 시간을 보내는 손님들",
+    "path": "assets/coffee/culture/l02-cafe.webp",
+    "changes": "WebP 변환 · Busy people at a coffee shop (Unsplash).jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "l02talk": {
+    "title": "Chatting in a coffee shop (Unsplash).jpg",
+    "author": "Nick Hillier nhillier",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chatting_in_a_coffee_shop_(Unsplash).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      1252
+    ],
+    "originalSize": [
+      5345,
+      3803
+    ],
+    "imageType": "photo",
+    "alt": "카페에서 테이블을 사이에 두고 이야기하는 사람들",
+    "path": "assets/coffee/culture/l02-talk.webp",
+    "changes": "WebP 변환 · Chatting in a coffee shop (Unsplash).jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "l02turkish": {
+    "title": "İki fincan Türk kahvesi 02.jpg",
+    "author": "Satirdan kahraman",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%B0ki_fincan_T%C3%BCrk_kahvesi_02.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      1320
+    ],
+    "originalSize": [
+      4000,
+      3000
+    ],
+    "imageType": "photo",
+    "alt": "나란히 놓인 두 잔의 튀르키예식 커피",
+    "path": "assets/coffee/culture/l02-turkish.webp",
+    "changes": "WebP 변환 · İki fincan Türk kahvesi 02.jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "l02fincan": {
+    "title": "Fincan.jpg",
+    "author": "Arne Krueger from İstanbul, Turkey",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fincan.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "size": [
+      1760,
+      1173
+    ],
+    "originalSize": [
+      3054,
+      2036
+    ],
+    "imageType": "photo",
+    "alt": "받침 위의 무늬가 있는 작은 커피 잔",
+    "path": "assets/coffee/culture/l02-fincan.webp",
+    "changes": "WebP 변환 · Fincan.jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "l02london": {
+    "title": "A Coffee House in the Time of Charles II (1674)",
+    "author": "작자 미상, William H. Ukers의 All About Coffee(1922) 수록",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:A_coffee_house_in_the_time_of_Charles_II%2C_1474.png",
+    "licenseUrl": "",
+    "size": [
+      900,
+      600
+    ],
+    "originalSize": [
+      900,
+      600
+    ],
+    "imageType": "reproduction",
+    "alt": "탁자에 모여 앉은 사람들을 담은 1674년 영국 커피하우스 기록화",
+    "path": "assets/coffee/culture/l02-london.webp",
+    "changes": "WebP 변환 · A Coffee House in the Time of Charles II (1674)",
+    "used": [
+      "02"
+    ]
+  },
+  "l02counter": {
+    "title": "Two men at coffee shop counter (Unsplash).jpg",
+    "author": "Jazmin Quaynor jazminantoinette",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_men_at_coffee_shop_counter_(Unsplash).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      989
+    ],
+    "originalSize": [
+      5184,
+      2912
+    ],
+    "imageType": "photo",
+    "alt": "커피숍 계산대 앞에 서 있는 손님",
+    "path": "assets/coffee/culture/l02-counter.webp",
+    "changes": "WebP 변환 · Two men at coffee shop counter (Unsplash).jpg",
+    "used": [
+      "02"
+    ]
+  },
+  "table02": {
+    "path": "assets/coffee/culture/l02-table.webp",
+    "changes": "2차시 표지용 생성 이미지 · WebP 변환",
+    "alt": "창가 테이블에 놓인 두 잔의 커피와 수첩",
+    "author": "OpenAI 이미지 생성",
+    "license": "수업용 생성 이미지",
+    "source": "2차시 신규 제작",
+    "used": [
+      "02"
+    ]
   }
 }

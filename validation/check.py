@@ -1,3 +1,4 @@
+from report import classify
 import os
 from pathlib import Path
 import sys,shutil,json,threading,functools,io
@@ -35,6 +36,9 @@ with sync_playwright() as pw:
   expected=[]
   for page in d['pages']:
    n=1 if page.get('point') else 2 if page['type']=='quiz' and guided else len(page['options']) if page['type']=='steps' else len(page['images'])-1 if page['type']=='process' else 0
+   if page.get('cases'):
+    expected.extend(page['id']+'-'+str(j) for j in range(0,len(page['cases'])*2,1 if guided else 2))
+    continue
    expected.extend(page['id']+'-'+str(j) for j in range(n+1))
   plan=root/'validation'/f'{name}_routes.json'
   if plan.is_file():
@@ -53,7 +57,8 @@ with sync_playwright() as pw:
     issues=ev((root/"validation/design.js").read_text(encoding="utf8"))
     if d.get("template"):issues+=ev((root/"validation/palette.js").read_text(encoding="utf8"))
     issues+=ev((root/"validation/activity.js").read_text(encoding="utf8"))
-    if issues:design.append((stop,issues))
+    issues+=ev((root/'validation/cards.js').read_text(encoding='utf8'))
+    design.extend(classify(stop,issues))
     shots.append(Image.open(io.BytesIO(p.screenshot())).resize((400,225)))
    if name=='check' and effect and guided and stop=='sequence-1':assert ev('pg.querySelectorAll(".sample").length===2')
    if j<len(expected)-1:
@@ -70,7 +75,9 @@ with sync_playwright() as pw:
    sheet=Image.new('RGB',(1200,225*((len(shots)+2)//3)))
    for idx,im in enumerate(shots):sheet.paste(im,(idx%3*400,idx//3*225))
    sheet.save(root/(name+'-inspection.jpg'),quality=90)
-   print('디자인 경고',design)
+   for item in design:print("{level} · 지침 {rule}번 · {stop} · {text}".format(**item))
+   (root/(name+'-design.json')).write_text(json.dumps(design,ensure_ascii=False,indent=2),encoding='utf8')
+   print("오류",sum(x['level']=='오류' for x in design),"경고",sum(x['level']=='경고' for x in design))
   if name=='check':
    key('Home');wait();key('PageDown');wait()
    assert ev("key()")=='cafe-0'
@@ -106,3 +113,5 @@ with sync_playwright() as pw:
  assert not errors,errors
  b.close()
 server.shutdown()
+
+if any(x['level']=='오류' for x in design):raise SystemExit('디자인 오류 수정 후 재검사 필요')

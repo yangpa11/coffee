@@ -65,17 +65,20 @@ function render(p){
  }
  el('div',p.section,'label')
  el('h1',p.title)
+ if(p.cases)return classify(p)
  if(p.group||p.type==='cards'){
-  if(p.type==='cards')el('p','여러 개를 골라도 좋아요.','small')
+  if(p.type==='cards')el('p',(p.prompt?p.prompt+' ':'')+'여러 개를 골라도 좋아요.','small')
   if(!selections.has(i))selections.set(i,new Set())
   const picks=selections.get(i)
   const row=el('div','','tiles')
+  row.dataset.palette=p.images.length===4?(p.cardPalette||'B'):'single'
   p.images.forEach((id,j)=>{
    const b=el(p.group?'div':'button','','tile',row)
    image(id,b);el('strong',(p.type==='cards'&&picks.has(j)?'✓ ':'')+p.options[j],'',b)
    if(p.group)el('p',p.captions[j],'',b)
    else {b.setAttribute('aria-pressed',picks.has(j));b.onclick=()=>{picks.has(j)?picks.delete(j):picks.add(j);paint()}}
   })
+  if(p.type==='cards'&&p.prompt)el('div',picks.size?'선택한 보기 '+picks.size+'개':'','count')
   if(p.reveal)button(k?p.reveal+'　↶':'공통점 확인',()=>jump(i,k?0:1),pg,'reveal')
   return
  }
@@ -135,4 +138,27 @@ function classic(p){
    b.setAttribute('aria-pressed',chosen[i]===j)
   })
  }
+}
+ 
+const casePicks=[]
+function classify(p){
+ const n=Math.floor(k/2),demo=k%2===1,[text,correct,why]=p.cases[n]
+ const picked=casePicks[n], ok=picked===correct
+ pg.classList.add('cases')
+ const question=el('div','','situation')
+ el('b',(demo?'시범　':'')+(n+1)+' / '+p.cases.length,'',question)
+ el('span',text,'',question)
+ const opts=el('div','','categories')
+ p.options.forEach((word,j)=>{
+  const yes=(demo||ok)&&correct===j,no=!demo&&!ok&&j===picked
+  const b=button(word,()=>{casePicks[n]=j;paint()},opts,yes?'yes':no?'no':'action')
+  b.disabled=demo
+  el('span',yes?'✓ 정답':no?'다시 생각해요':'','mark',b)
+ })
+ const row=el('div','','feedback')
+ row.setAttribute('aria-live','polite')
+ el('span',demo||ok?why+(!demo&&casePicks.filter((v,j)=>v===p.cases[j][1]).length===p.cases.length?' 네 사례를 모두 맞혔어요.':''):picked!=null?'문장 속 단서를 다시 찾아보세요.':'','',row)
+ button('다시 하기',()=>{casePicks.length=0;jump(i)},row)
+ if(demo)button('직접 풀기',()=>jump(i,n*2),row)
+ else button('다음 사례',()=>jump(i,k+2),row).disabled=!ok||n===p.cases.length-1
 }

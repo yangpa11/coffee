@@ -50,6 +50,11 @@ function restore(){
 function forward(){
  if(performance.now()<lock)return
  const p=current()
+ if(p.cases){
+  const num=Math.floor(k/2)
+  if(guided&&k%2===0&&casePicks[num]!==p.cases[num][1])return jump(i,k+1)
+  if(num+1<p.cases.length)return jump(i,(num+1)*2)
+ }
  if(p.point&&!k)return jump(i,1)
  if(guided&&p.type==='quiz'&&k<2&&answers[i]!==p.answer){
   exposed.add(i);(log[p.id]??={miss:0,tries:0,practice:0}).shown=true;save();return jump(i,k+1)
@@ -67,7 +72,7 @@ function paint(){
  $('home').hidden=!data.home
  $('num').textContent=(i+1)+' / '+pages.length
  $('bar').style.width=100*(i+1)/pages.length+'%'
- $('book').classList.toggle('active',['quiz','steps','cards'].includes(p.type)||!!p.reveal)
+ $('book').classList.toggle('active',['quiz','steps','cards'].includes(p.type)||!!p.cases||!!p.reveal)
  $('method').textContent=guided?'순차 진행':'자유 탐색'
  $('method').setAttribute('aria-pressed',guided)
  $('prev').disabled=!historyStack.length
@@ -95,9 +100,9 @@ document.addEventListener('keydown',e=>{
   if(dialog.open)return dialog.close()
   return show('강의자 노트',()=>{
    el('h3',current().title,'',inside);el('p',current().notes?.[k]||current().note,'',inside)
-   if(data.references&&(i===0||i===pages.length-1)){
+   if(current().sources?.length||data.references&&(i===0||i===pages.length-1)){
     el('h3','자료 출처', '',inside)
-    for(const [name,url] of data.references){
+    for(const [name,url] of current().sources?.length?current().sources:data.references){
      const a=el('a',name,'',el('p','','',inside));a.href=url;a.target='_blank';a.rel='noopener'
     }
    }

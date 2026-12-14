@@ -12,12 +12,25 @@ def build(name='check',inline=False):
  assert d['id']==name and re.fullmatch('[a-z0-9_-]+',subject)
  catalog=json.loads(read(f'assets/{subject}/image_catalog.json'))
  prefix='engine-preview/' if name=='check' and not inline else ''
- ids=set();media={};files={}
+ ids=set();media={};files={};series={}
  assert d['pages']
  for p in d['pages']:
   assert p['id'] not in ids and p['note'] and p['title'],p
   ids.add(p['id'])
   t=p['type']
+  tiles=modern and t!='quiz' and (p.get('group') or t=='cards')
+  if tiles:
+   assert len(p['images'])==len(p['options'])>0,p['id']
+   if p.get('group'):assert len(p['captions'])==len(p['images']),p['id']
+  four=tiles and len(p['images'])==4
+  if 'cardPalette' in p and (not four or p['cardPalette'] not in ('A','B')):
+   raise ValueError(f"오류 · 402~404 · {p['id']} · A/B는 일반 카드 4개에만 지정")
+  if four:
+   p.setdefault('cardPalette','A' if p.get('cardPurpose') in ('history','culture','story','review') else 'B')
+  if p.get('series'):
+   signature=(p.get('cardPalette','single'),len(p.get('options',[])))
+   if series.setdefault(p['series'],signature)!=signature:
+    raise ValueError(f"오류 · 405 · {p['id']} · 연속 화면의 배색 또는 카드 수 변경")
   assert t in 'cover info quiz cards map zoom summary steps process'.split()
   if t=='quiz':assert 0<=p['answer']<len(p['options']) and p['hint'] and p['reason']
   if t in ('cards','process'):assert len(p['options'])==len(p['images'])>0
@@ -48,7 +61,7 @@ def build(name='check',inline=False):
  shell=read('templates/shell.html')
  if any(q.get('point') for q in d['pages']):d['atlas']='data:image/svg+xml;base64,'+base64.b64encode(read('templates/atlas.svg').encode()).decode()
  d['inline']=inline
- d['engine']='0.3.0-rc3'
+ d['engine']='0.3.0-rc4'
  d['assetRoot']=('../' if prefix else './')+'assets/'
  d['version']=sha((js+css+shell+dump(d)+dump(media)).encode())[:20]
  text='<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(d['title'])+'</title><style>'+css+'</style>'+shell+'<script>const data='+dump(d)+',media='+dump(media)+';\n'+js+'</script></body></html>'
