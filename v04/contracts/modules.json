@@ -1,0 +1,332 @@
+[
+  {
+    "id": "runtime",
+    "depends": [],
+    "phase": 2,
+    "name": "공통 진행",
+    "origin": "core의 jump·forward·back·detour를 분리",
+    "inputs": "현재 정지점, 이력, 순차 위치, 전환 세대",
+    "accept": "다음 1회당 한 상태만 바뀐다",
+    "scope": "lesson"
+  },
+  {
+    "id": "shell",
+    "depends": [
+      "runtime"
+    ],
+    "phase": 2,
+    "name": "화면 틀",
+    "origin": "ui·shell·layout 유지",
+    "inputs": "4차시 틀, 1920×1080, N키, 목차, 진행바",
+    "accept": "모든 표시가 같은 정지점을 읽는다",
+    "scope": "lesson"
+  },
+  {
+    "id": "assets",
+    "depends": [
+      "runtime"
+    ],
+    "phase": 2,
+    "name": "자료 로딩",
+    "origin": "cache·edu-worker 보완",
+    "inputs": "사진 목록, 해시, 우선순위, 준비 상태",
+    "accept": "신버전 실패 시 전버전이 열린다",
+    "scope": "lesson"
+  },
+  {
+    "id": "legacy",
+    "depends": [
+      "shell",
+      "assets"
+    ],
+    "phase": 2,
+    "name": "기존 형식",
+    "origin": "RC7 변환 경계",
+    "inputs": "기존 type·studio·lab·assessment",
+    "accept": "기존 검토본과 별도 출력으로 대조한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "motion",
+    "depends": [
+      "shell"
+    ],
+    "phase": 2,
+    "name": "전환 제어",
+    "origin": "animation 확장",
+    "inputs": "유형, 시간, 효과 설정",
+    "accept": "중단 시 잔상과 이중 입력이 없다",
+    "scope": "lesson"
+  },
+  {
+    "id": "space",
+    "depends": [
+      "motion",
+      "assets"
+    ],
+    "phase": 2,
+    "name": "공간 이동·확대",
+    "origin": "map·zoom·focus 확장",
+    "inputs": "장면 ID, 기준 좌표, 범위, 축척",
+    "accept": "전체 화면에 먼저 멈추고 회전하지 않는다",
+    "scope": "lesson"
+  },
+  {
+    "id": "markers",
+    "depends": [
+      "space"
+    ],
+    "phase": 2,
+    "name": "지도 표식·방문",
+    "origin": "labSeen 확장",
+    "inputs": "현재·다음·방문, 지역 ID",
+    "accept": "방문 순서와 필수 진행 순서를 분리한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "journey",
+    "depends": [
+      "markers"
+    ],
+    "phase": 2,
+    "name": "전체 과정 지도·이야기",
+    "origin": "경로 확장",
+    "inputs": "장면 연결, 이야기 순서, 복귀점",
+    "accept": "디테일에서 원래 위치로 돌아온다",
+    "scope": "lesson"
+  },
+  {
+    "id": "morph",
+    "depends": [
+      "motion",
+      "assets"
+    ],
+    "phase": 2,
+    "name": "동일 대상 모핑",
+    "origin": "processBox·movePhoto 확장",
+    "inputs": "같은 대상 ID, 출발·도착 영역",
+    "accept": "원본 비율과 기준선을 유지한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "expand",
+    "depends": [
+      "morph"
+    ],
+    "phase": 2,
+    "name": "카드 확장",
+    "origin": "신규",
+    "inputs": "카드 ID, 상세 보기, 출발 영역",
+    "accept": "접으면 선택 카드와 초점이 복원된다",
+    "scope": "lesson"
+  },
+  {
+    "id": "split",
+    "depends": [
+      "motion"
+    ],
+    "phase": 2,
+    "name": "분할 비교",
+    "origin": "compare·pair 확장",
+    "inputs": "두 대상, 고정 열, 동일 비교 축",
+    "accept": "좌우 순서가 바뀌지 않는다",
+    "scope": "lesson"
+  },
+  {
+    "id": "layers",
+    "depends": [
+      "motion",
+      "assets"
+    ],
+    "phase": 2,
+    "name": "단계별 레이어",
+    "origin": "layers·stack 확장",
+    "inputs": "공통 좌표계와 누적 단계",
+    "accept": "이전에서 해당 단계의 누적량이 복원된다",
+    "scope": "lesson"
+  },
+  {
+    "id": "parts",
+    "depends": [
+      "layers"
+    ],
+    "phase": 2,
+    "name": "분해·결합",
+    "origin": "labSeparate 확장",
+    "inputs": "부품 ID, 원위치, 분리 위치",
+    "accept": "재결합 시 원래 자리에 정확히 맞는다",
+    "scope": "lesson"
+  },
+  {
+    "id": "path",
+    "depends": [
+      "motion"
+    ],
+    "phase": 2,
+    "name": "경로 추적·분기",
+    "origin": "branch·tree 확장",
+    "inputs": "노드, 방향, 단계별 선 목록",
+    "accept": "두 갈래를 모두 거친 뒤 비교한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "spotlight",
+    "depends": [
+      "motion"
+    ],
+    "phase": 2,
+    "name": "관찰 영역 강조",
+    "origin": "신규",
+    "inputs": "대상 영역, 강조 표시",
+    "accept": "정답 단서를 주지 않고 보기는 선명하다",
+    "scope": "lesson"
+  },
+  {
+    "id": "transfer",
+    "depends": [
+      "morph"
+    ],
+    "phase": 2,
+    "name": "화면 안 이동",
+    "origin": "steps·sort 확장",
+    "inputs": "이동 대상, 도착점",
+    "accept": "학생이 옮긴 수와 시범 수를 분리한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "count",
+    "depends": [
+      "motion"
+    ],
+    "phase": 2,
+    "name": "숫자와 그래프",
+    "origin": "그래프 확장",
+    "inputs": "검증된 수치, 단위, 소수 자리수",
+    "accept": "효과를 꺼도 단위와 최종 수치가 같다",
+    "scope": "lesson"
+  },
+  {
+    "id": "response",
+    "depends": [
+      "shell"
+    ],
+    "phase": 3,
+    "name": "선택·분류·순서·주문",
+    "origin": "activity·studio 확장",
+    "inputs": "과제, 보기, 힌트, 도움, 독립 응답",
+    "accept": "의견은 채점하지 않고 부분 진행을 보존한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "records",
+    "depends": [
+      "response"
+    ],
+    "phase": 3,
+    "name": "문제은행·오답·모의 연습",
+    "origin": "shelf·practice 확장",
+    "inputs": "문항 ID, 판본, 제출 정책",
+    "accept": "시범과 공개 후 연습은 최초 정답 수에 가산하지 않는다",
+    "scope": "lesson"
+  },
+  {
+    "id": "locate",
+    "depends": [
+      "response",
+      "assets"
+    ],
+    "phase": 3,
+    "name": "영역 선택·이름 연결",
+    "origin": "locate 확장",
+    "inputs": "원본 크기, 영역, 이름, 대상",
+    "accept": "정규화한 영역이 축소 뒤에도 맞는다",
+    "scope": "lesson"
+  },
+  {
+    "id": "mapMatch",
+    "depends": [
+      "locate",
+      "markers"
+    ],
+    "phase": 3,
+    "name": "지도와 이름표",
+    "origin": "신규 조합",
+    "inputs": "지점 ID, 이름표, 판정",
+    "accept": "드래그와 순차 클릭 결과가 같다",
+    "scope": "lesson"
+  },
+  {
+    "id": "panel",
+    "depends": [
+      "motion"
+    ],
+    "phase": 3,
+    "name": "보충 설명 패널",
+    "origin": "신규",
+    "inputs": "열림 방향, 폭, 보충 내용, 초점",
+    "accept": "닫기·ESC 뒤 같은 화면과 응답을 복원한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "slider",
+    "depends": [
+      "shell",
+      "assets"
+    ],
+    "phase": 3,
+    "name": "전후 비교·단계 선택",
+    "origin": "신규",
+    "inputs": "범위, 간격, 전후 사진, 단계 ID",
+    "accept": "키와 터치로 같은 값을 고른다",
+    "scope": "lesson"
+  },
+  {
+    "id": "scenario",
+    "depends": [
+      "slider"
+    ],
+    "phase": 3,
+    "name": "조건 연동·상태 모의실험",
+    "origin": "신규",
+    "inputs": "단계별 사진·표·수치·설명",
+    "accept": "한 조건으로 모든 연결 항목을 갱신한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "mix",
+    "depends": [
+      "response",
+      "layers"
+    ],
+    "phase": 3,
+    "name": "재료 조합",
+    "origin": "stack·tickets 확장",
+    "inputs": "재료 집합, 조합별 결과, 조건",
+    "accept": "복수 가능성은 질문으로 돌린다",
+    "scope": "lesson"
+  },
+  {
+    "id": "theme",
+    "depends": [
+      "shell"
+    ],
+    "phase": 3,
+    "name": "과목 테마 관리",
+    "origin": "theme·accent 재사용",
+    "inputs": "색상 역할, 폰트, 배율, 카드, 간격",
+    "accept": "활동 신호와 카드 배색 규칙을 우선한다",
+    "scope": "lesson"
+  },
+  {
+    "id": "labApp",
+    "depends": [
+      "theme"
+    ],
+    "phase": 3,
+    "name": "효과 시연 및 A/B",
+    "origin": "별도 진입점",
+    "inputs": "시연 명세, 기준판·비교판, 속도",
+    "accept": "두 화면은 같은 입력을 받고 학습 기록을 쓰지 않는다",
+    "scope": "lab"
+  }
+]

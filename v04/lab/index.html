@@ -1,0 +1,45 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>커피교육 · 효과 실험실</title>
+<style>__STYLE__</style>
+<body>
+<header><div class="brand"><svg viewBox="0 0 40 40" width="37" height="37" fill="none" stroke="currentColor" stroke-width="2.7"><ellipse cx="20" cy="20" rx="13" ry="18" transform="rotate(39 20 20)"/><path d="M31 6C15 7 25 32 9 34"/></svg><span>커피교육 <b>효과 실험실</b></span></div>
+<div class="version">v0.4　 /　4차</div>
+<div class="grow"></div>
+<button id="help">사용법</button><button id="fullscreen">⛶　전체화면</button></header>
+<div id="base">
+<aside><div id="menuHead"><b>시연 목록</b><span id="total">25</span></div>
+<select aria-label="시연 분류" id="category"></select><nav id="menu"></nav></aside>
+<main>
+<section id="toolbar">
+<button id="hide" title="시연 목록 접기 또는 펼치기" aria-label="시연 목록 접기 또는 펼치기">☰</button>
+<div id="head"><span id="kind"></span><h1 id="headline"></h1></div>
+<div class="grow"></div>
+<button id="ref" hidden>RC7 비교</button><div class="toggle"><button id="single" aria-pressed="true">한 화면</button><button id="dual" aria-pressed="false">A/B 비교</button></div>
+<button id="sync" hidden>연동</button>
+</section>
+<section id="stage">
+<article id="left"><div class="cap"><b>A</b><span>4차</span><span class="status" id="status0"></span><div class="grow"></div><button id="theme0">기본 글자</button><button id="fx0">효과 켬</button></div>
+<iframe id="a" title="A 수업 시연" allowfullscreen></iframe></article>
+<article id="right" hidden><div class="cap"><b>B</b><span id="bversion">4차</span><span class="status" id="status1"></span><div class="grow"></div><button id="theme1">큰 글자</button><button id="fx1">효과 끔</button></div>
+<iframe id="b" title="B 수업 시연" allowfullscreen></iframe></article>
+</section>
+<div id="tip" aria-live="polite"></div>
+<section id="transport">
+<button id="reset" title="선택한 화면에서 기록을 지우고 다시 시작">초기화</button>
+<button id="replay" title="마지막 전환 다시 보기">↻ 다시 실행</button>
+<span class="grow"></span><button id="prev">←　이전</button>
+<button id="next">다음　→</button><span class="grow"></span>
+<label>속도 <select aria-label="재생 속도" id="speed"><option value="0.5">0.5배</option><option value="1" selected>1배</option><option value="1.5">1.5배</option><option value="2">2배</option></select></label>
+<button id="focus" hidden>A 조작</button>
+</section>
+</main></div>
+<dialog id="guide"><form method="dialog"><button>닫기 ×</button></form>
+<h2>효과 실험실 사용법</h2>
+<p>왼쪽에서 장면을 고른 뒤 화면 안의 사진이나 버튼을 눌러 보세요. 이전·다음은 방향키와 PageUp·PageDown으로도 조작할 수 있어요. 수업 안에서 N키를 누르면 강의자 노트가 열려요.</p>
+<p><b>A/B 비교</b>에서 효과와 글자 크기를 각각 바꿀 수 있어요. 아래 버튼은 두 화면을 함께 움직여요. 조작 결과가 다르면 개별로 전환해 A 또는 B를 고르세요. 다시 연동할 때는 초기화로 두 화면을 같은 출발점에 맞출 수 있어요.</p>
+<p><b>지도 비교</b>는 6차시 9번의 새 버전과 RC7 진행 코드를 나란히 실행해요. 베트남을 먼저 골라 두 번 진행해 보세요.</p>
+<p><b>다시 실행</b>은 직전 전환을 반복해요. <b>초기화</b>는 시험 기록을 지우고 현재 장면부터 시작해요. 비교 모드를 바꿀 때도 시험 기록은 초기화돼요. 실제 수업에는 저장되지 않아요.</p>
+</dialog>
+__ASSETS__
+<script>const payload=__DATA__;
+__HOST__</script></body></html>

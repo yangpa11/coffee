@@ -1,0 +1,176 @@
+{
+ "cherry": {
+  "path": "assets/coffee/culture/cherry.webp",
+  "alt": "빨갛게 익은 커피 열매",
+  "license": "CC BY-SA 4.0",
+  "author": "Jyppe Quidores",
+  "source": "https://commons.wikimedia.org/wiki/File:Coffee_Ripe_Berries_Red.jpg",
+  "used": [
+   "01"
+  ],
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": [
+   2200,
+   1467
+  ]
+ },
+ "tree4_a7": {
+  "title": "Green_arabica_coffee_beans.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Green_arabica_coffee_beans.jpg",
+  "author": "Roger Burger",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "size": [
+   1425,
+   1900
+  ],
+  "originalSize": [
+   2976,
+   3968
+  ],
+  "alt": "볶기 전 아라비카 생두",
+  "path": "assets/coffee/beans/tree4_a7.webp",
+  "changes": "수업용 WebP 변환",
+  "used": [
+   "04"
+  ]
+ },
+ "u5_a5": {
+  "title": "Open_coffee_cherry.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Open_coffee_cherry.jpg",
+  "author": "Roger Burger",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "size": [
+   2200,
+   1650
+  ],
+  "originalSize": [
+   3968,
+   2976
+  ],
+  "alt": "붉은 껍질을 벌려 꺼낸 씨",
+  "path": "assets/coffee/beans/tree4_a5.webp"
+ },
+ "u6_b16": {
+  "title": "Coffee_Berries.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Coffee_Berries.jpg",
+  "author": "Jonathan Wilkins",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": [
+   2200,
+   1467
+  ],
+  "originalSize": [
+   3840,
+   2560
+  ],
+  "alt": "농장에 열린 커피 체리",
+  "path": "assets/coffee/beans/tree4_b16.webp"
+ },
+ "u6_br": {
+  "title": "Brazilian_coffee_beans.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brazilian_coffee_beans.jpg",
+  "author": "lageandre",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": [
+   1900,
+   1900
+  ],
+  "originalSize": [
+   1920,
+   1920
+  ],
+  "alt": "브라질산 커피콩",
+  "path": "assets/coffee/beans/u5_br.webp"
+ },
+ "atlas6dots": {
+  "title": "생산국 세 곳의 위치",
+  "alt": "생산국 세 곳의 위치",
+  "size": [
+   2880,
+   1860
+  ],
+  "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+  "author": "Natural Earth · 수업용 재구성",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "changes": "위경도 기준 단순화",
+  "path": "assets/coffee/beans/atlas6dots.webp"
+ },
+ "Es0": {
+  "title": "Espresso_BW_1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Espresso_BW_1.jpg",
+  "author": "Berthold Werner",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "size": [
+   2200,
+   1473
+  ],
+  "originalSize": [
+   3872,
+   2592
+  ],
+  "alt": "작은 잔에 담긴 에스프레소",
+  "path": "assets/coffee/culture/menu-Es0.webp",
+  "changes": "수업용 WebP 변환"
+ },
+ "am": {
+  "title": "Caffè_americano_in_the_Philippines.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Caff%C3%A8_americano_in_the_Philippines.jpg",
+  "author": "Ramon FVelasquez",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "size": [
+   2200,
+   1650
+  ],
+  "originalSize": [
+   4608,
+   3456
+  ],
+  "alt": "아메리카노",
+  "path": "assets/coffee/culture/menu-am.webp",
+  "changes": "수업용 WebP 변환"
+ },
+ "La5": {
+  "title": "2019-03-17_Caffè_latte.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2019-03-17_Caff%C3%A8_latte.jpg",
+  "author": "Maksym Kozlenko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "size": [
+   2200,
+   1650
+  ],
+  "originalSize": [
+   4032,
+   3024
+  ],
+  "alt": "얇은 우유 거품을 올린 카페라테",
+  "path": "assets/coffee/culture/menu-La5.webp",
+  "changes": "수업용 WebP 변환"
+ },
+ "latte": {
+  "title": "Cappuccino (26857296790).jpg",
+  "author": "cotterillmike",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_(26857296790).jpg",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "size": [
+   1304,
+   1440
+  ],
+  "originalSize": [
+   1820,
+   2010
+  ],
+  "imageType": "photo",
+  "alt": "풍성한 우유 거품이 보이는 카푸치노",
+  "path": "assets/coffee/culture/menu-latte.webp",
+  "changes": "수업용 WebP 변환"
+ }
+}

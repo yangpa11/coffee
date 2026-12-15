@@ -1,0 +1,76 @@
+#page.w3{display:grid;grid-template-rows:55px 106px 620px 102px;gap:7px;padding:34px 104px;align-content:center;justify-content:stretch;background:var(--w-surface);color:var(--w-ink);font:600 calc(36px * var(--w-scale))/1.4 var(--w-body);letter-spacing:-.035em}
+#page.w3 h1{font:850 calc(60px * var(--w-scale))/1.55 var(--w-title);letter-spacing:-.05em;margin:0;white-space:nowrap}
+#page.w3 em,.w3 .label:before{color:var(--w-accent)}
+.w3 button,.w-drawer button{font:inherit;letter-spacing:inherit;cursor:pointer}
+.w3 button:disabled{opacity:1;cursor:default}
+.w3 button:focus-visible,.w-drawer button:focus-visible,.w3 input:focus-visible{outline:6px solid #256887;outline-offset:4px}
+.w3 .w-actions,.w3 .w-row,.w-drawer .w-row,.w3 .w-top,.w3 .w-foot,.w3 .w-ticks,.w3 .w-graph,.w3 .w-area{display:flex;align-items:center;justify-content:space-between;gap:var(--w-gap)}
+.w3 .w-top .label{font-size:29px}
+.w3 .w-area{height:620px}
+.w3 .w-foot{font-size:33px;gap:14px}
+.w-actions{flex:none}
+.w3 .w-msg{max-width:1210px}
+.w3 .w-button,.w-drawer .w-button,.w3 .w-demo{background:#eadac4;border-radius:17px;font-size:31px;font-weight:750;padding:18px 32px;white-space:nowrap;color:#432f21}
+.w3 .w-button:disabled{opacity:.5}
+.w3 .w-demo,.w3 .primary,.w3 .w-tick[aria-pressed=true],.w3 .w-choice[aria-pressed=true]{color:#fffaf1;background:#38593c}
+.w-grid{display:grid;gap:var(--w-gap);width:100%;height:100%}
+.w3 .w-card,.w3 .w-choice{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-width:0;min-height:0;border:4px solid #d9c8af;border-radius:var(--w-radius);background:#F8F0E3;padding:28px;color:var(--w-ink)}
+.w3 .w-card strong,.w3 .w-controller>strong{font-size:calc(46px * var(--w-scale));line-height:1.47}
+.w3 .w-card img{flex:1;min-height:0;width:100%;object-fit:contain;object-position:var(--w-position);border-radius:14px}
+.w-grid[data-scheme=A]>.w-card:nth-child(n+3){background:#EDDFC9}
+.w-grid[data-scheme=B]>.w-card:nth-child(n+3){background:#E4E9D8}
+.w3 .w-card small,.w3 .w-output small{color:var(--w-accent);font-size:30px;font-weight:750}
+.w3 .w-card small,.w3 .w-output b,.w3 .w-tr span{font-family:var(--w-number)}
+.w3 .w-card .w-flag{position:absolute;right:20px;bottom:14px;line-height:1.3;padding:9px 16px;font-size:27px;color:white;background:#38593c;border-radius:13px}
+.w3 .wrong .w-flag{background:#944424}
+.w3 .right{border-color:#42694c;box-shadow:inset 0 0 0 3px #42694c}
+.w3 .wrong{border-color:#a44a25;box-shadow:inset 0 0 0 3px #a44a25}
+.w3:is(.w-sequence,.w-poll) .w-card{padding-bottom:74px}
+.w3 .w-controller,.w3 .w-list,.w3 .w-output{display:flex;flex-direction:column;justify-content:center;gap:26px}
+.w3 .w-photo,.w3 .w-controller{width:49%;height:100%}
+.w3 .w-photo img{display:block;height:100%;width:100%;object-fit:contain;object-position:var(--w-position);border-radius:var(--w-radius)}
+.w3 .w-controller{padding:0 16px;gap:32px}
+.w3 .w-range{accent-color:#93401d;width:100%;height:50px;cursor:pointer;margin:0}
+.w-range::-webkit-slider-thumb{transform:scale(2)}
+.w3 .w-ticks{gap:12px}
+.w3 .w-tick{flex:1;background:#edded0;padding:25px 0;border-radius:16px;font-size:32px;font-weight:700;white-space:nowrap}
+.w3 .w-output{background:#523627;color:#fffaf2;border-radius:var(--w-radius);padding:35px 45px;min-height:285px}
+.w3 .w-output strong{font-size:50px}
+.w3 .w-output p{font-size:calc(35px * var(--w-scale))}
+.w3 .w-output b,.w3 .w-output small{color:#f4c965}
+.w3 .w-graph{gap:10px}
+.w-graph i{flex:1;height:16px;border-radius:6px;background:#816350}
+.w-graph i.filled{background:#f4c965}
+.w3 .w-view{width:1020px;height:620px;display:grid;place-items:center}
+.w3 .w-plane{position:relative}
+.w3 .w-plane img{width:100%;height:100%;display:block;border-radius:var(--w-radius)}
+.w3 .w-region,.w3 .w-dot{position:absolute;background:transparent;color:#fff;border:5px solid #fff;outline:3px solid #55381e;font-weight:850;line-height:1;box-sizing:border-box}
+.w3 .w-region{border-radius:50%;text-shadow:0 1px 8px #000,1px 0 4px #000;font-size:38px}
+.w3 .w-dot{transform:translate(-50%,-50%);background:#4f3828;border-radius:48px;min-width:72px;height:72px;padding:0 16px;font-size:30px;white-space:nowrap}
+.w3 .w-dot.selected{background:#9e4e2c}
+.w3 :is(.w-dot,.w-region).right{background:#326043;color:#fff}
+.w3 .w-region.right{background:#1c592855;border-color:#e3f5cb}
+.w3 .w-dot.wrong,.w3 .w-region.wrong{background:#9b3823aa}
+.w3 .w-list{flex:1;padding:20px}
+.w3 .w-list .w-choice{padding:40px 0;font-size:43px}
+.w3 .w-list .w-choice[draggable=true]{cursor:grab}
+.w3.w-exam .w-card{flex-direction:row;justify-content:flex-start;padding:36px 56px;gap:34px}
+.w3.w-exam .w-card small{font-size:39px}
+.w3.w-exam .w-grid{grid-template-rows:1fr 1fr}
+.w3 .w-table{width:100%;background:#f8f0e3;border-radius:var(--w-radius);overflow:hidden}
+.w3 .w-tr{display:grid;grid-template-columns:2fr 1.3fr repeat(3,1fr) 1.25fr;align-items:center;gap:14px;text-align:center;height:135px;border-bottom:2px solid #dcccb7;padding:0 28px;font-size:33px}
+.w3 .w-tr:first-child{background:#4d3527;color:#fff8ea;height:108px}
+.w3 .w-table p{font-size:34px;padding:32px 60px}
+.w3 .w-link{color:var(--w-accent);background:transparent;text-decoration:underline;text-underline-offset:8px}
+dialog.w-drawer{position:fixed;inset:50% auto auto 50%;margin:0;width:740px;height:1080px;max-height:none;border-radius:0;padding:55px 52px;transform:translate(-50%,-50%) scale(var(--fit)) translateX(590px);color:#432a1b;font-size:38px}
+dialog.w-drawer[data-side=left]{transform:translate(-50%,-50%) scale(var(--fit)) translateX(-590px)}
+dialog.w-drawer::backdrop{background:#23180f77}
+.w-drawer img{display:block;margin:42px auto;width:100%;height:416px;object-fit:contain;border-radius:24px}
+.w-drawer h2{margin:20px 0;font-size:55px}
+.w-drawer p{font-size:39px;line-height:1.6}
+.w3 button:not(:disabled):hover{outline:4px solid #926635;outline-offset:2px}
+.w3 button.w-dot:focus-visible,.w3 button.w-region:focus-visible{outline-color:#1473b6}
+
+/* Keep the map marker centered on its own hit area during the press. */
+#page.w3 .w-dot:active:not(:disabled){transform:translate(-50%,-50%)}
+#page.w3 .w-plane img{pointer-events:none}

@@ -1,0 +1,8 @@
+PASS overview stop, reverse, simultaneous input
+PASS guided and free shortcuts, switch, visit and return
+PASS full screen, resize, abort motion, previous
+PASS card expansion, return to focus, history
+PASS graph, count, reverse, immediate final position
+PASS reduced motion, free planned pick, duplicate previous, key repeat and TOC interruption
+PASS lesson06 09 VN → overview → BR → overview → ET → overview → VN → overview → 10
+PASS revealed answer recorded only as practice

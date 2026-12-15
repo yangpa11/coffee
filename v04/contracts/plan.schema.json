@@ -1,0 +1,362 @@
+{
+  "type": "object",
+  "required": [
+    "format",
+    "scope",
+    "id",
+    "subject",
+    "theme",
+    "revision",
+    "pages",
+    "questions",
+    "assets"
+  ],
+  "properties": {
+    "format": {
+      "enum": [
+        "edu.plan/1"
+      ]
+    },
+    "scope": {
+      "enum": [
+        "fixture",
+        "lesson"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+    },
+    "theme": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "owner",
+          "modules",
+          "stops"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "owner": {
+            "enum": [
+              "teacher",
+              "student"
+            ]
+          },
+          "modules": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "enum": [
+                "runtime",
+                "shell",
+                "assets",
+                "legacy",
+                "motion",
+                "space",
+                "markers",
+                "journey",
+                "morph",
+                "expand",
+                "split",
+                "layers",
+                "parts",
+                "path",
+                "spotlight",
+                "transfer",
+                "count",
+                "response",
+                "records",
+                "locate",
+                "mapMatch",
+                "panel",
+                "slider",
+                "scenario",
+                "mix",
+                "theme"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "stops": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "role",
+                "note",
+                "action",
+                "moving",
+                "fixed",
+                "settled",
+                "previous"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+                },
+                "role": {
+                  "enum": [
+                    "scene",
+                    "overview",
+                    "detail",
+                    "question",
+                    "demo",
+                    "explanation",
+                    "compare"
+                  ]
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "moving": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "fixed": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "settled": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "previous": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "camera": {
+                  "type": "object",
+                  "required": [
+                    "x",
+                    "y",
+                    "scale"
+                  ],
+                  "properties": {
+                    "x": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "scale": {
+                      "type": "number",
+                      "minimum": 1,
+                      "maximum": 3
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "placeId": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "assetIds": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+            },
+            "uniqueItems": true
+          },
+          "questionId": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "revision",
+          "area",
+          "term",
+          "prompt",
+          "choices",
+          "answer",
+          "reason",
+          "hint",
+          "retry"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "area": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "term": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "choices": {
+            "type": "array",
+            "minItems": 4,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true,
+            "maxItems": 4
+          },
+          "answer": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "hint": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "retry": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "alt",
+          "source",
+          "author",
+          "license",
+          "changes",
+          "width",
+          "height",
+          "sha256",
+          "path"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_.-]{0,79}$"
+          },
+          "alt": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "author": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "changes": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^assets/[a-z0-9_-]+/[a-z0-9_-]+/[A-Za-z0-9_-]+\\.(webp|png|jpg)$"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "공통 엔진 1차 설계 · 진행·자료·문항 계약"
+}

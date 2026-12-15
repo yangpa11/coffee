@@ -1,0 +1,1242 @@
+[
+ {
+  "build": "P3",
+  "trial": 1,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 403.30000000004657,
+  "idle": 60,
+  "heap": {
+   "usedSize": 6392748,
+   "embedderHeapUsedSize": 1309792,
+   "backingStorageSize": 12621516
+  },
+  "raf": 60.0,
+  "p95": 16.700000000000273,
+  "maxGap": 16.799999999999727,
+  "release": 1116.6
+ },
+ {
+  "build": "P3",
+  "trial": 1,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 184.19999999995343,
+  "ready": 667.6000000000931,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1518020,
+   "embedderHeapUsedSize": 613088,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 1,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 137.4000000001397,
+  "ready": 503.9000000001397,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677312,
+   "embedderHeapUsedSize": 599296,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 1,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 150,
+  "ready": 516.6999999999534,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1847988,
+   "embedderHeapUsedSize": 601880,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 1,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 254.4000000001397,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2455168,
+   "embedderHeapUsedSize": 1344192,
+   "backingStorageSize": 709301
+  },
+  "raf": 60.01,
+  "p95": 16.799999999999727,
+  "maxGap": 16.800000000000182,
+  "release": 950
+ },
+ {
+  "build": "P4",
+  "trial": 1,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 133.9000000001397,
+  "ready": 465.5,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1512548,
+   "embedderHeapUsedSize": 611824,
+   "backingStorageSize": 184707
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 1,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 187,
+  "ready": 269.60000000009313,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673900,
+   "embedderHeapUsedSize": 599968,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 1,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 166.5,
+  "ready": 248.29999999981374,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844784,
+   "embedderHeapUsedSize": 646040,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 2,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 265.30000000004657,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2455180,
+   "embedderHeapUsedSize": 1349072,
+   "backingStorageSize": 709301
+  },
+  "raf": 58.86,
+  "p95": 16.700000000000273,
+  "maxGap": 33.399999999999864,
+  "release": 950.0999999999999
+ },
+ {
+  "build": "P4",
+  "trial": 2,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 177.69999999995343,
+  "ready": 510.30000000004657,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1512548,
+   "embedderHeapUsedSize": 612256,
+   "backingStorageSize": 184707
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 2,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 118.0999999998603,
+  "ready": 200.69999999995343,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673992,
+   "embedderHeapUsedSize": 598176,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 2,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 149.39999999990687,
+  "ready": 260.79999999981374,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844784,
+   "embedderHeapUsedSize": 683088,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 2,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 374.9000000001397,
+  "idle": 60,
+  "heap": {
+   "usedSize": 6392760,
+   "embedderHeapUsedSize": 1307216,
+   "backingStorageSize": 12621516
+  },
+  "raf": 57.74,
+  "p95": 16.799999999999727,
+  "maxGap": 33.299999999999955,
+  "release": 1016.7
+ },
+ {
+  "build": "P3",
+  "trial": 2,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 174.4000000001397,
+  "ready": 674.1000000000931,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1517056,
+   "embedderHeapUsedSize": 613592,
+   "backingStorageSize": 181075
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 2,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 169.80000000004657,
+  "ready": 636.5,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677312,
+   "embedderHeapUsedSize": 599608,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 2,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 175.30000000004657,
+  "ready": 758.8000000000466,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1847952,
+   "embedderHeapUsedSize": 669656,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 3,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 389.30000000004657,
+  "idle": 60,
+  "heap": {
+   "usedSize": 6392068,
+   "embedderHeapUsedSize": 1306984,
+   "backingStorageSize": 12621516
+  },
+  "raf": 60.01,
+  "p95": 16.799999999999727,
+  "maxGap": 16.800000000000182,
+  "release": 999.9000000000001
+ },
+ {
+  "build": "P3",
+  "trial": 3,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 144.19999999995343,
+  "ready": 760.8999999999069,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1517988,
+   "embedderHeapUsedSize": 696192,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 3,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 177.5,
+  "ready": 627.6000000000931,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677312,
+   "embedderHeapUsedSize": 650224,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 3,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 208.39999999990687,
+  "ready": 625,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1847988,
+   "embedderHeapUsedSize": 601688,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 3,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 255.5,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2456112,
+   "embedderHeapUsedSize": 1344488,
+   "backingStorageSize": 709301
+  },
+  "raf": 60.0,
+  "p95": 16.799999999999955,
+  "maxGap": 16.800000000000182,
+  "release": 950.0000000000002
+ },
+ {
+  "build": "P4",
+  "trial": 3,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 175.60000000009313,
+  "ready": 491.69999999995343,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1512548,
+   "embedderHeapUsedSize": 612256,
+   "backingStorageSize": 184707
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 3,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 153.30000000004657,
+  "ready": 235.69999999995343,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673880,
+   "embedderHeapUsedSize": 668128,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 3,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 152.30000000004657,
+  "ready": 218.4000000001397,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844848,
+   "embedderHeapUsedSize": 600504,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 4,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 224.10000000009313,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2455168,
+   "embedderHeapUsedSize": 1352664,
+   "backingStorageSize": 709301
+  },
+  "raf": 60.0,
+  "p95": 16.799999999999727,
+  "maxGap": 16.799999999999955,
+  "release": 949.9999999999998
+ },
+ {
+  "build": "P4",
+  "trial": 4,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 181.5,
+  "ready": 530.3999999999069,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1512548,
+   "embedderHeapUsedSize": 613104,
+   "backingStorageSize": 184707
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 4,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 167.69999999995343,
+  "ready": 233.80000000004657,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673928,
+   "embedderHeapUsedSize": 665656,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 4,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 148.39999999990687,
+  "ready": 231.30000000004657,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844784,
+   "embedderHeapUsedSize": 600568,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 4,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 322,
+  "idle": 50,
+  "heap": {
+   "usedSize": 6392724,
+   "embedderHeapUsedSize": 1310256,
+   "backingStorageSize": 12621516
+  },
+  "raf": 57.78,
+  "p95": 16.800000000000182,
+  "maxGap": 33.30000000000018,
+  "release": 1050
+ },
+ {
+  "build": "P3",
+  "trial": 4,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 136.20000000018626,
+  "ready": 636,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1518008,
+   "embedderHeapUsedSize": 612656,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 4,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 170.60000000009313,
+  "ready": 569.8000000000466,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677312,
+   "embedderHeapUsedSize": 601752,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 4,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 151.39999999990687,
+  "ready": 534.5,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1848000,
+   "embedderHeapUsedSize": 601912,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 5,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 294.39999999990687,
+  "idle": 50,
+  "heap": {
+   "usedSize": 6392760,
+   "embedderHeapUsedSize": 1393144,
+   "backingStorageSize": 12621516
+  },
+  "raf": 60.01,
+  "p95": 16.700000000000273,
+  "maxGap": 16.800000000000182,
+  "release": 1083.3000000000002
+ },
+ {
+  "build": "P3",
+  "trial": 5,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 165.69999999995343,
+  "ready": 665.5999999998603,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1517056,
+   "embedderHeapUsedSize": 613592,
+   "backingStorageSize": 181075
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 5,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 120.80000000004657,
+  "ready": 504,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677300,
+   "embedderHeapUsedSize": 599296,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 5,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 148.20000000018626,
+  "ready": 614.9000000001397,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1847952,
+   "embedderHeapUsedSize": 655792,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 5,
+  "rate": 1,
+  "kind": "lab",
+  "visible": 245.30000000004657,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2455168,
+   "embedderHeapUsedSize": 1350208,
+   "backingStorageSize": 709301
+  },
+  "raf": 57.78,
+  "p95": 16.799999999999955,
+  "maxGap": 49.90000000000009,
+  "release": 966.5
+ },
+ {
+  "build": "P4",
+  "trial": 5,
+  "rate": 1,
+  "kind": "cold",
+  "visible": 129.5,
+  "ready": 462,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1512536,
+   "embedderHeapUsedSize": 611824,
+   "backingStorageSize": 184707
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 5,
+  "rate": 1,
+  "kind": "warm",
+  "visible": 153.80000000004657,
+  "ready": 236.5,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673912,
+   "embedderHeapUsedSize": 667960,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 5,
+  "rate": 1,
+  "kind": "offline",
+  "visible": 150.0999999998603,
+  "ready": 216.0999999998603,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844848,
+   "embedderHeapUsedSize": 600536,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 1,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 1046.4000000001397,
+  "idle": 60,
+  "heap": {
+   "usedSize": 6388964,
+   "embedderHeapUsedSize": 1309584,
+   "backingStorageSize": 12621516
+  },
+  "raf": 60.01,
+  "p95": 16.800000000000182,
+  "maxGap": 16.800000000000182,
+  "release": 950
+ },
+ {
+  "build": "P3",
+  "trial": 1,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 287.60000000009313,
+  "ready": 1204.1000000000931,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1517940,
+   "embedderHeapUsedSize": 679888,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 1,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 309.20000000018626,
+  "ready": 1022.3000000000466,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677312,
+   "embedderHeapUsedSize": 633496,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 1,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 244.70000000018626,
+  "ready": 961,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1847940,
+   "embedderHeapUsedSize": 668320,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 1,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 778,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2453052,
+   "embedderHeapUsedSize": 1341448,
+   "backingStorageSize": 709301
+  },
+  "raf": 58.89,
+  "p95": 16.800000000000182,
+  "maxGap": 33.399999999999636,
+  "release": 966.5999999999999
+ },
+ {
+  "build": "P4",
+  "trial": 1,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 255.69999999995343,
+  "ready": 919.1999999999534,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1513464,
+   "embedderHeapUsedSize": 680008,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 1,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 232.29999999981374,
+  "ready": 513.1999999999534,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673944,
+   "embedderHeapUsedSize": 648424,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 1,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 211.10000000009313,
+  "ready": 492.19999999995343,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844848,
+   "embedderHeapUsedSize": 667352,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 2,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 726.3000000000466,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2452132,
+   "embedderHeapUsedSize": 1341984,
+   "backingStorageSize": 709301
+  },
+  "raf": 58.9,
+  "p95": 16.800000000000182,
+  "maxGap": 33.19999999999982,
+  "release": 949.9000000000001
+ },
+ {
+  "build": "P4",
+  "trial": 2,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 364.79999999981374,
+  "ready": 996.5,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1513464,
+   "embedderHeapUsedSize": 678768,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 2,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 236,
+  "ready": 577.3000000000466,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673932,
+   "embedderHeapUsedSize": 642800,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 2,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 236.19999999995343,
+  "ready": 650.7999999998137,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844848,
+   "embedderHeapUsedSize": 668248,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 2,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 1108.9000000001397,
+  "idle": 60,
+  "heap": {
+   "usedSize": 6388976,
+   "embedderHeapUsedSize": 1308448,
+   "backingStorageSize": 12621516
+  },
+  "raf": 60.01,
+  "p95": 16.700000000000273,
+  "maxGap": 16.800000000000182,
+  "release": 1049.8000000000002
+ },
+ {
+  "build": "P3",
+  "trial": 2,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 255.19999999995343,
+  "ready": 1200.8999999999069,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1517940,
+   "embedderHeapUsedSize": 678368,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 2,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 271.5,
+  "ready": 1069.1999999999534,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677312,
+   "embedderHeapUsedSize": 634792,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 2,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 237.19999999995343,
+  "ready": 1051.5,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1848000,
+   "embedderHeapUsedSize": 667960,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 3,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 1058.3999999999069,
+  "idle": 60,
+  "heap": {
+   "usedSize": 6388988,
+   "embedderHeapUsedSize": 1307312,
+   "backingStorageSize": 12621516
+  },
+  "raf": 60.01,
+  "p95": 16.700000000000273,
+  "maxGap": 16.799999999999727,
+  "release": 949.8999999999996
+ },
+ {
+  "build": "P3",
+  "trial": 3,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 276.30000000004657,
+  "ready": 1219.8000000000466,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1517924,
+   "embedderHeapUsedSize": 676600,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 3,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 435,
+  "ready": 1159.1999999999534,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677300,
+   "embedderHeapUsedSize": 631504,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 3,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 261,
+  "ready": 1127.1999999999534,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1847940,
+   "embedderHeapUsedSize": 637816,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 3,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 965.3000000000466,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2452084,
+   "embedderHeapUsedSize": 1340320,
+   "backingStorageSize": 709301
+  },
+  "raf": 56.67,
+  "p95": 16.800000000000182,
+  "maxGap": 50.0,
+  "release": 999.8999999999996
+ },
+ {
+  "build": "P4",
+  "trial": 3,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 473.0999999998603,
+  "ready": 1260.0999999998603,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1513480,
+   "embedderHeapUsedSize": 679320,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 3,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 257.79999999981374,
+  "ready": 599.8999999999069,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673928,
+   "embedderHeapUsedSize": 651216,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 3,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 256.0999999998603,
+  "ready": 587.0999999998603,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844848,
+   "embedderHeapUsedSize": 666088,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 4,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 918.3999999999069,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2452184,
+   "embedderHeapUsedSize": 1340920,
+   "backingStorageSize": 709301
+  },
+  "raf": 60.0,
+  "p95": 16.700000000000273,
+  "maxGap": 16.800000000000182,
+  "release": 933.3000000000002
+ },
+ {
+  "build": "P4",
+  "trial": 4,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 323.5999999998603,
+  "ready": 1088.5,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1512516,
+   "embedderHeapUsedSize": 680024,
+   "backingStorageSize": 184707
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 4,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 282.5,
+  "ready": 645.3999999999069,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1673944,
+   "embedderHeapUsedSize": 661432,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 4,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 266,
+  "ready": 704.9000000001397,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844836,
+   "embedderHeapUsedSize": 602392,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 4,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 1305.8999999999069,
+  "idle": 60,
+  "heap": {
+   "usedSize": 6392800,
+   "embedderHeapUsedSize": 1309328,
+   "backingStorageSize": 12621516
+  },
+  "raf": 58.89,
+  "p95": 16.799999999999727,
+  "maxGap": 33.29999999999973,
+  "release": 1083.2999999999997
+ },
+ {
+  "build": "P3",
+  "trial": 4,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 368.80000000004657,
+  "ready": 1251.8000000000466,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1517940,
+   "embedderHeapUsedSize": 675912,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 4,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 262.5,
+  "ready": 962.6000000000931,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677312,
+   "embedderHeapUsedSize": 635552,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 4,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 249.60000000009313,
+  "ready": 1014.5,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1847880,
+   "embedderHeapUsedSize": 641056,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 5,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 1061.5,
+  "idle": 60,
+  "heap": {
+   "usedSize": 6392800,
+   "embedderHeapUsedSize": 1308944,
+   "backingStorageSize": 12621516
+  },
+  "raf": 60.0,
+  "p95": 16.800000000000182,
+  "maxGap": 16.800000000000182,
+  "release": 1116.6
+ },
+ {
+  "build": "P3",
+  "trial": 5,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 253.70000000018626,
+  "ready": 1179.4000000001397,
+  "bytes": 4750647,
+  "payloads": 14,
+  "heap": {
+   "usedSize": 1517924,
+   "embedderHeapUsedSize": 677880,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 5,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 271.19999999995343,
+  "ready": 1025.0999999998603,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1677312,
+   "embedderHeapUsedSize": 630968,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P3",
+  "trial": 5,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 263.5,
+  "ready": 1077.0999999998603,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1848000,
+   "embedderHeapUsedSize": 638184,
+   "backingStorageSize": 181059
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 5,
+  "rate": 4,
+  "kind": "lab",
+  "visible": 791.4000000001397,
+  "idle": 0,
+  "heap": {
+   "usedSize": 2452132,
+   "embedderHeapUsedSize": 1340920,
+   "backingStorageSize": 709301
+  },
+  "raf": 55.56,
+  "p95": 16.700000000000273,
+  "maxGap": 83.30000000000018,
+  "release": 1016.5999999999999
+ },
+ {
+  "build": "P4",
+  "trial": 5,
+  "rate": 4,
+  "kind": "cold",
+  "visible": 304.10000000009313,
+  "ready": 1017.6000000000931,
+  "bytes": 4245829,
+  "payloads": 13,
+  "heap": {
+   "usedSize": 1512516,
+   "embedderHeapUsedSize": 678264,
+   "backingStorageSize": 184707
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 5,
+  "rate": 4,
+  "kind": "warm",
+  "visible": 264.30000000004657,
+  "ready": 573.1000000000931,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1670576,
+   "embedderHeapUsedSize": 600472,
+   "backingStorageSize": 184691
+  }
+ },
+ {
+  "build": "P4",
+  "trial": 5,
+  "rate": 4,
+  "kind": "offline",
+  "visible": 240.10000000009313,
+  "ready": 538.3000000000466,
+  "bytes": 0,
+  "payloads": 0,
+  "heap": {
+   "usedSize": 1844848,
+   "embedderHeapUsedSize": 666128,
+   "backingStorageSize": 184691
+  }
+ }
+]

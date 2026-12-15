@@ -1,0 +1,644 @@
+{
+  "format": "edu.plan/1",
+  "scope": "fixture",
+  "id": "preview",
+  "subject": "coffee",
+  "theme": "coffee-v3",
+  "revision": 1,
+  "assets": [
+    {
+      "id": "cherry",
+      "source": "https://commons.wikimedia.org/wiki/File:Coffee_Ripe_Berries_Red.jpg",
+      "author": "Jyppe Quidores",
+      "license": "CC BY-SA 4.0",
+      "path": "assets/coffee/culture/cherry.webp",
+      "alt": "빨갛게 익은 커피 열매",
+      "changes": "기존 수업 WebP 그대로 사용",
+      "width": 2200,
+      "height": 1467,
+      "sha256": "c3ab1cd97ddeacf6510390cd69f5aa5e08c483c66283b69679a6fb9a8cc5bb09"
+    },
+    {
+      "id": "tree4_a7",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_arabica_coffee_beans.jpg",
+      "author": "Roger Burger",
+      "license": "CC0",
+      "path": "assets/coffee/beans/tree4_a7.webp",
+      "alt": "볶기 전 아라비카 생두",
+      "changes": "수업용 WebP 변환",
+      "width": 1425,
+      "height": 1900,
+      "sha256": "3c66878552f122788e4b4e089d4d6af279b659e2ccb05bfa38d48d00a9218ed5"
+    },
+    {
+      "id": "u5_a5",
+      "source": "https://commons.wikimedia.org/wiki/File:Open_coffee_cherry.jpg",
+      "author": "Roger Burger",
+      "license": "CC0",
+      "path": "assets/coffee/beans/tree4_a5.webp",
+      "alt": "붉은 껍질을 벌려 꺼낸 씨",
+      "changes": "기존 수업 WebP 그대로 사용",
+      "width": 2200,
+      "height": 1650,
+      "sha256": "99e66cf47822c7040b378ac4c290ec35e225a7c5313a5b2a916a208955abbfab"
+    },
+    {
+      "id": "u6_b16",
+      "source": "https://commons.wikimedia.org/wiki/File:Coffee_Berries.jpg",
+      "author": "Jonathan Wilkins",
+      "license": "CC BY-SA 3.0",
+      "path": "assets/coffee/beans/tree4_b16.webp",
+      "alt": "농장에 열린 커피 체리",
+      "changes": "기존 수업 WebP 그대로 사용",
+      "width": 2200,
+      "height": 1467,
+      "sha256": "a8104286ea9b9abdadd489d9867fe2104ae96481e7097d2a851d90ac97c74e40"
+    },
+    {
+      "id": "u6_br",
+      "source": "https://commons.wikimedia.org/wiki/File:Brazilian_coffee_beans.jpg",
+      "author": "lageandre",
+      "license": "CC BY-SA 4.0",
+      "path": "assets/coffee/beans/u5_br.webp",
+      "alt": "브라질산 커피콩",
+      "changes": "기존 수업 WebP 그대로 사용",
+      "width": 1900,
+      "height": 1900,
+      "sha256": "be1ef0b38a6e52f87a9741609972e42dbff18c20bab06207def48a26eb082dbb"
+    },
+    {
+      "id": "atlas6dots",
+      "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+      "author": "Natural Earth · 수업용 재구성",
+      "license": "Public domain",
+      "path": "assets/coffee/beans/atlas6dots.webp",
+      "alt": "생산국 세 곳의 위치",
+      "changes": "위경도 기준 단순화",
+      "width": 2880,
+      "height": 1860,
+      "sha256": "4641f1758a3d0c2b60975716cecaf4d51b57fbca5b34ca0c2255e83cbf4379a7"
+    }
+  ],
+  "pages": [
+    {
+      "id": "start",
+      "title": "열매에서 커피까지",
+      "owner": "teacher",
+      "modules": [
+        "shell"
+      ],
+      "stops": [
+        {
+          "id": "start-0",
+          "role": "scene",
+          "note": "공통 엔진 2차 기능을 확인하는 짧은 시연입니다. 목차에서 개별 장면을 선택할 수 있습니다. 수업 평가와 연결되지 않습니다.",
+          "action": "시연 시작",
+          "moving": "표지",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "열매에서 커피까지",
+          "previous": "시작점에서 유지"
+        }
+      ],
+      "assetIds": [
+        "u6_b16"
+      ]
+    },
+    {
+      "id": "world",
+      "title": "세 나라를 지도에서 찾아요",
+      "owner": "student",
+      "modules": [
+        "markers"
+      ],
+      "stops": [
+        {
+          "id": "world-0",
+          "role": "overview",
+          "note": "베트남을 먼저 선택한 뒤 다음을 두 번 누릅니다. 전체에 멈춘 후 브라질로 가는지 봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "지도 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "커피벨트에서 세 나라를 찾아요.",
+          "previous": "start-0",
+          "camera": {
+            "x": 0.5,
+            "y": 0.5,
+            "scale": 1
+          }
+        },
+        {
+          "id": "world-1",
+          "role": "detail",
+          "note": "남아메리카에 있어요.　지도의 위치를 짚어 주세요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "지도 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "남아메리카에 있어요.",
+          "previous": "world-0",
+          "camera": {
+            "x": 0.35,
+            "y": 0.6,
+            "scale": 2.8
+          },
+          "placeId": "BR"
+        },
+        {
+          "id": "world-2",
+          "role": "overview",
+          "note": "이번에는 아프리카로 가요.　지도의 위치를 짚어 주세요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "지도 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "이번에는 아프리카로 가요.",
+          "previous": "world-1",
+          "camera": {
+            "x": 0.5,
+            "y": 0.5,
+            "scale": 1
+          }
+        },
+        {
+          "id": "world-3",
+          "role": "detail",
+          "note": "아프리카에 있어요.　지도의 위치를 짚어 주세요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "지도 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "아프리카에 있어요.",
+          "previous": "world-2",
+          "camera": {
+            "x": 0.59,
+            "y": 0.51,
+            "scale": 2.8
+          },
+          "placeId": "ET"
+        },
+        {
+          "id": "world-4",
+          "role": "overview",
+          "note": "이번에는 아시아로 가요.　지도의 위치를 짚어 주세요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "지도 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "이번에는 아시아로 가요.",
+          "previous": "world-3",
+          "camera": {
+            "x": 0.5,
+            "y": 0.5,
+            "scale": 1
+          }
+        },
+        {
+          "id": "world-5",
+          "role": "detail",
+          "note": "아시아에 있어요.　지도의 위치를 짚어 주세요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "지도 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "아시아에 있어요.",
+          "previous": "world-4",
+          "camera": {
+            "x": 0.8,
+            "y": 0.48,
+            "scale": 2.8
+          },
+          "placeId": "VN"
+        },
+        {
+          "id": "world-6",
+          "role": "overview",
+          "note": "모두 커피 생산국이에요.　지도의 위치를 짚어 주세요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "지도 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "모두 커피 생산국이에요.",
+          "previous": "world-5",
+          "camera": {
+            "x": 0.5,
+            "y": 0.5,
+            "scale": 1
+          }
+        }
+      ],
+      "assetIds": [
+        "atlas6dots"
+      ]
+    },
+    {
+      "id": "parts",
+      "title": "껍질에서 씨까지 살펴봐요",
+      "owner": "student",
+      "modules": [
+        "parts"
+      ],
+      "stops": [
+        {
+          "id": "parts-0",
+          "role": "scene",
+          "note": "28~30분　바깥에서 안으로 한 층씩 누릅니다. 외과피, 중과피와 점액질, 내과피, 은피 순으로 짚습니다. 은피는 종자의 얇은 겉막입니다. 씨의 대부분은 배유이며 배아도 있습니다. 도식은 점액질과 배아를 따로 그리지 않았고 두께는 실제 비율과 다릅니다. 과육과 씨를 구별하는 것이 우선입니다.　열매　나무에서 딴 열매가 커피 체리예요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "열매 층 분리와 복원",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "커피 체리　/　실사진",
+          "previous": "world-6"
+        },
+        {
+          "id": "parts-1",
+          "role": "scene",
+          "note": "28~30분　바깥에서 안으로 한 층씩 누릅니다. 외과피, 중과피와 점액질, 내과피, 은피 순으로 짚습니다. 은피는 종자의 얇은 겉막입니다. 씨의 대부분은 배유이며 배아도 있습니다. 도식은 점액질과 배아를 따로 그리지 않았고 두께는 실제 비율과 다릅니다. 과육과 씨를 구별하는 것이 우선입니다.　단면　껍질 안에 과육과 씨가 보여요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "열매 층 분리와 복원",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "껍질 안에 과육과 씨가 보여요.",
+          "previous": "parts-0"
+        },
+        {
+          "id": "parts-2",
+          "role": "scene",
+          "note": "28~30분　바깥에서 안으로 한 층씩 누릅니다. 외과피, 중과피와 점액질, 내과피, 은피 순으로 짚습니다. 은피는 종자의 얇은 겉막입니다. 씨의 대부분은 배유이며 배아도 있습니다. 도식은 점액질과 배아를 따로 그리지 않았고 두께는 실제 비율과 다릅니다. 과육과 씨를 구별하는 것이 우선입니다.　겉껍질　열매를 감싸는 가장 바깥쪽 껍질이에요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "열매 층 분리와 복원",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "열매를 감싸는 가장 바깥쪽 껍질이에요.",
+          "previous": "parts-1"
+        },
+        {
+          "id": "parts-3",
+          "role": "scene",
+          "note": "28~30분　바깥에서 안으로 한 층씩 누릅니다. 외과피, 중과피와 점액질, 내과피, 은피 순으로 짚습니다. 은피는 종자의 얇은 겉막입니다. 씨의 대부분은 배유이며 배아도 있습니다. 도식은 점액질과 배아를 따로 그리지 않았고 두께는 실제 비율과 다릅니다. 과육과 씨를 구별하는 것이 우선입니다.　과육　과육은 씨를 둘러싸고 있는 부드러운 살이에요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "열매 층 분리와 복원",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "과육은 씨를 둘러싸고 있는 부드러운 살이에요.",
+          "previous": "parts-2"
+        },
+        {
+          "id": "parts-4",
+          "role": "scene",
+          "note": "28~30분　바깥에서 안으로 한 층씩 누릅니다. 외과피, 중과피와 점액질, 내과피, 은피 순으로 짚습니다. 은피는 종자의 얇은 겉막입니다. 씨의 대부분은 배유이며 배아도 있습니다. 도식은 점액질과 배아를 따로 그리지 않았고 두께는 실제 비율과 다릅니다. 과육과 씨를 구별하는 것이 우선입니다.　내과피　파치먼트는 씨를 감싸는 단단한 껍질이에요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "열매 층 분리와 복원",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "파치먼트는 씨를 감싸는 단단한 껍질이에요.",
+          "previous": "parts-3"
+        },
+        {
+          "id": "parts-5",
+          "role": "scene",
+          "note": "28~30분　바깥에서 안으로 한 층씩 누릅니다. 외과피, 중과피와 점액질, 내과피, 은피 순으로 짚습니다. 은피는 종자의 얇은 겉막입니다. 씨의 대부분은 배유이며 배아도 있습니다. 도식은 점액질과 배아를 따로 그리지 않았고 두께는 실제 비율과 다릅니다. 과육과 씨를 구별하는 것이 우선입니다.　은피　은피는 씨에 바짝 붙어 있는 얇은 막이에요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "열매 층 분리와 복원",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "은피는 씨에 바짝 붙어 있는 얇은 막이에요.",
+          "previous": "parts-4"
+        },
+        {
+          "id": "parts-6",
+          "role": "scene",
+          "note": "28~30분　바깥에서 안으로 한 층씩 누릅니다. 외과피, 중과피와 점액질, 내과피, 은피 순으로 짚습니다. 은피는 종자의 얇은 겉막입니다. 씨의 대부분은 배유이며 배아도 있습니다. 도식은 점액질과 배아를 따로 그리지 않았고 두께는 실제 비율과 다릅니다. 과육과 씨를 구별하는 것이 우선입니다.　종자　씨를 종자라고 해요. 대부분은 배유예요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "열매 층 분리와 복원",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "씨를 종자라고 해요. 대부분은 배유예요.",
+          "previous": "parts-5"
+        },
+        {
+          "id": "parts-7",
+          "role": "scene",
+          "note": "28~30분　바깥에서 안으로 한 층씩 누릅니다. 외과피, 중과피와 점액질, 내과피, 은피 순으로 짚습니다. 은피는 종자의 얇은 겉막입니다. 씨의 대부분은 배유이며 배아도 있습니다. 도식은 점액질과 배아를 따로 그리지 않았고 두께는 실제 비율과 다릅니다. 과육과 씨를 구별하는 것이 우선입니다.　생두　씨를 가공해 말린 뒤 볶기 전의 커피콩이 생두예요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "열매 층 분리와 복원",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "볶기 전의 커피콩　/　실사진",
+          "previous": "parts-6"
+        }
+      ],
+      "assetIds": [
+        "cherry",
+        "tree4_a7"
+      ]
+    },
+    {
+      "id": "gallery",
+      "title": "세 사진은 어떻게 다를까요?",
+      "owner": "teacher",
+      "modules": [
+        "journey",
+        "expand"
+      ],
+      "stops": [
+        {
+          "id": "gallery-0",
+          "role": "overview",
+          "note": "사진을 눌러 확대하거나 다음으로 진행해요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "카드 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "사진을 눌러 확대하거나 다음으로 진행해요.",
+          "previous": "parts-7"
+        },
+        {
+          "id": "gallery-1",
+          "role": "detail",
+          "note": "다음에는 세 장을 다시 모아 봐요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "카드 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "다음에는 세 장을 다시 모아 봐요.",
+          "previous": "gallery-0"
+        },
+        {
+          "id": "gallery-2",
+          "role": "overview",
+          "note": "사진을 눌러 확대하거나 다음으로 진행해요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "카드 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "사진을 눌러 확대하거나 다음으로 진행해요.",
+          "previous": "gallery-1"
+        },
+        {
+          "id": "gallery-3",
+          "role": "detail",
+          "note": "다음에는 세 장을 다시 모아 봐요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "카드 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "다음에는 세 장을 다시 모아 봐요.",
+          "previous": "gallery-2"
+        },
+        {
+          "id": "gallery-4",
+          "role": "overview",
+          "note": "사진을 눌러 확대하거나 다음으로 진행해요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "카드 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "사진을 눌러 확대하거나 다음으로 진행해요.",
+          "previous": "gallery-3"
+        },
+        {
+          "id": "gallery-5",
+          "role": "detail",
+          "note": "다음에는 세 장을 다시 모아 봐요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "카드 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "다음에는 세 장을 다시 모아 봐요.",
+          "previous": "gallery-4"
+        },
+        {
+          "id": "gallery-6",
+          "role": "overview",
+          "note": "열매에서 씨를 얻고 생두를 볶으면 원두가 돼요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "카드 확대와 복귀",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "열매에서 씨를 얻고 생두를 볶으면 원두가 돼요.",
+          "previous": "gallery-5"
+        }
+      ],
+      "assetIds": [
+        "cherry",
+        "tree4_a7",
+        "u6_br"
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "볶기 전과 후를 비교해요",
+      "owner": "teacher",
+      "modules": [
+        "split"
+      ],
+      "stops": [
+        {
+          "id": "compare-0",
+          "role": "compare",
+          "note": "생두의 색을 먼저 살펴봐요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "오른쪽 사진 공개",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "생두의 색을 먼저 살펴봐요.",
+          "previous": "gallery-6"
+        },
+        {
+          "id": "compare-1",
+          "role": "compare",
+          "note": "왼쪽과 오른쪽에서 색이 달라진 부분을 찾아요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "오른쪽 사진 공개",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "왼쪽과 오른쪽에서 색이 달라진 부분을 찾아요.",
+          "previous": "compare-0"
+        }
+      ],
+      "assetIds": [
+        "tree4_a7",
+        "u6_br"
+      ]
+    },
+    {
+      "id": "branches",
+      "title": "어느 단계에서 과육을 벗길까요?",
+      "owner": "teacher",
+      "modules": [
+        "path",
+        "layers"
+      ],
+      "stops": [
+        {
+          "id": "branches-0",
+          "role": "scene",
+          "note": "수확한 열매가 생두가 되는 두 가지 방법을 살펴봐요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "두 가공 경로",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "수확한 열매가 생두가 되는 두 가지 방법을 살펴봐요.",
+          "previous": "compare-1"
+        },
+        {
+          "id": "branches-1",
+          "role": "scene",
+          "note": "내추럴은 말릴 때 과육이 남아 있어요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "두 가공 경로",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "내추럴은 말릴 때 과육이 남아 있어요.",
+          "previous": "branches-0"
+        },
+        {
+          "id": "branches-2",
+          "role": "scene",
+          "note": "워시드는 말리기 전에 과육을 제거해요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "두 가공 경로",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "워시드는 말리기 전에 과육을 제거해요.",
+          "previous": "branches-1"
+        },
+        {
+          "id": "branches-3",
+          "role": "scene",
+          "note": "두 가공법 모두 생두를 얻는 과정이에요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "두 가공 경로",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "두 가공법 모두 생두를 얻는 과정이에요.",
+          "previous": "branches-2"
+        }
+      ],
+      "assetIds": [
+        "cherry",
+        "tree4_a7"
+      ]
+    },
+    {
+      "id": "observe",
+      "title": "열매의 껍질과 씨를 찾아요",
+      "owner": "teacher",
+      "modules": [
+        "spotlight",
+        "layers"
+      ],
+      "stops": [
+        {
+          "id": "observe-0",
+          "role": "scene",
+          "note": "손바닥 위에 어떤 것이 보이나요?　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 표식",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "손바닥 위에 어떤 것이 보이나요?",
+          "previous": "branches-3"
+        },
+        {
+          "id": "observe-1",
+          "role": "scene",
+          "note": "붉은 껍질이 열매를 감싸고 있었어요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 표식",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "붉은 껍질이 열매를 감싸고 있었어요.",
+          "previous": "observe-0"
+        },
+        {
+          "id": "observe-2",
+          "role": "scene",
+          "note": "밝은색 씨가 껍질에서 나왔어요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 표식",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "밝은색 씨가 껍질에서 나왔어요.",
+          "previous": "observe-1"
+        }
+      ],
+      "assetIds": [
+        "u5_a5"
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "열매 속에서 무엇을 얻을까요?",
+      "owner": "teacher",
+      "modules": [
+        "morph",
+        "layers"
+      ],
+      "stops": [
+        {
+          "id": "timeline-0",
+          "role": "scene",
+          "note": "앞에서 본 사진이 오른쪽에 남아요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 축소와 누적",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "앞에서 본 사진이 오른쪽에 남아요.",
+          "previous": "observe-2"
+        },
+        {
+          "id": "timeline-1",
+          "role": "scene",
+          "note": "앞에서 본 사진이 오른쪽에 남아요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 축소와 누적",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "앞에서 본 사진이 오른쪽에 남아요.",
+          "previous": "timeline-0"
+        },
+        {
+          "id": "timeline-2",
+          "role": "scene",
+          "note": "열매 속 씨를 가공해 말리면 생두가 돼요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 축소와 누적",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "열매 속 씨를 가공해 말리면 생두가 돼요.",
+          "previous": "timeline-1"
+        }
+      ],
+      "assetIds": [
+        "cherry",
+        "u5_a5",
+        "tree4_a7"
+      ]
+    },
+    {
+      "id": "move",
+      "title": "사진을 몇 장 옮겼나요?",
+      "owner": "teacher",
+      "modules": [
+        "transfer",
+        "count"
+      ],
+      "stops": [
+        {
+          "id": "move-0",
+          "role": "scene",
+          "note": "사진을 한 장씩 오른쪽으로 옮겨요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 위치와 수량",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "사진을 한 장씩 오른쪽으로 옮겨요.",
+          "previous": "timeline-2"
+        },
+        {
+          "id": "move-1",
+          "role": "scene",
+          "note": "사진을 한 장씩 오른쪽으로 옮겨요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 위치와 수량",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "사진을 한 장씩 오른쪽으로 옮겨요.",
+          "previous": "move-0"
+        },
+        {
+          "id": "move-2",
+          "role": "scene",
+          "note": "사진을 한 장씩 오른쪽으로 옮겨요.　한 번에 한 단계씩 살펴봅니다.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 위치와 수량",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "사진을 한 장씩 오른쪽으로 옮겨요.",
+          "previous": "move-1"
+        },
+        {
+          "id": "move-3",
+          "role": "scene",
+          "note": "화면에 보이는 세 장을 세어 봅니다. 홈 키로 처음에 돌아가거나 목차에서 다른 장면을 여세요.",
+          "action": "다음 또는 직접 선택",
+          "moving": "사진 위치와 수량",
+          "fixed": "상단 조작바와 기본 화면 번호",
+          "settled": "세 장을 모두 옮겼어요. 이전을 누르면 한 장씩 돌아가요.",
+          "previous": "move-2"
+        }
+      ],
+      "assetIds": [
+        "cherry",
+        "u5_a5",
+        "tree4_a7"
+      ]
+    }
+  ],
+  "questions": []
+}

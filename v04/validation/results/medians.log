@@ -1,0 +1,16 @@
+1 lab P3 visible=374.9/403.3 raf=60.0 maxGap=16.8/33.3 p95=16.8 idle=60 release=1050 heap=6.393
+1 lab P4 visible=254.4/265.3 raf=60.0 maxGap=16.8/49.9 p95=16.8 idle=0 release=950.0 heap=2.455
+1 cold P3 visible=165.7/184.2 ready=667.6/760.9 bytes=4750647 payloads=14 heap=1.518
+1 cold P4 visible=175.6/181.5 ready=491.7/530.4 bytes=4245829 payloads=13 heap=1.513
+1 warm P3 visible=169.8/177.5 ready=569.8/636.5 bytes=0 payloads=0 heap=1.677
+1 warm P4 visible=153.8/187 ready=235.7/269.6 bytes=0 payloads=0 heap=1.674
+1 offline P3 visible=151.4/208.4 ready=614.9/758.8 bytes=0 payloads=0 heap=1.848
+1 offline P4 visible=150.1/166.5 ready=231.3/260.8 bytes=0 payloads=0 heap=1.845
+4 lab P3 visible=1061.5/1305.9 raf=60.01 maxGap=16.8/33.3 p95=16.8 idle=60 release=1049.8 heap=6.389
+4 lab P4 visible=791.4/965.3 raf=58.89 maxGap=33.4/83.3 p95=16.8 idle=0 release=966.6 heap=2.452
+4 cold P3 visible=276.3/368.8 ready=1204.1/1251.8 bytes=4750647 payloads=14 heap=1.518
+4 cold P4 visible=323.6/473.1 ready=1017.6/1260.1 bytes=4245829 payloads=13 heap=1.513
+4 warm P3 visible=271.5/435 ready=1025.1/1159.2 bytes=0 payloads=0 heap=1.677
+4 warm P4 visible=257.8/282.5 ready=577.3/645.4 bytes=0 payloads=0 heap=1.674
+4 offline P3 visible=249.6/263.5 ready=1051.5/1127.2 bytes=0 payloads=0 heap=1.848
+4 offline P4 visible=240.1/266 ready=587.1/704.9 bytes=0 payloads=0 heap=1.845

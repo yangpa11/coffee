@@ -301,5 +301,17 @@
       </li>
     </ol>
   </main>
+<script>
+document.addEventListener('keydown', function (event) {
+  if (event.defaultPrevented || event.repeat || event.isComposing ||
+      event.ctrlKey || event.metaKey || event.altKey ||
+      event.target.isContentEditable || event.target.closest?.('input,textarea,select')) return;
+  if (event.code === 'KeyL' || event.key === 'l' || event.key === 'L') {
+    event.preventDefault();
+    location.assign('./lab/');
+  }
+});
+</script>
 </body>
 </html>
+

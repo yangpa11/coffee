@@ -1,0 +1,9 @@
+coffee []
+reading []
+REJECT 22 c.style.background='#EDDFC9' 402
+REJECT 23 c.style.background='#E4E9D8' 402
+REJECT 24 c.style.background='#43291c' 402
+REJECT 25 c.querySelector('strong').style.color='red' 405
+REJECT 24 c.style.transform='translateX(19px)' 406
+REJECT 18 c.style.background='#EDDFC9' 402
+PASS choice geometry and reset

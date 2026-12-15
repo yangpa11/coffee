@@ -1,0 +1,10 @@
+check 10 17 15 ['table-0', 'aroma-0']
+lesson01 30 53 43 ['L01-12-1', 'L01-13-1', 'L01-15-1', 'L01-16-1', 'L01-20-1']
+lesson02 30 51 37 []
+lesson03 30 80 38 []
+lesson04 30 71 35 []
+lesson05 30 73 33 []
+lesson06 30 78 34 []
+preview 9 39 26 []
+workshop 25 71 42 []
+PASS combinations, pages, stops, lesson stops, notes 36 224.0 1672 1252 533

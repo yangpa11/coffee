@@ -1,0 +1,17 @@
+PASS plan, 39 guided stops, 6 image files, 17 module dependencies
+REJECT editor
+REJECT lab app
+REJECT duplicate stop
+REJECT no note
+REJECT unknown effect
+REJECT invalid bounds
+REJECT asset missing
+REJECT bad target
+REJECT invalid kind
+REJECT invalid count
+REJECT wrong lens
+REJECT wrong SHA
+REJECT note mismatch
+REJECT different title
+REJECT wrong previous
+REJECT missing overview

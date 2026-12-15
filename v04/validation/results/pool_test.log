@@ -1,0 +1,3 @@
+PASS same hash, separate file types and subjects, conflicting data rejected
+PASS existing folder preserved
+PASS rejected incomplete bundle not persisted

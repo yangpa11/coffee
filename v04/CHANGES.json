@@ -1,0 +1,178 @@
+{
+  "baseline": "b732e6f450ea909ce5aa2a7cec1ac37b5afe59b8",
+  "version": "0.4.0-p4",
+  "sandbox": true,
+  "productionChanges": [],
+  "projectInputs": {
+    "01-coffee_curriculum_16_v2-1-.txt": "6c6b858fde8162f0daa2d1890468127dc8404065c0acce496d96f36d3224e58f",
+    "02-coffee_education_guidelines_v338-1-.txt": "7b6751d0a63da216d119a74b7b813b821f97ec31e1e9781e9420e6b10b027f06"
+  },
+  "baselineArtifacts": {
+    "Coffee_Engine_P3.html": "340c5901de6a700d779f5ccf8f381cbe83549f0b30abdbe2dbede70fb55185c4",
+    "Coffee_Engine_P3_Dev.zip": "7bd897bbcf7f94a7e33238ff8387812d35f24c164780e1c0831b73045d824bfd"
+  },
+  "comparedSourceFiles": {
+    "contracts/modules.json": {
+      "before": "798010a2eea6760a9f83a4943ed2b069f82026dcfd40c55574449beea5d0e77e",
+      "after": "d51247d91b4a7ca4e01bdb48f8b0879022906590e3d6c8ca2130b06c82ef435c"
+    },
+    "engine/cache.js": {
+      "before": "7f236aabd78a642ccd681be90f0dea911b8c18c7b79c70f716746cb9a26569e2",
+      "after": "b293fbea50a0acdfcf28b6525cdadc4ce75250ba5bc0482528379b26e4865faa"
+    },
+    "engine/effects/count.js": {
+      "before": "bb5599976c68f4b5f98d891f76a5bfe90aecbe8e8ce38b7a2ee5ef2ca4031f9d",
+      "after": "0f8b37853598257c8fa9bea745ca12740dd22c93cda5dcf483ca95d87d73f33b"
+    },
+    "engine/runtime.js": {
+      "before": "404da728cd0c39a7c2a0068d08039a84576557672febf2aeece0380f9ff39831",
+      "after": "2e17f25eb068bf0613ec3cd22fad66cb5362e639abfee467b6940f1022e5bb30"
+    },
+    "engine/shell.js": {
+      "before": "16616d8bdb46bb5a2e6ec85587f6c3a6733b89fb602fae8d5e7426c479743322",
+      "after": "c472cedfc200c8d4d9f53efa74cbdc988327382a84221ff4b9be6f5b65c530d2"
+    },
+    "engine/ui.js": {
+      "before": "ba8431da737645e66eed7bedf4873c458b7e45997963ac7a17e84e5de739108f",
+      "after": "d6fe3d5ad04bc4c529faa9dbc54b2504ffb792386e12b1f337e79392728628a0"
+    },
+    "examples/lessons/workshop.json": {
+      "before": "41b91b06d849a9a4414700b693098226808df53c849fae1e6e0d8af0127b8f90",
+      "after": "70e347bd0bdad468015cf94a21485651936f58b22610fed8128317cef892f9ed"
+    },
+    "lab/bridge.js": {
+      "before": "091159627f164ed49c285f68128b711e96aa02c5dd1c2a00b786f6d08c8302da",
+      "after": "381b79445e0b4bd8770cc37844e8a1bc7362a25d6fb82496df409a95dbab7aab"
+    },
+    "lab/host.js": {
+      "before": "ed84e0aebfcc245767b5857cd868a2441fe51acd619c6fffd7891c47c862309f",
+      "after": "5de0e3800be263ea97d597c01e1cca5b07968ef4c27f3db79ca7f24e9ef3c755"
+    },
+    "lab/index.html": {
+      "before": "f0b3a8f11c8fe47a6e12260a49d32068fb905e94002122a08977a0623e16a100",
+      "after": "3b67f70679d26e5fddab39ca66e34c64f822938ce582b11c47a970e9a6956562"
+    },
+    "templates/stage.css": {
+      "before": "1e83b5957330eed83da9936fb52b8e10ea88573d87d7f783053c8f055c3b779e",
+      "after": "8bb43f2353093cbe8fa768c296051b62313e67f33c853c31ad9b1d5d5169510f"
+    },
+    "tools/batch.py": {
+      "before": null,
+      "after": "ef4d7658f7ead6badc4e0326d917d3f90da913aadf02586f16075616f9b9d18e"
+    },
+    "tools/build.py": {
+      "before": "9c827e1de0a61c299fe39a7964edfb65de364f77deaf410b8705eced40ab8107",
+      "after": "00d2ab9d5600f82878cdd03fa918b3fb82f0c06b77d4de508b6ba6fdda5e8941"
+    },
+    "tools/lab.py": {
+      "before": "c6e884067ab44888b9dec8553ef58490527eb23ac954cc10e507c37d61967557",
+      "after": "7a28d0a82b310cefd8b730f88a511e404e8ebe6551f7e2330b2a67165f3af6d6"
+    },
+    "tools/report.py": {
+      "before": null,
+      "after": "7ebfb8867e7a756a1b007da9c5422cae370a8d2797542ddd53d1ad48404ce9ad"
+    }
+  },
+  "deliverables": {
+    "Coffee_Engine_P4.html": {
+      "bytes": 5512563,
+      "sha256": "0a1ef4a207fe364ef997dc3b1b4adf590c3a65a22cb5a25d548df04f2d39c578"
+    },
+    "Coffee_Engine_P4_Report.html": {
+      "bytes": 12686,
+      "sha256": "529d310c6b079251c709b9cc1c6f671274729411c6ac3af8f9137b09cc388778"
+    }
+  },
+  "sampleBuilds": {
+    "lesson01.html": {
+      "id": "lesson01",
+      "version": "3ec6742a295cec323bcf",
+      "modules": [
+        "runtime",
+        "shell",
+        "assets",
+        "legacy",
+        "motion",
+        "space",
+        "morph"
+      ],
+      "sha256": "e7e60116de074454cf7d37bdba41ae175b741ed28efaa23593d0b0e103ec485c",
+      "bytes": 163351
+    },
+    "lesson02.html": {
+      "id": "lesson02",
+      "version": "c939d09b84f1ca152ce9",
+      "modules": [
+        "runtime",
+        "shell",
+        "assets",
+        "legacy",
+        "motion",
+        "morph"
+      ],
+      "sha256": "5a84ead3cecff6ae0fcc797be93cf57c92287f0498a5e1aee95447096178a601",
+      "bytes": 90243
+    },
+    "lesson03.html": {
+      "id": "lesson03",
+      "version": "484a6072d724a2594ea2",
+      "modules": [
+        "runtime",
+        "shell",
+        "assets",
+        "legacy",
+        "motion",
+        "path"
+      ],
+      "sha256": "d372141fad481dfa3ae5601cfb720ffb888757720dff974a16b7c698152fa3f5",
+      "bytes": 128625
+    },
+    "lesson04.html": {
+      "id": "lesson04",
+      "version": "8529616e4a22bbc29f5e",
+      "modules": [
+        "runtime",
+        "shell",
+        "assets",
+        "legacy",
+        "motion",
+        "space",
+        "layers",
+        "parts"
+      ],
+      "sha256": "75cbacfd70e651dde82cde8b71dc43def9bf2b9d173c20e69da7b20ed558e61b",
+      "bytes": 145856
+    },
+    "lesson05.html": {
+      "id": "lesson05",
+      "version": "e96293002f4814f18d29",
+      "modules": [
+        "runtime",
+        "shell",
+        "assets",
+        "legacy",
+        "motion",
+        "space",
+        "markers",
+        "path"
+      ],
+      "sha256": "8b1ad1cebd2383cf6f7333c96c582f228a55b0e496c7aeedf6fe893f60b8bbe5",
+      "bytes": 147694
+    },
+    "lesson06.html": {
+      "id": "lesson06",
+      "version": "c1a10672feede39f8cb6",
+      "modules": [
+        "runtime",
+        "shell",
+        "assets",
+        "legacy",
+        "motion",
+        "space",
+        "markers"
+      ],
+      "sha256": "3a65f22922d42e182eda155cd30eedd949fe0335d2fb434908dc066017caba5c",
+      "bytes": 160246
+    }
+  }
+}

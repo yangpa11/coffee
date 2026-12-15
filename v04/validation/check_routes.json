@@ -1,0 +1,4 @@
+{
+ "guided": ["start-0","cafe-0","table-0","return-0","aroma-0","compare-0","order-0","order-1","order-2","order-3","taste-0","taste-1","taste-2","sequence-0","sequence-1","sequence-2","end-0"],
+ "free": ["start-0","cafe-0","table-0","return-0","aroma-0","compare-0","order-0","order-1","order-2","order-3","taste-0","sequence-0","sequence-1","sequence-2","end-0"]
+}

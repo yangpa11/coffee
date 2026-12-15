@@ -1,0 +1,1048 @@
+{
+  "lessons": {
+    "lesson01": {
+      "html": 163351,
+      "images": 25,
+      "size": 8938530
+    },
+    "lesson02": {
+      "html": 90243,
+      "images": 18,
+      "size": 5675780
+    },
+    "lesson03": {
+      "html": 128625,
+      "images": 12,
+      "size": 4283326
+    },
+    "lesson04": {
+      "html": 145856,
+      "images": 21,
+      "size": 9731229
+    },
+    "lesson05": {
+      "html": 147694,
+      "images": 16,
+      "size": 7168657
+    },
+    "lesson06": {
+      "html": 160246,
+      "images": 23,
+      "size": 10669979
+    }
+  },
+  "assets": [
+    {
+      "lesson": "lesson01",
+      "id": "new",
+      "source": "assets/coffee/culture/new.webp",
+      "file": "assets/coffee/culture/new.webp",
+      "sha256": "a366e43bde7d12f6e0ec0718f5f24ce154a7963e226bf5fb06f9c46dbb66a651",
+      "size": 416150
+    },
+    {
+      "lesson": "lesson01",
+      "id": "goat",
+      "source": "assets/coffee/culture/goat.webp",
+      "file": "assets/coffee/culture/goat.webp",
+      "sha256": "14334c1ae383de1eab7969835f202b34d892c542a99879d10e46591f80b55320",
+      "size": 546318
+    },
+    {
+      "lesson": "lesson01",
+      "id": "ship",
+      "source": "assets/coffee/culture/ship.webp",
+      "file": "assets/coffee/culture/ship.webp",
+      "sha256": "bf69b53af8503ebc8a281f70f81467588e20ba5c2c0a5b0681a34d130d2cf8e0",
+      "size": 507484
+    },
+    {
+      "lesson": "lesson01",
+      "id": "cafe",
+      "source": "assets/coffee/culture/cafe.webp",
+      "file": "assets/coffee/culture/cafe.webp",
+      "sha256": "2768a00d1cd40710db4a82db2561b636ad246888582f8eebc3b8fb6ee89eb202",
+      "size": 349642
+    },
+    {
+      "lesson": "lesson01",
+      "id": "cup",
+      "source": "assets/coffee/culture/cup.webp",
+      "file": "assets/coffee/culture/cup.webp",
+      "sha256": "59a2e3294a4012df4be1b4571d0aacdbbffb8b15fc2d7a679700b63cf4586eef",
+      "size": 70844
+    },
+    {
+      "lesson": "lesson01",
+      "id": "latte",
+      "source": "assets/coffee/culture/latte.webp",
+      "file": "assets/coffee/culture/latte.webp",
+      "sha256": "414953227b78d1811a35282fcdabd16fbf7e58efcc98d7e55656464544fc50bf",
+      "size": 54334
+    },
+    {
+      "lesson": "lesson01",
+      "id": "mix",
+      "source": "assets/coffee/culture/mix.webp",
+      "file": "assets/coffee/culture/mix.webp",
+      "sha256": "bcd6c721046c41eb6d2fb4a453fc2218638e7027bdb7ccb4e27655429f0c43a0",
+      "size": 80908
+    },
+    {
+      "lesson": "lesson01",
+      "id": "water",
+      "source": "assets/coffee/culture/water.webp",
+      "file": "assets/coffee/culture/water.webp",
+      "sha256": "bb4ab30c4e99d03128dc50b2ec34f82b7cae318510719c3a39537581558045b4",
+      "size": 62092
+    },
+    {
+      "lesson": "lesson01",
+      "id": "roast",
+      "source": "assets/coffee/beans/roast.webp",
+      "file": "assets/coffee/beans/roast.webp",
+      "sha256": "4ebd843aea3d3387ccc34d9d7eca9d84627f0f4ba1c9890d58813ec06f09bd33",
+      "size": 632798
+    },
+    {
+      "lesson": "lesson01",
+      "id": "cherry",
+      "source": "assets/coffee/culture/cherry.webp",
+      "file": "assets/coffee/culture/cherry.webp",
+      "sha256": "c3ab1cd97ddeacf6510390cd69f5aa5e08c483c66283b69679a6fb9a8cc5bb09",
+      "size": 499942
+    },
+    {
+      "lesson": "lesson01",
+      "id": "herder",
+      "source": "assets/coffee/culture/herder.webp",
+      "file": "assets/coffee/culture/herder.webp",
+      "sha256": "baa53a8eb7cc249282155d19d2a1a21ba4589a9a03592f3e37de692740fffd03",
+      "size": 557578
+    },
+    {
+      "lesson": "lesson01",
+      "id": "kaldiClose",
+      "source": "assets/coffee/culture/kaldiClose.webp",
+      "file": "assets/coffee/culture/kaldiClose.webp",
+      "sha256": "45c644d0a6b7aa282a5b3714635a4ebafc0ee35399b3df136a62246704da3993",
+      "size": 522050
+    },
+    {
+      "lesson": "lesson01",
+      "id": "awake",
+      "source": "assets/coffee/culture/awake.webp",
+      "file": "assets/coffee/culture/awake.webp",
+      "sha256": "13cc3b4228e7ee47a9809c3efccabbebcbf9232f6f4fc4d5483c1a2c9593261f",
+      "size": 65240
+    },
+    {
+      "lesson": "lesson01",
+      "id": "monk",
+      "source": "assets/coffee/culture/monk.webp",
+      "file": "assets/coffee/culture/monk.webp",
+      "sha256": "874718ebd9636aaad707bb2cf0e276e517f7d8923901fedf38e0412fd00cac26",
+      "size": 482998
+    },
+    {
+      "lesson": "lesson01",
+      "id": "ethiopia",
+      "source": "assets/coffee/culture/ethiopia.webp",
+      "file": "assets/coffee/culture/ethiopia.webp",
+      "sha256": "06072209fd0997be3939b448a4ace2376f4b30bf1c518661027ee37ef5b073f9",
+      "size": 704132
+    },
+    {
+      "lesson": "lesson01",
+      "id": "yemen",
+      "source": "assets/coffee/culture/yemen.webp",
+      "file": "assets/coffee/culture/yemen.webp",
+      "sha256": "5c7153f1210118f1533da49b607a8aa60191ea1f235a06dc3064b1324179795e",
+      "size": 661162
+    },
+    {
+      "lesson": "lesson01",
+      "id": "ottoman",
+      "source": "assets/coffee/culture/ottoman.webp",
+      "file": "assets/coffee/culture/ottoman.webp",
+      "sha256": "03844ea9104000d72884a74e18a2f050fcf4334f14b937eac6ea58b46ced256c",
+      "size": 628798
+    },
+    {
+      "lesson": "lesson01",
+      "id": "europe",
+      "source": "assets/coffee/culture/europe.webp",
+      "file": "assets/coffee/culture/europe.webp",
+      "sha256": "07f75c7bda3915358d5a26070b1e0d727831e0f0d99a09134d61a019cdc254a5",
+      "size": 384078
+    },
+    {
+      "lesson": "lesson01",
+      "id": "palace",
+      "source": "assets/coffee/culture/palace.webp",
+      "file": "assets/coffee/culture/palace.webp",
+      "sha256": "7a8b8f3319157b94cf59a52dea0e11d3d95f123cfda443b0d2c726cebd8fa685",
+      "size": 382378
+    },
+    {
+      "lesson": "lesson01",
+      "id": "dabang",
+      "source": "assets/coffee/culture/dabang.webp",
+      "file": "assets/coffee/culture/dabang.webp",
+      "sha256": "a9f42b265e2c84fe9bc9aca5ad44c1fc3394b27ce966dd45e107a2ed55f36ad9",
+      "size": 365786
+    },
+    {
+      "lesson": "lesson01",
+      "id": "barista",
+      "source": "assets/coffee/culture/barista.webp",
+      "file": "assets/coffee/culture/barista.webp",
+      "sha256": "e02421bde519312aa77bc07af44d0b503b515056c2ab2c1272136939a25642e4",
+      "size": 242808
+    },
+    {
+      "lesson": "lesson01",
+      "id": "horse",
+      "source": "assets/coffee/culture/horse.webp",
+      "file": "assets/coffee/culture/horse.webp",
+      "sha256": "002e7f7a7ee0ec73644315c51d92c8c43511099d992aadb77bd44a2465e5aa34",
+      "size": 138966
+    },
+    {
+      "lesson": "lesson01",
+      "id": "goatAnimal",
+      "source": "assets/coffee/culture/goatAnimal.webp",
+      "file": "assets/coffee/culture/goatAnimal.webp",
+      "sha256": "a89dfac418847c695f89ceee34cda1ebe28f3b1804cc0d3e1cec7c61bf15c6c2",
+      "size": 142464
+    },
+    {
+      "lesson": "lesson01",
+      "id": "cat",
+      "source": "assets/coffee/culture/cat.webp",
+      "file": "assets/coffee/culture/cat.webp",
+      "sha256": "d16dc83a18b4f7c18719bf18a06ec9e53a9c3d202a9a4ee980bf103224f24ee3",
+      "size": 156368
+    },
+    {
+      "lesson": "lesson01",
+      "id": "cow",
+      "source": "assets/coffee/culture/cow.webp",
+      "file": "assets/coffee/culture/cow.webp",
+      "sha256": "7d04c1b228a200220338c63b207d109acc42b2d0c9293fc76dc2d2de2e378c95",
+      "size": 118670
+    },
+    {
+      "lesson": "lesson02",
+      "id": "table02",
+      "source": "assets/coffee/culture/l02-table.webp",
+      "file": "assets/coffee/culture/l02-table.webp",
+      "sha256": "7cdd2ac42859f0f8c5a40e23507fd43cfb7a71300bdb313ea0efc1e01d7eb73a",
+      "size": 338278
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02bean",
+      "source": "assets/coffee/culture/l02-bean.webp",
+      "file": "assets/coffee/culture/l02-bean.webp",
+      "sha256": "28d748f564285868d9dfde2b114aa631e0a435934c44e505454936ee5b7a4620",
+      "size": 358230
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02cup",
+      "source": "assets/coffee/culture/l02-cup.webp",
+      "file": "assets/coffee/culture/l02-cup.webp",
+      "sha256": "b2a0dc153578638b88529a7bc24e65d28597eed36d45e613dbcd497fedd29db5",
+      "size": 190946
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02cafe",
+      "source": "assets/coffee/culture/l02-cafe.webp",
+      "file": "assets/coffee/culture/l02-cafe.webp",
+      "sha256": "3331d76885cd8cd680b9425fdb30c935abaad3afcf0e526600b01f36918d91a6",
+      "size": 337490
+    },
+    {
+      "lesson": "lesson02",
+      "id": "ethiopia",
+      "source": "assets/coffee/culture/ethiopia.webp",
+      "file": "assets/coffee/culture/ethiopia.webp",
+      "sha256": "06072209fd0997be3939b448a4ace2376f4b30bf1c518661027ee37ef5b073f9",
+      "size": 704132
+    },
+    {
+      "lesson": "lesson02",
+      "id": "yemen",
+      "source": "assets/coffee/culture/yemen.webp",
+      "file": "assets/coffee/culture/yemen.webp",
+      "sha256": "5c7153f1210118f1533da49b607a8aa60191ea1f235a06dc3064b1324179795e",
+      "size": 661162
+    },
+    {
+      "lesson": "lesson02",
+      "id": "europe",
+      "source": "assets/coffee/culture/europe.webp",
+      "file": "assets/coffee/culture/europe.webp",
+      "sha256": "07f75c7bda3915358d5a26070b1e0d727831e0f0d99a09134d61a019cdc254a5",
+      "size": 384078
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02latte",
+      "source": "assets/coffee/culture/l02-latte.webp",
+      "file": "assets/coffee/culture/l02-latte.webp",
+      "sha256": "862bd65d6ad27994414bf575d39f5b0d83350ffa50d17063ec7b0f44dce33413",
+      "size": 410804
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02talk",
+      "source": "assets/coffee/culture/l02-talk.webp",
+      "file": "assets/coffee/culture/l02-talk.webp",
+      "sha256": "ebf8affcfd53aa9388278cb080567c91cdcf17583af51439e9e4ebc03d78f4da",
+      "size": 482784
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02mug",
+      "source": "assets/coffee/culture/l02-mug.webp",
+      "file": "assets/coffee/culture/l02-mug.webp",
+      "sha256": "746896e8091f41b1bf5aa82ad37b26760c4948d3dd425eb2e8827abc158dd39b",
+      "size": 159184
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02counter",
+      "source": "assets/coffee/culture/l02-counter.webp",
+      "file": "assets/coffee/culture/l02-counter.webp",
+      "sha256": "a4d30ba2421c956861e34ef7b8b883b400f7b4aeee934585c5e58e101d33b4ec",
+      "size": 256104
+    },
+    {
+      "lesson": "lesson02",
+      "id": "Co9",
+      "source": "assets/coffee/sensory/Co9.webp",
+      "file": "assets/coffee/sensory/Co9.webp",
+      "sha256": "68c93e5c9ce5940c40ae6fab7dd3a0a33b66b9c310ea7d458bdd90d02ff99e2b",
+      "size": 254532
+    },
+    {
+      "lesson": "lesson02",
+      "id": "Es11",
+      "source": "assets/coffee/sensory/Es11.webp",
+      "file": "assets/coffee/sensory/Es11.webp",
+      "sha256": "e8938a9bd91050a0b462907777cefb5b7da880a96c066c66237fb7285d3ae5c9",
+      "size": 124610
+    },
+    {
+      "lesson": "lesson02",
+      "id": "Es25",
+      "source": "assets/coffee/sensory/Es25.webp",
+      "file": "assets/coffee/sensory/Es25.webp",
+      "sha256": "bfe0a2203f207f59bcabd34a7f824c06476c4c9e18ff3de4d5766c2cb7a5b547",
+      "size": 382772
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02dark",
+      "source": "assets/coffee/culture/l02-dark.webp",
+      "file": "assets/coffee/culture/l02-dark.webp",
+      "sha256": "b06346344f08171f07844c3323a4cc21db83506e578dd2b6f2b8fc189d3e42f7",
+      "size": 71956
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02turkish",
+      "source": "assets/coffee/culture/l02-turkish.webp",
+      "file": "assets/coffee/culture/l02-turkish.webp",
+      "sha256": "6798775b462349ec4dd7225c77afa769ed18084bb0f93bab7e61b320a1f1ca7e",
+      "size": 239048
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02london",
+      "source": "assets/coffee/culture/l02-london.webp",
+      "file": "assets/coffee/culture/l02-london.webp",
+      "sha256": "5821508007f46dd28a7bb6b520b5672ef4c2249ca3fb32356b8b50375b076b45",
+      "size": 103366
+    },
+    {
+      "lesson": "lesson02",
+      "id": "l02fincan",
+      "source": "assets/coffee/culture/l02-fincan.webp",
+      "file": "assets/coffee/culture/l02-fincan.webp",
+      "sha256": "722be7faaf880f9369bc22b0d29197d3bc22a210f051652b746f9ad0e1700c8e",
+      "size": 124870
+    },
+    {
+      "lesson": "lesson03",
+      "id": "La5",
+      "source": "assets/coffee/culture/menu-La5.webp",
+      "file": "assets/coffee/culture/menu-La5.webp",
+      "sha256": "647102940c17e818a8b19e1fd02ea07230c8d315fa5ed5b28b5a80206299708a",
+      "size": 284036
+    },
+    {
+      "lesson": "lesson03",
+      "id": "counter",
+      "source": "assets/coffee/culture/menu-counter.webp",
+      "file": "assets/coffee/culture/l02-counter.webp",
+      "sha256": "a4d30ba2421c956861e34ef7b8b883b400f7b4aeee934585c5e58e101d33b4ec",
+      "size": 256104
+    },
+    {
+      "lesson": "lesson03",
+      "id": "menu3_roast",
+      "source": "assets/coffee/culture/menu-roast.webp",
+      "file": "assets/coffee/beans/roast.webp",
+      "sha256": "4ebd843aea3d3387ccc34d9d7eca9d84627f0f4ba1c9890d58813ec06f09bd33",
+      "size": 632798
+    },
+    {
+      "lesson": "lesson03",
+      "id": "ch",
+      "source": "assets/coffee/culture/menu-ch.webp",
+      "file": "assets/coffee/culture/menu-ch.webp",
+      "sha256": "e509801702bdb941744def72a5b567f390329811d49e71099b6a9f529eb39867",
+      "size": 357872
+    },
+    {
+      "lesson": "lesson03",
+      "id": "menu3_latte",
+      "source": "assets/coffee/culture/menu-latte.webp",
+      "file": "assets/coffee/culture/l02-latte.webp",
+      "sha256": "862bd65d6ad27994414bf575d39f5b0d83350ffa50d17063ec7b0f44dce33413",
+      "size": 410804
+    },
+    {
+      "lesson": "lesson03",
+      "id": "menu3_cup",
+      "source": "assets/coffee/culture/menu-cup.webp",
+      "file": "assets/coffee/culture/l02-cup.webp",
+      "sha256": "b2a0dc153578638b88529a7bc24e65d28597eed36d45e613dbcd497fedd29db5",
+      "size": 190946
+    },
+    {
+      "lesson": "lesson03",
+      "id": "Es0",
+      "source": "assets/coffee/culture/menu-Es0.webp",
+      "file": "assets/coffee/culture/menu-Es0.webp",
+      "sha256": "31ed519866cf268847df7254b5977a0e32929eac7ac0ba3d0518ebfadc08ae23",
+      "size": 229366
+    },
+    {
+      "lesson": "lesson03",
+      "id": "am",
+      "source": "assets/coffee/culture/menu-am.webp",
+      "file": "assets/coffee/culture/menu-am.webp",
+      "sha256": "1e97a15fde8cfac606c9e986e778b9a71267ecdcafafdb7735c71577f5f587b9",
+      "size": 345936
+    },
+    {
+      "lesson": "lesson03",
+      "id": "ex",
+      "source": "assets/coffee/culture/menu-ex.webp",
+      "file": "assets/coffee/culture/menu-ex.webp",
+      "sha256": "b5ab7428bb18b889b7fd93e7cf2e79d62dee55ff0a69916d387628610fb1ca86",
+      "size": 453030
+    },
+    {
+      "lesson": "lesson03",
+      "id": "menu3_cafe",
+      "source": "assets/coffee/culture/menu-cafe.webp",
+      "file": "assets/coffee/culture/l02-cafe.webp",
+      "sha256": "3331d76885cd8cd680b9425fdb30c935abaad3afcf0e526600b01f36918d91a6",
+      "size": 337490
+    },
+    {
+      "lesson": "lesson03",
+      "id": "talk",
+      "source": "assets/coffee/culture/menu-talk.webp",
+      "file": "assets/coffee/culture/l02-talk.webp",
+      "sha256": "ebf8affcfd53aa9388278cb080567c91cdcf17583af51439e9e4ebc03d78f4da",
+      "size": 482784
+    },
+    {
+      "lesson": "lesson03",
+      "id": "art",
+      "source": "assets/coffee/culture/menu-art.webp",
+      "file": "assets/coffee/culture/menu-art.webp",
+      "sha256": "128fd0640195fff0f5ee03d37f7ac87fd16b00e2e95fcfe2a17949d6707ef401",
+      "size": 172344
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_b16",
+      "source": "assets/coffee/beans/tree4_b16.webp",
+      "file": "assets/coffee/beans/tree4_b16.webp",
+      "sha256": "a8104286ea9b9abdadd489d9867fe2104ae96481e7097d2a851d90ac97c74e40",
+      "size": 508470
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_b35",
+      "source": "assets/coffee/beans/tree4_b35.webp",
+      "file": "assets/coffee/beans/tree4_b35.webp",
+      "sha256": "ca97ef04598d334b84aa889454871b611d2da9cd52115e1edb0b606eb8377065",
+      "size": 1134158
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_f80",
+      "source": "assets/coffee/beans/tree4_f80.webp",
+      "file": "assets/coffee/beans/tree4_f80.webp",
+      "sha256": "f140aae05b743c97eab2216f4f469367e7658f73615abcab2f2616de83d20adb",
+      "size": 228672
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_Es0",
+      "source": "assets/coffee/beans/tree4_Es0.webp",
+      "file": "assets/coffee/culture/menu-Es0.webp",
+      "sha256": "31ed519866cf268847df7254b5977a0e32929eac7ac0ba3d0518ebfadc08ae23",
+      "size": 229366
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_La5",
+      "source": "assets/coffee/beans/tree4_La5.webp",
+      "file": "assets/coffee/culture/menu-La5.webp",
+      "sha256": "647102940c17e818a8b19e1fd02ea07230c8d315fa5ed5b28b5a80206299708a",
+      "size": 284036
+    },
+    {
+      "lesson": "lesson04",
+      "id": "roast",
+      "source": "assets/coffee/beans/roast.webp",
+      "file": "assets/coffee/beans/roast.webp",
+      "sha256": "4ebd843aea3d3387ccc34d9d7eca9d84627f0f4ba1c9890d58813ec06f09bd33",
+      "size": 632798
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_ch",
+      "source": "assets/coffee/beans/tree4_ch.webp",
+      "file": "assets/coffee/culture/menu-ch.webp",
+      "sha256": "e509801702bdb941744def72a5b567f390329811d49e71099b6a9f529eb39867",
+      "size": 357872
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_nut",
+      "source": "assets/coffee/beans/tree4_nut.webp",
+      "file": "assets/coffee/beans/tree4_nut.webp",
+      "sha256": "fd39af678dc90e9b6c4844fc89d286c97fda2d0ba6dec12e54d475e8ced9ff05",
+      "size": 315418
+    },
+    {
+      "lesson": "lesson04",
+      "id": "cherry",
+      "source": "assets/coffee/culture/cherry.webp",
+      "file": "assets/coffee/culture/cherry.webp",
+      "sha256": "c3ab1cd97ddeacf6510390cd69f5aa5e08c483c66283b69679a6fb9a8cc5bb09",
+      "size": 499942
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_a12",
+      "source": "assets/coffee/beans/tree4_a12.webp",
+      "file": "assets/coffee/beans/tree4_a12.webp",
+      "sha256": "2a04097370d053443b7f9f7f6c4dde09cf89ca22b1105f31b5949bb48e053393",
+      "size": 512974
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_wheat",
+      "source": "assets/coffee/beans/tree4_wheat.webp",
+      "file": "assets/coffee/beans/tree4_wheat.webp",
+      "sha256": "9c09c857441aecb1925be134368d618ae12f5c43eb7a2fa160d937424351e83a",
+      "size": 247466
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_a7",
+      "source": "assets/coffee/beans/tree4_a7.webp",
+      "file": "assets/coffee/beans/tree4_a7.webp",
+      "sha256": "3c66878552f122788e4b4e089d4d6af279b659e2ccb05bfa38d48d00a9218ed5",
+      "size": 629626
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_b31",
+      "source": "assets/coffee/beans/tree4_b31.webp",
+      "file": "assets/coffee/beans/tree4_b31.webp",
+      "sha256": "772052c4875cbc020a6720336a45a78990105abcff380ad12d2bc4c177eda098",
+      "size": 648448
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_rob1",
+      "source": "assets/coffee/beans/tree4_rob1.webp",
+      "file": "assets/coffee/beans/tree4_rob1.webp",
+      "sha256": "f4dc285fdcc1cca2a55d084a256dcb44c056d152a0bc34627364ef132b7450ea",
+      "size": 438280
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_a0",
+      "source": "assets/coffee/beans/tree4_a0.webp",
+      "file": "assets/coffee/beans/tree4_a0.webp",
+      "sha256": "b88efe489e679d750fa1942f47fbd78fb5d5f9caea755835e44d5e939c594872",
+      "size": 537724
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_f74",
+      "source": "assets/coffee/beans/tree4_f74.webp",
+      "file": "assets/coffee/beans/tree4_f74.webp",
+      "sha256": "c8a3ebdd44ad7dae8c434222055f0b1114fc00271822a3c6234c6cc72424b864",
+      "size": 429054
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_f79",
+      "source": "assets/coffee/beans/tree4_f79.webp",
+      "file": "assets/coffee/beans/tree4_f79.webp",
+      "sha256": "85df78cd82c41b70797c8ee34f94df65dece0af44f46109fa975b3ad17f9e112",
+      "size": 443272
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_e51",
+      "source": "assets/coffee/beans/tree4_e51.webp",
+      "file": "assets/coffee/beans/tree4_e51.webp",
+      "sha256": "add2266ff1b7a0bde59f65ec682f11db15613c538da9a37174598e8e62991729",
+      "size": 762688
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_a5",
+      "source": "assets/coffee/beans/tree4_a5.webp",
+      "file": "assets/coffee/beans/tree4_a5.webp",
+      "sha256": "99e66cf47822c7040b378ac4c290ec35e225a7c5313a5b2a916a208955abbfab",
+      "size": 267982
+    },
+    {
+      "lesson": "lesson04",
+      "id": "l02bean",
+      "source": "assets/coffee/culture/l02-bean.webp",
+      "file": "assets/coffee/culture/l02-bean.webp",
+      "sha256": "28d748f564285868d9dfde2b114aa631e0a435934c44e505454936ee5b7a4620",
+      "size": 358230
+    },
+    {
+      "lesson": "lesson04",
+      "id": "tree4_pack39",
+      "source": "assets/coffee/beans/tree4_pack39.webp",
+      "file": "assets/coffee/beans/tree4_pack39.webp",
+      "sha256": "1c750040de4e6400ef803604d1dd5b66b910f094ce753d3c6051da1ad5763962",
+      "size": 117706
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_pack39",
+      "source": "assets/coffee/beans/tree4_pack39.webp",
+      "file": "assets/coffee/beans/tree4_pack39.webp",
+      "sha256": "1c750040de4e6400ef803604d1dd5b66b910f094ce753d3c6051da1ad5763962",
+      "size": 117706
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_counter",
+      "source": "assets/coffee/culture/l02-counter.webp",
+      "file": "assets/coffee/culture/l02-counter.webp",
+      "sha256": "a4d30ba2421c956861e34ef7b8b883b400f7b4aeee934585c5e58e101d33b4ec",
+      "size": 256104
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_a5",
+      "source": "assets/coffee/beans/tree4_a5.webp",
+      "file": "assets/coffee/beans/tree4_a5.webp",
+      "sha256": "99e66cf47822c7040b378ac4c290ec35e225a7c5313a5b2a916a208955abbfab",
+      "size": 267982
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_cup",
+      "source": "assets/coffee/culture/l02-cup.webp",
+      "file": "assets/coffee/culture/l02-cup.webp",
+      "sha256": "b2a0dc153578638b88529a7bc24e65d28597eed36d45e613dbcd497fedd29db5",
+      "size": 190946
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_viet",
+      "source": "assets/coffee/beans/u5_viet.webp",
+      "file": "assets/coffee/beans/u5_viet.webp",
+      "sha256": "ba9f4941887496db0bc623962eee7ff35a844adec795523ff1bf3fb51549da8a",
+      "size": 115064
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_am",
+      "source": "assets/coffee/culture/menu-am.webp",
+      "file": "assets/coffee/culture/menu-am.webp",
+      "sha256": "1e97a15fde8cfac606c9e986e778b9a71267ecdcafafdb7735c71577f5f587b9",
+      "size": 345936
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_ar4",
+      "source": "assets/coffee/beans/u5_ar4.webp",
+      "file": "assets/coffee/beans/u5_ar4.webp",
+      "sha256": "50b465e796a56d192c81c806e452fd9ac1e65f0c2b29b7b1fd2bb1998d871cc6",
+      "size": 431444
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_rob1",
+      "source": "assets/coffee/beans/tree4_rob1.webp",
+      "file": "assets/coffee/beans/tree4_rob1.webp",
+      "sha256": "f4dc285fdcc1cca2a55d084a256dcb44c056d152a0bc34627364ef132b7450ea",
+      "size": 438280
+    },
+    {
+      "lesson": "lesson05",
+      "id": "ethiopia",
+      "source": "assets/coffee/culture/ethiopia.webp",
+      "file": "assets/coffee/culture/ethiopia.webp",
+      "sha256": "06072209fd0997be3939b448a4ace2376f4b30bf1c518661027ee37ef5b073f9",
+      "size": 704132
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_b35",
+      "source": "assets/coffee/beans/tree4_b35.webp",
+      "file": "assets/coffee/beans/tree4_b35.webp",
+      "sha256": "ca97ef04598d334b84aa889454871b611d2da9cd52115e1edb0b606eb8377065",
+      "size": 1134158
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_a7",
+      "source": "assets/coffee/beans/tree4_a7.webp",
+      "file": "assets/coffee/beans/tree4_a7.webp",
+      "sha256": "3c66878552f122788e4b4e089d4d6af279b659e2ccb05bfa38d48d00a9218ed5",
+      "size": 629626
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_fu2",
+      "source": "assets/coffee/beans/u5_fu2.webp",
+      "file": "assets/coffee/beans/u5_fu2.webp",
+      "sha256": "0dd8fc9102facf10926ddfe9e98d040465efa52af70ec5b2dca9f8e236a1d95f",
+      "size": 567536
+    },
+    {
+      "lesson": "lesson05",
+      "id": "varg",
+      "source": "assets/coffee/beans/varg.webp",
+      "file": "assets/coffee/beans/varg.webp",
+      "sha256": "6eb4fb53c65b5e885b6cae2a96b230dc3db89db00afacc864084992349a7f8eb",
+      "size": 9318
+    },
+    {
+      "lesson": "lesson05",
+      "id": "varb",
+      "source": "assets/coffee/beans/varb.webp",
+      "file": "assets/coffee/beans/varb.webp",
+      "sha256": "468b17a7ec589bff582dece7981c6950fb4e65d7cfb831d9ba8a6f95f80c6019",
+      "size": 11636
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_packWindow",
+      "source": "assets/coffee/beans/u5_packWindow.png",
+      "file": "assets/coffee/beans/u5_packWindow.png",
+      "sha256": "e5e427fd2ee262d002a4c8b026a9bdf25e3ae56e3cc4428b042eb91c1625d767",
+      "size": 1161346
+    },
+    {
+      "lesson": "lesson05",
+      "id": "u5_br",
+      "source": "assets/coffee/beans/u5_br.webp",
+      "file": "assets/coffee/beans/u5_br.webp",
+      "sha256": "be1ef0b38a6e52f87a9741609972e42dbff18c20bab06207def48a26eb082dbb",
+      "size": 638558
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_b16",
+      "source": "assets/coffee/beans/tree4_b16.webp",
+      "file": "assets/coffee/beans/tree4_b16.webp",
+      "sha256": "a8104286ea9b9abdadd489d9867fe2104ae96481e7097d2a851d90ac97c74e40",
+      "size": 508470
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_pack39",
+      "source": "assets/coffee/beans/tree4_pack39.webp",
+      "file": "assets/coffee/beans/tree4_pack39.webp",
+      "sha256": "1c750040de4e6400ef803604d1dd5b66b910f094ce753d3c6051da1ad5763962",
+      "size": 117706
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_br",
+      "source": "assets/coffee/beans/u5_br.webp",
+      "file": "assets/coffee/beans/u5_br.webp",
+      "sha256": "be1ef0b38a6e52f87a9741609972e42dbff18c20bab06207def48a26eb082dbb",
+      "size": 638558
+    },
+    {
+      "lesson": "lesson06",
+      "id": "atlas6plain",
+      "source": "assets/coffee/beans/atlas6plain.webp",
+      "file": "assets/coffee/beans/atlas6plain.webp",
+      "sha256": "c80dd56a39fde322abf2184250f761faac7910701139ec2ba48d39931117fb11",
+      "size": 137510
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_g1",
+      "source": "assets/coffee/beans/u6_g1.webp",
+      "file": "assets/coffee/beans/u6_g1.webp",
+      "sha256": "1b6693182a66dfb29304436f064a45355d8143478bb641afe102ef6d50c2e77f",
+      "size": 1161608
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_b10",
+      "source": "assets/coffee/beans/u6_b10.webp",
+      "file": "assets/coffee/beans/u6_b10.webp",
+      "sha256": "9ee6b4adeeb24ba685d8e677ebcda74c787c86db2818f975f62ace5fa5d2af75",
+      "size": 841290
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_ar4",
+      "source": "assets/coffee/beans/u5_ar4.webp",
+      "file": "assets/coffee/beans/u5_ar4.webp",
+      "sha256": "50b465e796a56d192c81c806e452fd9ac1e65f0c2b29b7b1fd2bb1998d871cc6",
+      "size": 431444
+    },
+    {
+      "lesson": "lesson06",
+      "id": "ethiopia",
+      "source": "assets/coffee/culture/ethiopia.webp",
+      "file": "assets/coffee/culture/ethiopia.webp",
+      "sha256": "06072209fd0997be3939b448a4ace2376f4b30bf1c518661027ee37ef5b073f9",
+      "size": 704132
+    },
+    {
+      "lesson": "lesson06",
+      "id": "atlas6line",
+      "source": "assets/coffee/beans/atlas6line.webp",
+      "file": "assets/coffee/beans/atlas6line.webp",
+      "sha256": "f7bfc7e489a4453d52f553471dd600300eb3b22f22439b59dd4af08876944c2c",
+      "size": 146140
+    },
+    {
+      "lesson": "lesson06",
+      "id": "atlas6belt",
+      "source": "assets/coffee/beans/atlas6belt.webp",
+      "file": "assets/coffee/beans/atlas6belt.webp",
+      "sha256": "9e15cd8fd5a5869c883ff88ddac8c1fe1a219f5ce1092eff09ce5128c90cfb22",
+      "size": 142512
+    },
+    {
+      "lesson": "lesson06",
+      "id": "atlas6world",
+      "source": "assets/coffee/beans/atlas6world.webp",
+      "file": "assets/coffee/beans/atlas6world.webp",
+      "sha256": "6f52a9a988dd7ce552905bf02a984c7a2a77ea9ec7ff0c6f223d2766b38c7c74",
+      "size": 153670
+    },
+    {
+      "lesson": "lesson06",
+      "id": "atlas6dots",
+      "source": "assets/coffee/beans/atlas6dots.webp",
+      "file": "assets/coffee/beans/atlas6dots.webp",
+      "sha256": "4641f1758a3d0c2b60975716cecaf4d51b57fbca5b34ca0c2255e83cbf4379a7",
+      "size": 150314
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_cup",
+      "source": "assets/coffee/culture/l02-cup.webp",
+      "file": "assets/coffee/culture/l02-cup.webp",
+      "sha256": "b2a0dc153578638b88529a7bc24e65d28597eed36d45e613dbcd497fedd29db5",
+      "size": 190946
+    },
+    {
+      "lesson": "lesson06",
+      "id": "atlas6find",
+      "source": "assets/coffee/beans/atlas6find.webp",
+      "file": "assets/coffee/beans/atlas6find.webp",
+      "sha256": "3855afdaabb61ede08a5ef57936043a76b2fb5f1a88625a20c89a878130fbeca",
+      "size": 150508
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_e51",
+      "source": "assets/coffee/beans/tree4_e51.webp",
+      "file": "assets/coffee/beans/tree4_e51.webp",
+      "sha256": "add2266ff1b7a0bde59f65ec682f11db15613c538da9a37174598e8e62991729",
+      "size": 762688
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_b14",
+      "source": "assets/coffee/beans/u6_b14.webp",
+      "file": "assets/coffee/beans/u6_b14.webp",
+      "sha256": "46d131083c192d114e7ac061ecba01bfe50c50ea962580cf77a5ceb9ece2b8e9",
+      "size": 1593570
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_e55",
+      "source": "assets/coffee/beans/u6_e55.webp",
+      "file": "assets/coffee/beans/u6_e55.webp",
+      "sha256": "d3ade31d2a4a9b655175165fd1cf247f5c9c9ec8f0fa5114a7eb46b68ceb260a",
+      "size": 490042
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_vf",
+      "source": "assets/coffee/beans/u6_vf.webp",
+      "file": "assets/coffee/beans/u6_vf.webp",
+      "sha256": "b0d5715c8a402bab24e9424a66ba9b9e2035707943fc77ae7b54a4cf020dbd80",
+      "size": 698262
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_v18",
+      "source": "assets/coffee/beans/u6_v18.webp",
+      "file": "assets/coffee/beans/u6_v18.webp",
+      "sha256": "aa5a41bda5b931dee9bf2aa5c057d8a7ee30d291484d2c69637a54e2ced26c8d",
+      "size": 461276
+    },
+    {
+      "lesson": "lesson06",
+      "id": "atlas6tag1",
+      "source": "assets/coffee/beans/atlas6tag1.webp",
+      "file": "assets/coffee/beans/atlas6tag1.webp",
+      "sha256": "7a34fa83ed2a26c9f7ef64a6e315ba2ca2d51d4cf165460ea4123a28da2ebe58",
+      "size": 166540
+    },
+    {
+      "lesson": "lesson06",
+      "id": "atlas6tag2",
+      "source": "assets/coffee/beans/atlas6tag2.webp",
+      "file": "assets/coffee/beans/atlas6tag2.webp",
+      "sha256": "b87fb09a9a4c1e3da41d81bab13fc3de6748fd2350b6a05b6336a6599ec1eccf",
+      "size": 161980
+    },
+    {
+      "lesson": "lesson06",
+      "id": "u6_counter",
+      "source": "assets/coffee/culture/l02-counter.webp",
+      "file": "assets/coffee/culture/l02-counter.webp",
+      "sha256": "a4d30ba2421c956861e34ef7b8b883b400f7b4aeee934585c5e58e101d33b4ec",
+      "size": 256104
+    },
+    {
+      "lesson": "lesson06",
+      "id": "tree4_f79",
+      "source": "assets/coffee/beans/tree4_f79.webp",
+      "file": "assets/coffee/beans/tree4_f79.webp",
+      "sha256": "85df78cd82c41b70797c8ee34f94df65dece0af44f46109fa975b3ad17f9e112",
+      "size": 443272
+    }
+  ],
+  "files": {
+    "assets/coffee/beans/atlas6belt.webp": 142512,
+    "assets/coffee/beans/atlas6dots.webp": 150314,
+    "assets/coffee/beans/atlas6find.webp": 150508,
+    "assets/coffee/beans/atlas6line.webp": 146140,
+    "assets/coffee/beans/atlas6plain.webp": 137510,
+    "assets/coffee/beans/atlas6tag1.webp": 166540,
+    "assets/coffee/beans/atlas6tag2.webp": 161980,
+    "assets/coffee/beans/atlas6world.webp": 153670,
+    "assets/coffee/beans/roast.webp": 632798,
+    "assets/coffee/beans/tree4_a0.webp": 537724,
+    "assets/coffee/beans/tree4_a12.webp": 512974,
+    "assets/coffee/beans/tree4_a5.webp": 267982,
+    "assets/coffee/beans/tree4_a7.webp": 629626,
+    "assets/coffee/beans/tree4_b16.webp": 508470,
+    "assets/coffee/beans/tree4_b31.webp": 648448,
+    "assets/coffee/beans/tree4_b35.webp": 1134158,
+    "assets/coffee/beans/tree4_e51.webp": 762688,
+    "assets/coffee/beans/tree4_f74.webp": 429054,
+    "assets/coffee/beans/tree4_f79.webp": 443272,
+    "assets/coffee/beans/tree4_f80.webp": 228672,
+    "assets/coffee/beans/tree4_nut.webp": 315418,
+    "assets/coffee/beans/tree4_pack39.webp": 117706,
+    "assets/coffee/beans/tree4_rob1.webp": 438280,
+    "assets/coffee/beans/tree4_wheat.webp": 247466,
+    "assets/coffee/beans/u5_ar4.webp": 431444,
+    "assets/coffee/beans/u5_br.webp": 638558,
+    "assets/coffee/beans/u5_fu2.webp": 567536,
+    "assets/coffee/beans/u5_packWindow.png": 1161346,
+    "assets/coffee/beans/u5_viet.webp": 115064,
+    "assets/coffee/beans/u6_b10.webp": 841290,
+    "assets/coffee/beans/u6_b14.webp": 1593570,
+    "assets/coffee/beans/u6_e55.webp": 490042,
+    "assets/coffee/beans/u6_g1.webp": 1161608,
+    "assets/coffee/beans/u6_v18.webp": 461276,
+    "assets/coffee/beans/u6_vf.webp": 698262,
+    "assets/coffee/beans/varb.webp": 11636,
+    "assets/coffee/beans/varg.webp": 9318,
+    "assets/coffee/culture/awake.webp": 65240,
+    "assets/coffee/culture/barista.webp": 242808,
+    "assets/coffee/culture/cafe.webp": 349642,
+    "assets/coffee/culture/cat.webp": 156368,
+    "assets/coffee/culture/cherry.webp": 499942,
+    "assets/coffee/culture/cow.webp": 118670,
+    "assets/coffee/culture/cup.webp": 70844,
+    "assets/coffee/culture/dabang.webp": 365786,
+    "assets/coffee/culture/ethiopia.webp": 704132,
+    "assets/coffee/culture/europe.webp": 384078,
+    "assets/coffee/culture/goat.webp": 546318,
+    "assets/coffee/culture/goatAnimal.webp": 142464,
+    "assets/coffee/culture/herder.webp": 557578,
+    "assets/coffee/culture/horse.webp": 138966,
+    "assets/coffee/culture/kaldiClose.webp": 522050,
+    "assets/coffee/culture/l02-bean.webp": 358230,
+    "assets/coffee/culture/l02-cafe.webp": 337490,
+    "assets/coffee/culture/l02-counter.webp": 256104,
+    "assets/coffee/culture/l02-cup.webp": 190946,
+    "assets/coffee/culture/l02-dark.webp": 71956,
+    "assets/coffee/culture/l02-fincan.webp": 124870,
+    "assets/coffee/culture/l02-latte.webp": 410804,
+    "assets/coffee/culture/l02-london.webp": 103366,
+    "assets/coffee/culture/l02-mug.webp": 159184,
+    "assets/coffee/culture/l02-table.webp": 338278,
+    "assets/coffee/culture/l02-talk.webp": 482784,
+    "assets/coffee/culture/l02-turkish.webp": 239048,
+    "assets/coffee/culture/latte.webp": 54334,
+    "assets/coffee/culture/menu-Es0.webp": 229366,
+    "assets/coffee/culture/menu-La5.webp": 284036,
+    "assets/coffee/culture/menu-am.webp": 345936,
+    "assets/coffee/culture/menu-art.webp": 172344,
+    "assets/coffee/culture/menu-ch.webp": 357872,
+    "assets/coffee/culture/menu-ex.webp": 453030,
+    "assets/coffee/culture/mix.webp": 80908,
+    "assets/coffee/culture/monk.webp": 482998,
+    "assets/coffee/culture/new.webp": 416150,
+    "assets/coffee/culture/ottoman.webp": 628798,
+    "assets/coffee/culture/palace.webp": 382378,
+    "assets/coffee/culture/ship.webp": 507484,
+    "assets/coffee/culture/water.webp": 62092,
+    "assets/coffee/culture/yemen.webp": 661162,
+    "assets/coffee/sensory/Co9.webp": 254532,
+    "assets/coffee/sensory/Es11.webp": 124610,
+    "assets/coffee/sensory/Es25.webp": 382772,
+    "lab/edu-worker.js": 1191,
+    "lab/lesson01.html": 163351,
+    "lab/lesson02.html": 90243,
+    "lab/lesson03.html": 128625,
+    "lab/lesson04.html": 145856,
+    "lab/lesson05.html": 147694,
+    "lab/lesson06.html": 160246
+  },
+  "total": 31900814
+}
