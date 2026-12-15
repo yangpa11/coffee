@@ -576,7 +576,9 @@
     "author": "OpenAI 이미지 생성",
     "source": "1차시 v14 수록 이미지",
     "used": [
-      "01"
+      "01",
+      "05",
+      "06"
     ]
   },
   "latte": {
@@ -1485,7 +1487,8 @@
     "path": "assets/coffee/beans/tree4_f79.webp",
     "changes": "수업용 WebP 변환",
     "used": [
-      "04"
+      "04",
+      "06"
     ]
   },
   "tree4_a5": {
@@ -1591,6 +1594,701 @@
     "changes": "수업용 WebP 변환",
     "used": [
       "04"
+    ]
+  },
+  "u5_pack39": {
+    "title": "Supermarket_Coffee_Bags.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Supermarket_Coffee_Bags.jpg",
+    "author": "Jmcronald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1600,
+      1143
+    ],
+    "originalSize": [
+      1600,
+      1143
+    ],
+    "alt": "진열된 여러 종류의 커피 봉투",
+    "path": "assets/coffee/beans/tree4_pack39.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_counter": {
+    "title": "Two men at coffee shop counter (Unsplash).jpg",
+    "author": "Jazmin Quaynor jazminantoinette",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_men_at_coffee_shop_counter_(Unsplash).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      989
+    ],
+    "originalSize": [
+      5184,
+      2912
+    ],
+    "imageType": "photo",
+    "alt": "카페 카운터에서 주문하는 손님",
+    "path": "assets/coffee/culture/l02-counter.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_a5": {
+    "title": "Open_coffee_cherry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Open_coffee_cherry.jpg",
+    "author": "Roger Burger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3968,
+      2976
+    ],
+    "alt": "붉은 껍질을 벌려 꺼낸 씨",
+    "path": "assets/coffee/beans/tree4_a5.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_cup": {
+    "title": "A small cup of coffee.JPG",
+    "author": "Julius Schorzman",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "size": [
+      1600,
+      1200
+    ],
+    "originalSize": [
+      1600,
+      1200
+    ],
+    "imageType": "photo",
+    "alt": "블랙커피",
+    "path": "assets/coffee/culture/l02-cup.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_viet": {
+    "title": "MR.VIET_Arabica_Ground_Coffee,_250_gr.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MR.VIET_Arabica_Ground_Coffee%2C_250_gr.jpg",
+    "author": "Maxim Vostretsov",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      589,
+      1280
+    ],
+    "originalSize": [
+      589,
+      1280
+    ],
+    "alt": "베트남 분쇄 커피 포장",
+    "path": "assets/coffee/beans/u5_viet-ba9f49418874.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_am": {
+    "title": "Caffè_americano_in_the_Philippines.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Caff%C3%A8_americano_in_the_Philippines.jpg",
+    "author": "Ramon FVelasquez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      4608,
+      3456
+    ],
+    "alt": "아메리카노",
+    "path": "assets/coffee/culture/menu-am.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_ar4": {
+    "title": "Kona_Coffee_fruits(3).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kona_Coffee_fruits%283%29.jpg",
+    "author": "Ekrem Canli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "코나 아라비카 커피나무의 열매",
+    "path": "assets/coffee/beans/u5_ar4-50b465e796a5.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_rob1": {
+    "title": "Coffea_canephora_berries.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffea_canephora_berries.JPG",
+    "author": "Ksd5",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3264,
+      2448
+    ],
+    "alt": "카네포라종 커피나무의 초록 열매",
+    "path": "assets/coffee/beans/tree4_rob1.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_b35": {
+    "title": "Coffee_tree_in_Hacienda_Guayabal,_Colombia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_tree_in_Hacienda_Guayabal%2C_Colombia.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "콜롬비아 농장의 커피나무",
+    "path": "assets/coffee/beans/tree4_b35.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_a7": {
+    "title": "Green_arabica_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_arabica_coffee_beans.jpg",
+    "author": "Roger Burger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1425,
+      1900
+    ],
+    "originalSize": [
+      2976,
+      3968
+    ],
+    "alt": "볶기 전 아라비카 생두",
+    "path": "assets/coffee/beans/tree4_a7.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_fu2": {
+    "title": "2024-09-14_12_13_33_Fuji_apples_on_an_apple_tree_at_the_Terhune_Orchards_in_Lawrence_Township,_Mercer_County,_New_Jersey.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-09-14_12_13_33_Fuji_apples_on_an_apple_tree_at_the_Terhune_Orchards_in_Lawrence_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3840,
+      2880
+    ],
+    "alt": "나무에 달린 후지 사과",
+    "path": "assets/coffee/beans/u5_fu2-0dd8fc9102fa.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "varg": {
+    "title": "GEISHA 품종 이름표",
+    "alt": "GEISHA 품종 이름표",
+    "size": [
+      960,
+      640
+    ],
+    "source": "수업용 자체 제작 도식",
+    "author": "커피교육",
+    "license": "자체 제작",
+    "licenseUrl": "",
+    "changes": "학습용 예시",
+    "path": "assets/coffee/beans/varg-6eb4fb53c65b.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "varb": {
+    "title": "BOURBON 품종 이름표",
+    "alt": "BOURBON 품종 이름표",
+    "size": [
+      960,
+      640
+    ],
+    "source": "수업용 자체 제작 도식",
+    "author": "커피교육",
+    "license": "자체 제작",
+    "licenseUrl": "",
+    "changes": "학습용 예시",
+    "path": "assets/coffee/beans/varb-468b17a7ec58.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_packWindow": {
+    "title": "Kopi_Gading_Cempaka.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kopi_Gading_Cempaka.jpg",
+    "author": "KOPI GADING CEMPAKA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1100,
+      835
+    ],
+    "originalSize": [
+      4770,
+      2988
+    ],
+    "alt": "검은색 커피 봉투와 이웃 상품의 라벨",
+    "path": "assets/coffee/beans/u5_packWindow-e5e427fd2ee2.png",
+    "changes": "기존 수업 포장지의 글자를 크게 보여 주는 상세 화면",
+    "used": [
+      "05"
+    ]
+  },
+  "u5_br": {
+    "title": "Brazilian_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brazilian_coffee_beans.jpg",
+    "author": "lageandre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1900,
+      1900
+    ],
+    "originalSize": [
+      1920,
+      1920
+    ],
+    "alt": "브라질산 커피콩",
+    "path": "assets/coffee/beans/u5_br-be1ef0b38a6e.webp",
+    "used": [
+      "05"
+    ]
+  },
+  "u6_b16": {
+    "title": "Coffee_Berries.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Berries.jpg",
+    "author": "Jonathan Wilkins",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "농장에 열린 커피 체리",
+    "path": "assets/coffee/beans/tree4_b16.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_pack39": {
+    "title": "Supermarket_Coffee_Bags.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Supermarket_Coffee_Bags.jpg",
+    "author": "Jmcronald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1600,
+      1143
+    ],
+    "originalSize": [
+      1600,
+      1143
+    ],
+    "alt": "진열된 여러 종류의 커피 봉투",
+    "path": "assets/coffee/beans/tree4_pack39.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_br": {
+    "title": "Brazilian_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brazilian_coffee_beans.jpg",
+    "author": "lageandre",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1900,
+      1900
+    ],
+    "originalSize": [
+      1920,
+      1920
+    ],
+    "alt": "브라질산 커피콩",
+    "path": "assets/coffee/beans/u5_br-be1ef0b38a6e.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "atlas6plain": {
+    "title": "세계지도",
+    "alt": "세계지도",
+    "size": [
+      2880,
+      1860
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "author": "Natural Earth · 수업용 재구성",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "위경도 기준 단순화",
+    "path": "assets/coffee/beans/atlas6plain-c80dd56a39fd.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_g1": {
+    "title": "2020-05-09_13.17.37_tomato_greenhouse.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-05-09_13.17.37_tomato_greenhouse.jpg",
+    "author": "Choi Kwang-mo",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3840,
+      2880
+    ],
+    "alt": "한국의 온실 구조",
+    "path": "assets/coffee/beans/u6_g1-1b6693182a66.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_b10": {
+    "title": "Cafezal_na_estrada_-_panoramio_-_Alexandre_Possi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafezal_na_estrada_-_panoramio_-_Alexandre_Possi.jpg",
+    "author": "Alexandre Possi",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "size": [
+      2048,
+      1536
+    ],
+    "originalSize": [
+      2048,
+      1536
+    ],
+    "alt": "브라질의 야외 커피밭",
+    "path": "assets/coffee/beans/u6_b10-9ee6b4adeeb2.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_ar4": {
+    "title": "Kona_Coffee_fruits(3).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kona_Coffee_fruits%283%29.jpg",
+    "author": "Ekrem Canli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "코나 아라비카 커피나무의 열매",
+    "path": "assets/coffee/beans/u5_ar4-50b465e796a5.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "atlas6line": {
+    "title": "적도",
+    "alt": "적도",
+    "size": [
+      2880,
+      1860
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "author": "Natural Earth · 수업용 재구성",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "위경도 기준 단순화",
+    "path": "assets/coffee/beans/atlas6line-f7bfc7e489a4.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "atlas6belt": {
+    "title": "커피벨트",
+    "alt": "커피벨트",
+    "size": [
+      2880,
+      1860
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "author": "Natural Earth · 수업용 재구성",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "위경도 기준 단순화",
+    "path": "assets/coffee/beans/atlas6belt-9e15cd8fd5a5.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "atlas6world": {
+    "title": "세 생산국",
+    "alt": "세 생산국",
+    "size": [
+      2880,
+      1860
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "author": "Natural Earth · 수업용 재구성",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "위경도 기준 단순화",
+    "path": "assets/coffee/beans/atlas6world-6f52a9a988dd.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "atlas6dots": {
+    "title": "생산국 세 곳의 위치",
+    "alt": "생산국 세 곳의 위치",
+    "size": [
+      2880,
+      1860
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "author": "Natural Earth · 수업용 재구성",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "위경도 기준 단순화",
+    "path": "assets/coffee/beans/atlas6dots-4641f1758a3d.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_cup": {
+    "title": "A small cup of coffee.JPG",
+    "author": "Julius Schorzman",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "size": [
+      1600,
+      1200
+    ],
+    "originalSize": [
+      1600,
+      1200
+    ],
+    "imageType": "photo",
+    "alt": "블랙커피",
+    "path": "assets/coffee/culture/l02-cup.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "atlas6find": {
+    "title": "세 나라의 위치",
+    "alt": "세 나라의 위치",
+    "size": [
+      2880,
+      1860
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "author": "Natural Earth · 수업용 재구성",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "위경도 기준 단순화",
+    "path": "assets/coffee/beans/atlas6find-3855afdaabb6.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_e51": {
+    "title": "The_start_of_your_morning_coffee_(5984450578).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_start_of_your_morning_coffee_%285984450578%29.jpg",
+    "author": "DFID - UK Department for International Development",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3888,
+      2592
+    ],
+    "alt": "에티오피아에서 열매를 따는 모습",
+    "path": "assets/coffee/beans/tree4_e51.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_b14": {
+    "title": "Carmo_de_Minas_MG_Brasil_-_Cafezal_-_panoramio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carmo_de_Minas_MG_Brasil_-_Cafezal_-_panoramio.jpg",
+    "author": "Josue Marinho",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3296,
+      2472
+    ],
+    "alt": "미나스제라이스의 커피나무",
+    "path": "assets/coffee/beans/u6_b14-46d131083c19.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_e55": {
+    "title": "Wild_Coffee_in_Ethiopia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wild_Coffee_in_Ethiopia.jpg",
+    "author": "Brooke Bierhaus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1616,
+      1080
+    ],
+    "originalSize": [
+      1616,
+      1080
+    ],
+    "alt": "에티오피아의 커피 의식",
+    "path": "assets/coffee/beans/u6_e55-d3ade31d2a4a.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_vf": {
+    "title": "Coffee_GL_2020.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_GL_2020.jpg",
+    "author": "Stef vnmq",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1041
+    ],
+    "originalSize": [
+      3840,
+      1817
+    ],
+    "alt": "베트남 잘라이의 커피 산지",
+    "path": "assets/coffee/beans/u6_vf-b0d5715c8a40.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_v18": {
+    "title": "Cafe_Quốc_Hùng_ng4th9n2022_(cà_phê_phin_đang_pha)_(2).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_Qu%E1%BB%91c_H%C3%B9ng_ng4th9n2022_%28c%C3%A0_ph%C3%AA_phin_%C4%91ang_pha%29_%282%29.jpg",
+    "author": "Phương Huy",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1425,
+      1900
+    ],
+    "originalSize": [
+      1920,
+      2560
+    ],
+    "alt": "베트남의 커피 필터",
+    "path": "assets/coffee/beans/u6_v18-aa5a41bda5b9.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "atlas6tag1": {
+    "title": "예시 라벨 1과 지도",
+    "alt": "예시 라벨 1과 지도",
+    "size": [
+      2880,
+      1860
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "author": "Natural Earth · 수업용 재구성",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "위경도 기준 단순화",
+    "path": "assets/coffee/beans/atlas6tag1-7a34fa83ed2a.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "atlas6tag2": {
+    "title": "예시 라벨 2와 지도",
+    "alt": "예시 라벨 2와 지도",
+    "size": [
+      2880,
+      1860
+    ],
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "author": "Natural Earth · 수업용 재구성",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "changes": "위경도 기준 단순화",
+    "path": "assets/coffee/beans/atlas6tag2-b87fb09a9a4c.webp",
+    "used": [
+      "06"
+    ]
+  },
+  "u6_counter": {
+    "title": "Two men at coffee shop counter (Unsplash).jpg",
+    "author": "Jazmin Quaynor jazminantoinette",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_men_at_coffee_shop_counter_(Unsplash).jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1760,
+      989
+    ],
+    "originalSize": [
+      5184,
+      2912
+    ],
+    "imageType": "photo",
+    "alt": "카페 카운터에서 주문하는 손님",
+    "path": "assets/coffee/culture/l02-counter.webp",
+    "used": [
+      "06"
     ]
   }
 }

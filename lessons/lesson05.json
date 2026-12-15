@@ -1,0 +1,1519 @@
+{
+  "id": "lesson05",
+  "template": "coffee-v3",
+  "subject": "coffee",
+  "title": "커피교육 · 5차시",
+  "home": "https://yangpa11.github.io/coffee/",
+  "pages": [
+    {
+      "id": "L05-01",
+      "title": "커피에도 종류가 있어요",
+      "focusWord": "종류",
+      "section": "표지",
+      "note": "0:00 ~ 1:00　지난 시간 끝에 원두 봉투마다 이름이 왜 다를지 물었지요. 오늘은 카페 직원이 되어 봉투에서 손님이 원하는 이름을 찾아봅시다. 먼저 눈에 띄는 봉투를 가리켜도 좋습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "type": "cover",
+      "image": "u5_pack39",
+      "coverLabel": "전공 커피교육　 /　 05",
+      "titleBreak": "커피에도",
+      "text": "원두 봉투에서 이름의 뜻을 찾아요.",
+      "focusBody": "원두 봉투",
+      "trail": "아라비카　　로부스타　　품종"
+    },
+    {
+      "id": "L05-02",
+      "title": "커피 이름을 어디에서 볼까요?",
+      "focusWord": "이름",
+      "section": "학습목표",
+      "note": "1:00 ~ 2:00　원두를 꺼낼 때는 봉투를 보고 주문을 받을 때는 메뉴판을 봅니다. 오늘은 봉투에서 종류를 찾고, 음료 이름과 구별합니다. 읽기 어려운 글자는 교사가 읽어 줍니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "group": true,
+      "images": [
+        "u5_pack39",
+        "u5_counter"
+      ],
+      "options": [
+        "원두 봉투",
+        "카페 메뉴판"
+      ],
+      "captions": [
+        "커피 종류를 찾아요.",
+        "음료 이름을 구별해요."
+      ],
+      "type": "info"
+    },
+    {
+      "id": "L05-03",
+      "title": "커피콩은 열매의 어느 부분일까요?",
+      "focusWord": "커피콩",
+      "section": "4차시 복습",
+      "note": "2:00 ~ 3:00　지난 시간 열어 본 커피 체리입니다. 손 위에 보이는 밝은 알맹이를 찾아볼까요? 씨가 정답입니다. 과육은 씨를 감싸는 살입니다. 다시 할 때는 먼저 가리키지 않습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "studio": "tickets",
+      "interactive": true,
+      "image": "u5_a5",
+      "badge": "지난 시간",
+      "tasks": [
+        {
+          "text": "열매를 갈랐을 때 안쪽에 있던 것은?",
+          "choices": [
+            "씨",
+            "과육",
+            "겉껍질"
+          ],
+          "answer": [
+            0
+          ],
+          "reason": "열매 안의 씨가 커피콩이 돼요.",
+          "hint": "부드러운 살 안에 들어 있는 알맹이를 찾아요."
+        }
+      ],
+      "type": "info",
+      "notes": [
+        "2:00 ~ 3:00　지난 시간 열어 본 커피 체리입니다. 손 위에 보이는 밝은 알맹이를 찾아볼까요? 씨가 정답입니다. 과육은 씨를 감싸는 살입니다. 다시 할 때는 먼저 가리키지 않습니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 부드러운 살 안에 들어 있는 알맹이를 찾아요.",
+        "2:00 ~ 3:00　지난 시간 열어 본 커피 체리입니다. 손 위에 보이는 밝은 알맹이를 찾아볼까요? 씨가 정답입니다. 과육은 씨를 감싸는 살입니다. 다시 할 때는 먼저 가리키지 않습니다.　시범에서는 열매 안의 씨가 커피콩이 돼요."
+      ]
+    },
+    {
+      "id": "L05-04",
+      "title": "향으로 카페인 양을 알 수 있을까요?",
+      "focusWord": "카페인",
+      "section": "2차시 복습",
+      "note": "3:00 ~ 4:00　향이 진하면 카페인이 꼭 많다고 생각하나요? 향은 코로 느끼지만 카페인 함량은 냄새만으로 판단할 수 없습니다. 어려우면 향과 성분을 따로 읽고 다시 묻습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "studio": "tickets",
+      "interactive": true,
+      "image": "u5_cup",
+      "badge": "지난 시간",
+      "tasks": [
+        {
+          "text": "향이 진하면 카페인이 더 많을까요?",
+          "choices": [
+            "알 수 있어요.",
+            "알 수 없어요."
+          ],
+          "answer": [
+            1
+          ],
+          "reason": "향과 카페인 양은 달라요.",
+          "hint": "향은 코로 느껴요. 카페인은 커피 속 성분이에요."
+        }
+      ],
+      "type": "info",
+      "notes": [
+        "3:00 ~ 4:00　향이 진하면 카페인이 꼭 많다고 생각하나요? 향은 코로 느끼지만 카페인 함량은 냄새만으로 판단할 수 없습니다. 어려우면 향과 성분을 따로 읽고 다시 묻습니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 향은 코로 느껴요. 카페인은 커피 속 성분이에요.",
+        "3:00 ~ 4:00　향이 진하면 카페인이 꼭 많다고 생각하나요? 향은 코로 느끼지만 카페인 함량은 냄새만으로 판단할 수 없습니다. 어려우면 향과 성분을 따로 읽고 다시 묻습니다.　시범에서는 향과 카페인 양은 달라요."
+      ]
+    },
+    {
+      "id": "L05-05",
+      "title": "아라비카와 아메리카노는 같은 말일까요?",
+      "focusWord": "아라비카",
+      "section": "카페에서 생긴 일",
+      "note": "4:00 ~ 5:00　신입 직원이 아라비카라고 적힌 봉투를 보고 아메리카노 주문으로 생각했어요. 두 말은 어디가 비슷하죠? 앞소리를 함께 읽고 답은 다음 활동까지 기다립니다. 왼쪽은 분쇄 커피 포장입니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "lab": "focus",
+      "frames": [
+        {
+          "name": "원두 봉투",
+          "text": "포장지의 글자를 살펴봐요.",
+          "asset": "u5_pack39"
+        },
+        {
+          "name": "한 봉투",
+          "text": "아래쪽에 어떤 글자가 보이나요?",
+          "asset": "u5_viet"
+        },
+        {
+          "name": "ARABICA",
+          "text": "아라비카라고 읽어요.",
+          "asset": "u5_viet",
+          "lens": [
+            50,
+            86,
+            2.1
+          ]
+        },
+        {
+          "name": "아메리카노",
+          "text": "카페에서 주문하는 음료예요.",
+          "asset": "u5_am"
+        }
+      ],
+      "images": [
+        "u5_pack39",
+        "u5_viet",
+        "u5_am"
+      ],
+      "type": "info",
+      "interactive": true,
+      "notes": [
+        "4:00 ~ 5:00　신입 직원이 아라비카라고 적힌 봉투를 보고 아메리카노 주문으로 생각했어요. 두 말은 어디가 비슷하죠? 앞소리를 함께 읽고 답은 다음 활동까지 기다립니다. 왼쪽은 분쇄 커피 포장입니다.　현재 단계　원두 봉투　포장지의 글자를 살펴봐요.",
+        "4:00 ~ 5:00　신입 직원이 아라비카라고 적힌 봉투를 보고 아메리카노 주문으로 생각했어요. 두 말은 어디가 비슷하죠? 앞소리를 함께 읽고 답은 다음 활동까지 기다립니다. 왼쪽은 분쇄 커피 포장입니다.　현재 단계　한 봉투　아래쪽에 어떤 글자가 보이나요?",
+        "4:00 ~ 5:00　신입 직원이 아라비카라고 적힌 봉투를 보고 아메리카노 주문으로 생각했어요. 두 말은 어디가 비슷하죠? 앞소리를 함께 읽고 답은 다음 활동까지 기다립니다. 왼쪽은 분쇄 커피 포장입니다.　현재 단계　ARABICA　아라비카라고 읽어요.",
+        "4:00 ~ 5:00　신입 직원이 아라비카라고 적힌 봉투를 보고 아메리카노 주문으로 생각했어요. 두 말은 어디가 비슷하죠? 앞소리를 함께 읽고 답은 다음 활동까지 기다립니다. 왼쪽은 분쇄 커피 포장입니다.　현재 단계　아메리카노　카페에서 주문하는 음료예요."
+      ]
+    },
+    {
+      "id": "L05-06",
+      "title": "원두 봉투와 메뉴판에 이름을 나눠요",
+      "focusWord": "메뉴판",
+      "section": "첫 번째 미션",
+      "note": "5:00 ~ 7:00　처음에는 힌트 없이 한 장씩 고르게 합니다. 아라비카와 로부스타는 커피 종류, 아메리카노와 카푸치노는 음료입니다. 막히면 마실 한 잔인지 묻습니다. 다시 할 때는 도움을 줄입니다. 실제 메뉴에도 종류를 쓸 수 있으니 여기서는 단어의 뜻으로 나눕니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "options": [
+        "봉투 · 커피 종류",
+        "메뉴판 · 음료"
+      ],
+      "cases": [
+        [
+          "아라비카",
+          0,
+          "커피나무의 종류를 알려 줘요."
+        ],
+        [
+          "카푸치노",
+          1,
+          "우유 거품을 올린 음료예요."
+        ],
+        [
+          "아메리카노",
+          1,
+          "에스프레소에 물을 더한 음료예요."
+        ],
+        [
+          "로부스타",
+          0,
+          "커피의 종류를 알려 주는 이름이에요."
+        ]
+      ],
+      "type": "info",
+      "interactive": true
+    },
+    {
+      "id": "L05-07",
+      "title": "두 이름은 쓰임이 달라요",
+      "focusWord": "두 이름",
+      "section": "이름 비교",
+      "note": "7:00 ~ 8:00　아라비카로 아메리카노를 만들 수 있을까요? 만들 수 있습니다. 어떤 커피를 썼는지와 어떤 음료를 만들었는지는 서로 다른 질문입니다. 카푸치노도 음료임을 확인합니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "group": true,
+      "images": [
+        "u5_viet",
+        "u5_am"
+      ],
+      "options": [
+        "아라비카",
+        "아메리카노"
+      ],
+      "captions": [
+        "어떤 커피를 썼나요?",
+        "어떤 음료를 주문했나요?"
+      ],
+      "type": "info"
+    },
+    {
+      "id": "L05-08",
+      "title": "아라비카가 잘 자라는 곳은?",
+      "focusWord": "아라비카",
+      "section": "커피나무 관찰",
+      "note": "8:00 ~ 10:00　열매가 열린 가지부터 찾습니다. 아라비카는 보통 로부스타보다 서늘한 고지대에서 많이 자랍니다. 추위나 서리가 좋다는 뜻은 아닙니다. 향이 섬세하다고 표현하기도 하지만 향으로 종류를 판단하지 않습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "image": "u5_ar4",
+      "text": "비교적 서늘한 고지대예요.",
+      "focusBody": "고지대",
+      "detail": "높은 땅을 고지대라고 해요.",
+      "layout": "B",
+      "type": "info"
+    },
+    {
+      "id": "L05-09",
+      "title": "로부스타가 잘 자라는 곳은?",
+      "focusWord": "로부스타",
+      "section": "커피나무 관찰",
+      "note": "10:00 ~ 12:00　초록 열매가 보이나요? 로부스타는 아라비카보다 따뜻하고 낮은 곳에서 많이 재배합니다. 초록색은 덜 익은 모습입니다. 색과 모양이 종류를 정하는 기준은 아닙니다. 쓴맛이 강한 경우도 있으나 가공과 볶기에 따라 달라집니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "image": "u5_rob1",
+      "text": "비교적 따뜻한 저지대예요.",
+      "focusBody": "저지대",
+      "detail": "낮은 땅을 저지대라고 해요.",
+      "layout": "B",
+      "type": "info"
+    },
+    {
+      "id": "L05-10",
+      "title": "카네포라는 어떤 이름일까요?",
+      "focusWord": "카네포라",
+      "section": "종 이름 익히기",
+      "note": "12:00 ~ 13:00　카네포라는 식물의 종 이름이에요. 로부스타는 카네포라종에 속하고 커피 거래에서는 카네포라를 넓게 로부스타라고도 부릅니다. 두 단어를 이어서 읽고 낯선 이름을 한 번만 따라 해 봅니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "image": "u5_rob1",
+      "text": "로부스타는 카네포라종에 속해요.",
+      "focusBody": "카네포라종",
+      "detail": "커피나무의 종을 나타내는 이름이에요.",
+      "layout": "C",
+      "type": "info"
+    },
+    {
+      "id": "L05-11",
+      "title": "두 종류를 한 줄씩 비교해요",
+      "focusWord": "두 종류",
+      "section": "비교표",
+      "note": "13:00 ~ 15:00　각 항목을 누르기 전에 학생이 어느 쪽인지 예상하게 합니다. 고도, 기온, 카페인 순으로 한 줄씩 엽니다. 같은 무게의 커피콩에서 카페인은 보통 로부스타가 더 많습니다. 비교는 일반적인 경향이며 각 농장의 조건은 다릅니다.　세 줄을 다 확인한 뒤 빈칸 풀기를 누릅니다. 답을 기다린 뒤 필요하면 다음으로 시범을 보입니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "lab": "compare",
+      "columns": [
+        "아라비카",
+        "로부스타"
+      ],
+      "text": "어디에서 잘 자라는지부터 살펴봐요.",
+      "rows": [
+        {
+          "name": "재배지",
+          "values": [
+            "비교적 높은 곳",
+            "비교적 낮은 곳"
+          ],
+          "blank": 0,
+          "first": 1,
+          "hint": "많이 재배하는 높이를 비교해요."
+        },
+        {
+          "name": "기온",
+          "values": [
+            "비교적 서늘함",
+            "비교적 따뜻함"
+          ],
+          "blank": 1,
+          "first": 1,
+          "hint": "높은 곳은 대체로 더 서늘해요."
+        },
+        {
+          "name": "카페인",
+          "values": [
+            "보통 더 적음",
+            "보통 더 많음"
+          ],
+          "blank": 1,
+          "first": 0,
+          "hint": "같은 무게의 생두를 기준으로 해요."
+        }
+      ],
+      "type": "info",
+      "interactive": true
+    },
+    {
+      "id": "L05-12",
+      "title": "산에서 높이에 따른 차이를 찾아요",
+      "focusWord": "높이",
+      "section": "재배 고도",
+      "note": "15:00 ~ 16:00　바닷물 높이를 기준으로 땅이 얼마나 높은지 나타내는 말이 해발 고도입니다. 손을 위아래로 움직이며 아라비카는 비교적 높게, 로부스타는 비교적 낮게 짚습니다. 농장 사진만으로 실제 고도를 알아맞히지 않습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "lab": "focus",
+      "frames": [
+        {
+          "name": "산 전체",
+          "text": "산 위와 아래를 비교해요.",
+          "asset": "ethiopia",
+          "detail": "바다의 평균 수면에서 잰 높이가 해발 고도예요."
+        },
+        {
+          "name": "높은 곳",
+          "text": "비교적 서늘한 고지대예요.",
+          "asset": "ethiopia",
+          "lens": [
+            57,
+            21,
+            2
+          ],
+          "detail": "아라비카가 잘 자라는 조건이에요."
+        },
+        {
+          "name": "산 전체",
+          "text": "이번에는 아래쪽을 살펴봐요.",
+          "asset": "ethiopia"
+        },
+        {
+          "name": "낮은 곳",
+          "text": "비교적 따뜻한 저지대예요.",
+          "asset": "ethiopia",
+          "lens": [
+            42,
+            78,
+            2
+          ],
+          "detail": "로부스타가 잘 자라는 조건이에요."
+        },
+        {
+          "name": "산 전체",
+          "text": "실제 재배지는 기후에 따라 달라져요.",
+          "asset": "ethiopia",
+          "detail": "사진은 높이 차이를 보여 주는 예시예요."
+        }
+      ],
+      "images": [
+        "ethiopia"
+      ],
+      "overview": true,
+      "type": "info",
+      "interactive": true,
+      "notes": [
+        "15:00 ~ 16:00　바닷물 높이를 기준으로 땅이 얼마나 높은지 나타내는 말이 해발 고도입니다. 손을 위아래로 움직이며 아라비카는 비교적 높게, 로부스타는 비교적 낮게 짚습니다. 농장 사진만으로 실제 고도를 알아맞히지 않습니다.　현재 단계　산 전체　산 위와 아래를 비교해요.",
+        "15:00 ~ 16:00　바닷물 높이를 기준으로 땅이 얼마나 높은지 나타내는 말이 해발 고도입니다. 손을 위아래로 움직이며 아라비카는 비교적 높게, 로부스타는 비교적 낮게 짚습니다. 농장 사진만으로 실제 고도를 알아맞히지 않습니다.　현재 단계　높은 곳　비교적 서늘한 고지대예요.",
+        "15:00 ~ 16:00　바닷물 높이를 기준으로 땅이 얼마나 높은지 나타내는 말이 해발 고도입니다. 손을 위아래로 움직이며 아라비카는 비교적 높게, 로부스타는 비교적 낮게 짚습니다. 농장 사진만으로 실제 고도를 알아맞히지 않습니다.　현재 단계　산 전체　이번에는 아래쪽을 살펴봐요.",
+        "15:00 ~ 16:00　바닷물 높이를 기준으로 땅이 얼마나 높은지 나타내는 말이 해발 고도입니다. 손을 위아래로 움직이며 아라비카는 비교적 높게, 로부스타는 비교적 낮게 짚습니다. 농장 사진만으로 실제 고도를 알아맞히지 않습니다.　현재 단계　낮은 곳　비교적 따뜻한 저지대예요.",
+        "15:00 ~ 16:00　바닷물 높이를 기준으로 땅이 얼마나 높은지 나타내는 말이 해발 고도입니다. 손을 위아래로 움직이며 아라비카는 비교적 높게, 로부스타는 비교적 낮게 짚습니다. 농장 사진만으로 실제 고도를 알아맞히지 않습니다.　현재 단계　산 전체　실제 재배지는 기후에 따라 달라져요."
+      ]
+    },
+    {
+      "id": "L05-13",
+      "title": "따뜻한 저지대에 더 잘 맞는 쪽은?",
+      "focusWord": "저지대",
+      "section": "재배 기온",
+      "note": "16:00 ~ 17:00　낮은 곳과 따뜻한 곳을 이어 읽습니다. 로부스타가 정답입니다. 헷갈리면 높은 곳이 상대적으로 서늘했던 비교표를 떠올리게 합니다. 다음에는 단서 없이 고릅니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "studio": "tickets",
+      "interactive": true,
+      "image": "u5_b35",
+      "badge": "생각해 보기",
+      "tasks": [
+        {
+          "text": "비교적 낮고 따뜻한 곳이에요.",
+          "choices": [
+            "아라비카",
+            "로부스타"
+          ],
+          "answer": [
+            1
+          ],
+          "reason": "로부스타는 따뜻한 저지대에서 많이 자라요.",
+          "hint": "아라비카는 비교적 서늘한 고지대에서 자라요."
+        }
+      ],
+      "type": "info",
+      "notes": [
+        "16:00 ~ 17:00　낮은 곳과 따뜻한 곳을 이어 읽습니다. 로부스타가 정답입니다. 헷갈리면 높은 곳이 상대적으로 서늘했던 비교표를 떠올리게 합니다. 다음에는 단서 없이 고릅니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 아라비카는 비교적 서늘한 고지대에서 자라요.",
+        "16:00 ~ 17:00　낮은 곳과 따뜻한 곳을 이어 읽습니다. 로부스타가 정답입니다. 헷갈리면 높은 곳이 상대적으로 서늘했던 비교표를 떠올리게 합니다. 다음에는 단서 없이 고릅니다.　시범에서는 로부스타는 따뜻한 저지대에서 많이 자라요."
+      ]
+    },
+    {
+      "id": "L05-14",
+      "title": "같은 무게의 생두를 비교해요",
+      "focusWord": "생두",
+      "section": "카페인 비교",
+      "note": "17:00 ~ 19:00　두 종류를 같은 무게로 놓고 생각해요. 보통 로부스타 쪽이 카페인이 많습니다. 사진은 생두의 예시입니다. 한 잔에 들어가는 양은 사용한 원두량과 추출법에도 영향을 받습니다. 다시 물을 때에는 향을 단서로 주지 않습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "studio": "tickets",
+      "interactive": true,
+      "image": "u5_a7",
+      "badge": "생각해 보기",
+      "tasks": [
+        {
+          "text": "어느 쪽에 카페인이 보통 더 많을까요?",
+          "choices": [
+            "로부스타",
+            "아라비카"
+          ],
+          "answer": [
+            0
+          ],
+          "reason": "같은 무게라면 로부스타에 보통 더 많아요.",
+          "hint": "아라비카의 카페인은 비교적 적은 편이에요."
+        }
+      ],
+      "type": "info",
+      "notes": [
+        "17:00 ~ 19:00　두 종류를 같은 무게로 놓고 생각해요. 보통 로부스타 쪽이 카페인이 많습니다. 사진은 생두의 예시입니다. 한 잔에 들어가는 양은 사용한 원두량과 추출법에도 영향을 받습니다. 다시 물을 때에는 향을 단서로 주지 않습니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 아라비카의 카페인은 비교적 적은 편이에요.",
+        "17:00 ~ 19:00　두 종류를 같은 무게로 놓고 생각해요. 보통 로부스타 쪽이 카페인이 많습니다. 사진은 생두의 예시입니다. 한 잔에 들어가는 양은 사용한 원두량과 추출법에도 영향을 받습니다. 다시 물을 때에는 향을 단서로 주지 않습니다.　시범에서는 같은 무게라면 로부스타에 보통 더 많아요."
+      ]
+    },
+    {
+      "id": "L05-15",
+      "title": "영상에서 두 이름을 들어 봐요",
+      "focusWord": "두 이름",
+      "section": "영상 보기 전",
+      "note": "19:00 ~ 19:30　앞에서 본 두 종류의 이름이 들리면 손을 들거나 사진을 짚어 봅시다. 다른 이름까지 외울 필요는 없습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "group": true,
+      "images": [
+        "u5_ar4",
+        "u5_rob1"
+      ],
+      "options": [
+        "아라비카",
+        "로부스타"
+      ],
+      "captions": [
+        "어떤 곳에서 잘 자랄까요?",
+        "어떤 점이 다를까요?"
+      ],
+      "type": "info"
+    },
+    {
+      "id": "L05-16",
+      "title": "커피 이름을 알아두면 왜 좋을까요?",
+      "focusWord": "이름",
+      "section": "영상으로 확인하기",
+      "note": "19:30 ~ 24:30　인터넷 연결이 필요합니다. 킹스브라운커피 원본의 0:38~5:38을 봅니다. 게시자 구간 기준 0:40부터 이름을 알아야 하는 이유, 2:50부터 품종의 뜻, 4:25부터 아라비카와 로부스타 비교입니다. 5:38에 멈추고 유튜브 탭을 닫아 수업으로 돌아옵니다. 영상의 넓은 품종 표현은 수업에서 종과 품종으로 나누어 정리합니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ],
+        [
+          "수업 영상 원본",
+          "https://www.youtube.com/watch?v=Deg8v9U-NJo&t=38s"
+        ]
+      ],
+      "image": "u5_pack39",
+      "text": "두 이름이 언제 나오는지 들어 봐요.",
+      "focusBody": "이름",
+      "detail": "킹스브라운커피　 0:38 ~ 5:38",
+      "layout": "B",
+      "url": "https://www.youtube.com/watch?v=Deg8v9U-NJo&t=38s",
+      "videoGuide": "인터넷 연결 필요　·　영상을 멈추고 탭을 닫아요.",
+      "type": "info"
+    },
+    {
+      "id": "L05-17",
+      "title": "영상에서 비교한 두 이름은?",
+      "focusWord": "두 이름",
+      "section": "영상 확인",
+      "note": "24:30 ~ 25:00　두 쌍을 천천히 읽어 주세요. 아라비카와 로부스타입니다. 막히면 카페에서 주문하는 음료 두 개를 먼저 찾고 다시 고릅니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "studio": "tickets",
+      "interactive": true,
+      "image": "u5_counter",
+      "badge": "생각해 보기",
+      "tasks": [
+        {
+          "text": "커피나무의 종류를 나타내는 짝을 찾아요.",
+          "choices": [
+            "아메리카노와 카푸치노",
+            "아라비카와 로부스타"
+          ],
+          "answer": [
+            1
+          ],
+          "reason": "두 가지 커피 종류를 비교했어요.",
+          "hint": "아메리카노와 카푸치노는 음료 이름이에요."
+        }
+      ],
+      "type": "info",
+      "notes": [
+        "24:30 ~ 25:00　두 쌍을 천천히 읽어 주세요. 아라비카와 로부스타입니다. 막히면 카페에서 주문하는 음료 두 개를 먼저 찾고 다시 고릅니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 아메리카노와 카푸치노는 음료 이름이에요.",
+        "24:30 ~ 25:00　두 쌍을 천천히 읽어 주세요. 아라비카와 로부스타입니다. 막히면 카페에서 주문하는 음료 두 개를 먼저 찾고 다시 고릅니다.　시범에서는 두 가지 커피 종류를 비교했어요."
+      ]
+    },
+    {
+      "id": "L05-18",
+      "title": "봉투에 적힌 게이샤의 뜻은?",
+      "focusWord": "게이샤",
+      "section": "커피 한입 상식",
+      "note": "25:00 ~ 26:00　원두 봉투에 낯선 이름이 보입니다. 나라일까요, 품종일까요? 먼저 예상하고 답을 공개합니다. 여기서 게이샤는 파나마 게이샤라는 아라비카 품종을 뜻합니다. 라벨은 수업용 예시입니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "studio": "tickets",
+      "interactive": true,
+      "image": "u5_pack39",
+      "badge": "커피 문화",
+      "tasks": [
+        {
+          "text": "예시 라벨　GEISHA · 게이샤",
+          "choices": [
+            "나라 이름",
+            "품종 이름"
+          ],
+          "answer": [
+            1
+          ],
+          "reason": "게이샤는 아라비카의 한 품종이에요.",
+          "hint": "게이샤가 어느 나라에서 자랐는지는 따로 적어요."
+        }
+      ],
+      "type": "info",
+      "notes": [
+        "25:00 ~ 26:00　원두 봉투에 낯선 이름이 보입니다. 나라일까요, 품종일까요? 먼저 예상하고 답을 공개합니다. 여기서 게이샤는 파나마 게이샤라는 아라비카 품종을 뜻합니다. 라벨은 수업용 예시입니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 게이샤가 어느 나라에서 자랐는지는 따로 적어요.",
+        "25:00 ~ 26:00　원두 봉투에 낯선 이름이 보입니다. 나라일까요, 품종일까요? 먼저 예상하고 답을 공개합니다. 여기서 게이샤는 파나마 게이샤라는 아라비카 품종을 뜻합니다. 라벨은 수업용 예시입니다.　시범에서는 게이샤는 아라비카의 한 품종이에요."
+      ]
+    },
+    {
+      "id": "L05-19",
+      "title": "사과에도 품종이 있어요",
+      "focusWord": "품종",
+      "section": "익숙한 예로 이해하기",
+      "note": "26:00 ~ 28:00　사과를 살 때 후지나 홍로라는 이름을 본 적 있나요? 사진은 후지 사과입니다. 사과라는 큰 묶음 안에 이름이 다른 갈래가 있듯 커피에도 품종이 있습니다. 두 사과를 사진만으로 구별하게 하지 않습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "image": "u5_fu2",
+      "text": "후지와 홍로는 사과 품종이에요.",
+      "focusBody": "후지",
+      "detail": "사진 속 사과는 후지예요.",
+      "layout": "B",
+      "type": "info"
+    },
+    {
+      "id": "L05-20",
+      "title": "아라비카종에는 어떤 품종이 있을까요?",
+      "focusWord": "품종",
+      "section": "관계 살펴보기",
+      "note": "28:00 ~ 30:00　먼저 아라비카종을 읽고 그 아래 게이샤와 버번을 각각 짚습니다. 품종은 같은 종 안에서 특징에 따라 구별하는 갈래입니다. 로부스타는 카네포라종과 연결해 기억합니다. 게이샤라는 이름이 붙은 모든 나무가 유전적으로 같다는 뜻은 아닙니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "lab": "branch",
+      "frames": [
+        {
+          "name": "아라비카종",
+          "text": "한 종 안에 여러 품종이 있어요.",
+          "asset": "u5_ar4"
+        },
+        {
+          "name": "게이샤",
+          "text": "아라비카에 속하는 한 품종이에요.",
+          "asset": "varg"
+        },
+        {
+          "name": "버번",
+          "text": "버번도 아라비카의 품종이에요.",
+          "asset": "varb"
+        }
+      ],
+      "images": [
+        "u5_ar4",
+        "varg",
+        "varb"
+      ],
+      "text": "한 종 안에서 특징에 따라 나눈 갈래를 품종이라고 해요.",
+      "type": "info",
+      "interactive": true,
+      "notes": [
+        "28:00 ~ 30:00　먼저 아라비카종을 읽고 그 아래 게이샤와 버번을 각각 짚습니다. 품종은 같은 종 안에서 특징에 따라 구별하는 갈래입니다. 로부스타는 카네포라종과 연결해 기억합니다. 게이샤라는 이름이 붙은 모든 나무가 유전적으로 같다는 뜻은 아닙니다.　현재 단계　아라비카종　한 종 안에 여러 품종이 있어요.",
+        "28:00 ~ 30:00　먼저 아라비카종을 읽고 그 아래 게이샤와 버번을 각각 짚습니다. 품종은 같은 종 안에서 특징에 따라 구별하는 갈래입니다. 로부스타는 카네포라종과 연결해 기억합니다. 게이샤라는 이름이 붙은 모든 나무가 유전적으로 같다는 뜻은 아닙니다.　현재 단계　게이샤　아라비카에 속하는 한 품종이에요.",
+        "28:00 ~ 30:00　먼저 아라비카종을 읽고 그 아래 게이샤와 버번을 각각 짚습니다. 품종은 같은 종 안에서 특징에 따라 구별하는 갈래입니다. 로부스타는 카네포라종과 연결해 기억합니다. 게이샤라는 이름이 붙은 모든 나무가 유전적으로 같다는 뜻은 아닙니다.　현재 단계　버번　버번도 아라비카의 품종이에요."
+      ]
+    },
+    {
+      "id": "L05-21",
+      "title": "아라비카의 품종 이름을 찾아요",
+      "focusWord": "품종",
+      "section": "라벨 읽기",
+      "note": "30:00 ~ 32:00　위에서 아래로 한 줄씩 읽어 줍니다. 정답은 게이샤입니다. 파나마는 나라 이름이고 아라비카는 종 이름입니다. 막히면 큰 묶음 안의 갈래를 찾게 한 뒤 힌트 없이 다시 읽습니다. 예시 라벨입니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "studio": "tickets",
+      "interactive": true,
+      "image": "u5_ar4",
+      "badge": "생각해 보기",
+      "tasks": [
+        {
+          "text": "나라 · 종 · 품종 중 어떤 이름일까요?",
+          "choices": [
+            "파나마",
+            "아라비카",
+            "게이샤"
+          ],
+          "answer": [
+            2
+          ],
+          "reason": "게이샤는 아라비카 안의 한 갈래예요.",
+          "hint": "파나마는 나라이고 아라비카는 종이에요."
+        }
+      ],
+      "type": "info",
+      "notes": [
+        "30:00 ~ 32:00　위에서 아래로 한 줄씩 읽어 줍니다. 정답은 게이샤입니다. 파나마는 나라 이름이고 아라비카는 종 이름입니다. 막히면 큰 묶음 안의 갈래를 찾게 한 뒤 힌트 없이 다시 읽습니다. 예시 라벨입니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 파나마는 나라이고 아라비카는 종이에요.",
+        "30:00 ~ 32:00　위에서 아래로 한 줄씩 읽어 줍니다. 정답은 게이샤입니다. 파나마는 나라 이름이고 아라비카는 종 이름입니다. 막히면 큰 묶음 안의 갈래를 찾게 한 뒤 힌트 없이 다시 읽습니다. 예시 라벨입니다.　시범에서는 게이샤는 아라비카 안의 한 갈래예요."
+      ]
+    },
+    {
+      "id": "L05-22",
+      "title": "아라비카라고 적힌 곳을 찾아요",
+      "focusWord": "아라비카",
+      "section": "포장지 찾기 1",
+      "note": "32:00 ~ 33:00　사진 속 글자를 직접 짚거나 눌러요. 교사가 아라비카를 읽어 준 뒤 기다립니다. 어려우면 첫 글자 A를 짚고 봉투 아래를 살펴보게 합니다. 정답은 ARABICA입니다. 다시 할 때에는 손을 떼고 기다립니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "lab": "locate",
+      "interactive": true,
+      "photo": true,
+      "labels": true,
+      "images": [
+        "u5_viet"
+      ],
+      "box": [
+        589,
+        1280
+      ],
+      "parts": [
+        {
+          "name": "ARABICA",
+          "rect": [
+            135,
+            1042,
+            310,
+            106
+          ],
+          "path": "M135 1042h310v106h-310Z",
+          "color": "#ffffff"
+        }
+      ],
+      "tasks": [
+        {
+          "question": "ARABICA",
+          "target": 0,
+          "hint": "봉투 아래쪽의 영문을 읽어 봐요.",
+          "reason": "아라비카는 커피의 종류예요."
+        }
+      ],
+      "prompt": "포장지에서 같은 글자를 찾아요.",
+      "text": "글자나 표시를 누르면 답을 확인할 수 있어요.",
+      "alt": "아라비카라고 적힌 곳을 찾아요",
+      "advance": "다음 문제",
+      "type": "info",
+      "notes": [
+        "32:00 ~ 33:00　사진 속 글자를 직접 짚거나 눌러요. 교사가 아라비카를 읽어 준 뒤 기다립니다. 어려우면 첫 글자 A를 짚고 봉투 아래를 살펴보게 합니다. 정답은 ARABICA입니다. 다시 할 때에는 손을 떼고 기다립니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 봉투 아래쪽의 영문을 읽어 봐요.",
+        "32:00 ~ 33:00　사진 속 글자를 직접 짚거나 눌러요. 교사가 아라비카를 읽어 준 뒤 기다립니다. 어려우면 첫 글자 A를 짚고 봉투 아래를 살펴보게 합니다. 정답은 ARABICA입니다. 다시 할 때에는 손을 떼고 기다립니다.　시범에서는 아라비카는 커피의 종류예요."
+      ]
+    },
+    {
+      "id": "L05-23",
+      "title": "로부스타라고 적힌 곳을 찾아요",
+      "focusWord": "로부스타",
+      "section": "포장지 찾기 2",
+      "note": "33:00 ~ 34:00　먼저 도움 없이 새 봉투를 보여 줍니다. 이름을 찾지 못하면 R로 시작한다고 알려 주세요. ROBUSTA가 정답입니다. 옆의 BENGKULU는 지역 이름입니다. 독립적으로 찾았는지와 단서를 받고 찾았는지 구별합니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "lab": "locate",
+      "interactive": true,
+      "photo": true,
+      "labels": true,
+      "images": [
+        "u5_packWindow"
+      ],
+      "box": [
+        1100,
+        835
+      ],
+      "parts": [
+        {
+          "name": "ROBUSTA",
+          "rect": [
+            385,
+            450,
+            189,
+            68
+          ],
+          "path": "M385 450h189v68h-189Z",
+          "color": "#ffffff"
+        }
+      ],
+      "tasks": [
+        {
+          "question": "ROBUSTA",
+          "target": 0,
+          "hint": "검은 봉투 가운데를 살펴봐요.",
+          "reason": "로부스타는 커피의 종류예요."
+        }
+      ],
+      "prompt": "포장지에서 같은 글자를 찾아요.",
+      "text": "글자나 표시를 누르면 답을 확인할 수 있어요.",
+      "alt": "로부스타라고 적힌 곳을 찾아요",
+      "advance": "다음 문제",
+      "type": "info",
+      "notes": [
+        "33:00 ~ 34:00　먼저 도움 없이 새 봉투를 보여 줍니다. 이름을 찾지 못하면 R로 시작한다고 알려 주세요. ROBUSTA가 정답입니다. 옆의 BENGKULU는 지역 이름입니다. 독립적으로 찾았는지와 단서를 받고 찾았는지 구별합니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 검은 봉투 가운데를 살펴봐요.",
+        "33:00 ~ 34:00　먼저 도움 없이 새 봉투를 보여 줍니다. 이름을 찾지 못하면 R로 시작한다고 알려 주세요. ROBUSTA가 정답입니다. 옆의 BENGKULU는 지역 이름입니다. 독립적으로 찾았는지와 단서를 받고 찾았는지 구별합니다.　시범에서는 로부스타는 커피의 종류예요."
+      ]
+    },
+    {
+      "id": "L05-24",
+      "title": "손님에게 무엇을 더 물어볼까요?",
+      "focusWord": "손님",
+      "section": "신입 바리스타 미션",
+      "note": "34:00 ~ 36:00　아라비카 원두를 선택할 수 있는 가상의 카페입니다. 손님이 원두 종류만 말했으므로 음료를 묻는 두 번째 답이 알맞습니다. 손님이 아메리카노라고 덧붙인 경우도 역할극으로 해 봅니다. 막히면 아직 듣지 못한 정보를 찾게 합니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "studio": "tickets",
+      "interactive": true,
+      "image": "u5_counter",
+      "badge": "카페에서",
+      "tasks": [
+        {
+          "text": "“아라비카로 한 잔 주세요.”",
+          "choices": [
+            "아메리카노로 드릴게요.",
+            "어떤 음료로 만들어 드릴까요?",
+            "카푸치노로 드릴게요."
+          ],
+          "answer": [
+            1
+          ],
+          "reason": "원두 종류는 들었어요. 원하는 음료를 물어봐요.",
+          "hint": "한 가지 음료로 정하지 말고 원하는 메뉴를 물어봐요."
+        }
+      ],
+      "type": "info",
+      "notes": [
+        "34:00 ~ 36:00　아라비카 원두를 선택할 수 있는 가상의 카페입니다. 손님이 원두 종류만 말했으므로 음료를 묻는 두 번째 답이 알맞습니다. 손님이 아메리카노라고 덧붙인 경우도 역할극으로 해 봅니다. 막히면 아직 듣지 못한 정보를 찾게 합니다.　먼저 학생이 선택하게 합니다. 어려워하면 다음 단서를 줍니다. 한 가지 음료로 정하지 말고 원하는 메뉴를 물어봐요.",
+        "34:00 ~ 36:00　아라비카 원두를 선택할 수 있는 가상의 카페입니다. 손님이 원두 종류만 말했으므로 음료를 묻는 두 번째 답이 알맞습니다. 손님이 아메리카노라고 덧붙인 경우도 역할극으로 해 봅니다. 막히면 아직 듣지 못한 정보를 찾게 합니다.　시범에서는 원두 종류는 들었어요. 원하는 음료를 물어봐요."
+      ]
+    },
+    {
+      "id": "L05-25",
+      "title": "다음 중 커피나무의 종류를 나타내는 이름은?",
+      "focusWord": "종류",
+      "section": "바리스타 2급 필기 연습　 /　 1 / 4",
+      "note": "36:00 ~ 37:30　먼저 네 보기를 읽고 혼자 고르게 합니다. ② 아라비카입니다. 다른 세 가지는 음료입니다. 앞소리가 비슷한 아메리카노에 주의합니다. 필요하면 포장지 사진을 다시 봅니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ],
+        [
+          "한국커피협회 · 시험규정",
+          "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"
+        ],
+        [
+          "바리스타 2급 예상문제집 서지",
+          "https://www.yes24.com/product/goods/186029895"
+        ]
+      ],
+      "type": "quiz",
+      "options": [
+        "아메리카노",
+        "아라비카",
+        "카푸치노",
+        "에스프레소"
+      ],
+      "answer": 1,
+      "reason": "아라비카는 커피나무의 종류예요. 나머지는 음료예요.",
+      "hint": "아메리카노는 물을 더한 음료예요.",
+      "revealButton": true,
+      "revealHint": true,
+      "notes": [
+        "36:00 ~ 37:30　먼저 네 보기를 읽고 혼자 고르게 합니다. ② 아라비카입니다. 다른 세 가지는 음료입니다. 앞소리가 비슷한 아메리카노에 주의합니다. 필요하면 포장지 사진을 다시 봅니다.　먼저 스스로 답할 시간을 줍니다.",
+        "36:00 ~ 37:30　먼저 네 보기를 읽고 혼자 고르게 합니다. ② 아라비카입니다. 다른 세 가지는 음료입니다. 앞소리가 비슷한 아메리카노에 주의합니다. 필요하면 포장지 사진을 다시 봅니다.　시범 답안은 아라비카입니다.",
+        "36:00 ~ 37:30　먼저 네 보기를 읽고 혼자 고르게 합니다. ② 아라비카입니다. 다른 세 가지는 음료입니다. 앞소리가 비슷한 아메리카노에 주의합니다. 필요하면 포장지 사진을 다시 봅니다.　아라비카는 커피나무의 종류예요. 나머지는 음료예요."
+      ],
+      "retry": "다음 중 주문할 음료가 아닌 커피 종류는?"
+    },
+    {
+      "id": "L05-26",
+      "title": "아라비카종에 속하는 품종은?",
+      "focusWord": "품종",
+      "section": "바리스타 2급 필기 연습　 /　 2 / 4",
+      "note": "37:30 ~ 39:00　정답은 ④ 게이샤입니다. 카네포라는 종, 브라질은 나라, 라테는 음료입니다. 후지 사과의 예를 떠올리고 큰 묶음 안의 이름을 다시 찾습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ],
+        [
+          "한국커피협회 · 시험규정",
+          "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"
+        ],
+        [
+          "바리스타 2급 예상문제집 서지",
+          "https://www.yes24.com/product/goods/186029895"
+        ]
+      ],
+      "type": "quiz",
+      "options": [
+        "카네포라",
+        "브라질",
+        "카페라테",
+        "게이샤"
+      ],
+      "answer": 3,
+      "reason": "게이샤는 아라비카의 품종이에요. 카네포라는 종 이름이에요.",
+      "hint": "나라와 음료, 종 이름을 하나씩 빼 보세요.",
+      "revealButton": true,
+      "revealHint": true,
+      "notes": [
+        "37:30 ~ 39:00　정답은 ④ 게이샤입니다. 카네포라는 종, 브라질은 나라, 라테는 음료입니다. 후지 사과의 예를 떠올리고 큰 묶음 안의 이름을 다시 찾습니다.　먼저 스스로 답할 시간을 줍니다.",
+        "37:30 ~ 39:00　정답은 ④ 게이샤입니다. 카네포라는 종, 브라질은 나라, 라테는 음료입니다. 후지 사과의 예를 떠올리고 큰 묶음 안의 이름을 다시 찾습니다.　시범 답안은 게이샤입니다.",
+        "37:30 ~ 39:00　정답은 ④ 게이샤입니다. 카네포라는 종, 브라질은 나라, 라테는 음료입니다. 후지 사과의 예를 떠올리고 큰 묶음 안의 이름을 다시 찾습니다.　게이샤는 아라비카의 품종이에요. 카네포라는 종 이름이에요."
+      ],
+      "retry": "버번과 함께 아라비카의 품종으로 분류되는 이름은?"
+    },
+    {
+      "id": "L05-27",
+      "title": "로부스타가 주로 자라는 환경은?",
+      "focusWord": "환경",
+      "section": "바리스타 2급 필기 연습　 /　 3 / 4",
+      "note": "39:00 ~ 40:30　① 비교적 낮고 따뜻한 곳입니다. 고도와 기온을 따로 확인하고 연결해 봅니다. 두 종류가 자라는 범위가 겹칠 수도 있으므로 일반적인 경향으로 설명합니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ],
+        [
+          "한국커피협회 · 시험규정",
+          "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"
+        ],
+        [
+          "바리스타 2급 예상문제집 서지",
+          "https://www.yes24.com/product/goods/186029895"
+        ]
+      ],
+      "type": "quiz",
+      "options": [
+        "낮고 따뜻한 곳",
+        "높고 서늘한 곳",
+        "낮고 추운 곳",
+        "높고 추운 곳"
+      ],
+      "answer": 0,
+      "reason": "로부스타는 비교적 기온이 높은 저지대에서 많이 자라요.",
+      "hint": "높고 서늘한 곳은 아라비카와 연결했어요.",
+      "revealButton": true,
+      "revealHint": true,
+      "notes": [
+        "39:00 ~ 40:30　① 비교적 낮고 따뜻한 곳입니다. 고도와 기온을 따로 확인하고 연결해 봅니다. 두 종류가 자라는 범위가 겹칠 수도 있으므로 일반적인 경향으로 설명합니다.　먼저 스스로 답할 시간을 줍니다.",
+        "39:00 ~ 40:30　① 비교적 낮고 따뜻한 곳입니다. 고도와 기온을 따로 확인하고 연결해 봅니다. 두 종류가 자라는 범위가 겹칠 수도 있으므로 일반적인 경향으로 설명합니다.　시범 답안은 낮고 따뜻한 곳입니다.",
+        "39:00 ~ 40:30　① 비교적 낮고 따뜻한 곳입니다. 고도와 기온을 따로 확인하고 연결해 봅니다. 두 종류가 자라는 범위가 겹칠 수도 있으므로 일반적인 경향으로 설명합니다.　로부스타는 비교적 기온이 높은 저지대에서 많이 자라요."
+      ],
+      "retry": "카네포라종에 속하는 로부스타의 일반적인 재배 환경은?"
+    },
+    {
+      "id": "L05-28",
+      "title": "같은 무게의 생두에서 카페인 양을 비교하면?",
+      "focusWord": "카페인",
+      "section": "바리스타 2급 필기 연습　 /　 4 / 4",
+      "note": "40:30 ~ 42:00　③ 로부스타에 보통 더 많습니다. 같은 무게의 커피콩이라는 조건을 다시 읽습니다. 음료 한 잔의 카페인 양과 구별합니다. 오답노트에서 보기 순서를 바꿔 다시 풀 수 있습니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ],
+        [
+          "한국커피협회 · 시험규정",
+          "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"
+        ],
+        [
+          "바리스타 2급 예상문제집 서지",
+          "https://www.yes24.com/product/goods/186029895"
+        ]
+      ],
+      "type": "quiz",
+      "options": [
+        "아라비카에 항상 카페인이 더 많다.",
+        "두 종류의 카페인 양은 항상 같다.",
+        "로부스타에 보통 카페인이 더 많다.",
+        "향이 진할수록 카페인이 항상 많다."
+      ],
+      "answer": 2,
+      "reason": "로부스타에 보통 더 많아요. 향으로 카페인 양을 판단할 수 없어요.",
+      "hint": "항상 같거나 향의 세기로 정해지지는 않아요.",
+      "revealButton": true,
+      "revealHint": true,
+      "notes": [
+        "40:30 ~ 42:00　③ 로부스타에 보통 더 많습니다. 같은 무게의 커피콩이라는 조건을 다시 읽습니다. 음료 한 잔의 카페인 양과 구별합니다. 오답노트에서 보기 순서를 바꿔 다시 풀 수 있습니다.　먼저 스스로 답할 시간을 줍니다.",
+        "40:30 ~ 42:00　③ 로부스타에 보통 더 많습니다. 같은 무게의 커피콩이라는 조건을 다시 읽습니다. 음료 한 잔의 카페인 양과 구별합니다. 오답노트에서 보기 순서를 바꿔 다시 풀 수 있습니다.　시범 답안은 로부스타에 보통 카페인이 더 많다.입니다.",
+        "40:30 ~ 42:00　③ 로부스타에 보통 더 많습니다. 같은 무게의 커피콩이라는 조건을 다시 읽습니다. 음료 한 잔의 카페인 양과 구별합니다. 오답노트에서 보기 순서를 바꿔 다시 풀 수 있습니다.　로부스타에 보통 더 많아요. 향으로 카페인 양을 판단할 수 없어요."
+      ],
+      "retry": "같은 무게의 생두에서 카페인 함량은 보통 어떻게 다를까요?"
+    },
+    {
+      "id": "L05-29",
+      "title": "오늘 배운 이름을 정리해요",
+      "focusWord": "이름",
+      "section": "핵심정리",
+      "note": "42:00 ~ 44:00　아라비카와 로부스타의 재배 환경을 비교하고 카페인이 보통 더 많은 쪽을 짚습니다. 로부스타와 이어지는 종 이름은 카네포라입니다. 게이샤는 아라비카의 품종입니다. 마지막으로 음료 이름을 찾습니다. 문제은행은 추가 연습에 씁니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "group": true,
+      "images": [
+        "u5_ar4",
+        "u5_rob1",
+        "u5_fu2",
+        "u5_am"
+      ],
+      "options": [
+        "아라비카",
+        "로부스타",
+        "품종",
+        "아메리카노"
+      ],
+      "captions": [
+        "서늘한 고지대",
+        "따뜻한 저지대",
+        "사과의 후지처럼 나눈 갈래",
+        "주문하는 음료"
+      ],
+      "type": "info",
+      "cardPalette": "B"
+    },
+    {
+      "id": "L05-30",
+      "title": "브라질도 커피 종류일까요?",
+      "focusWord": "브라질",
+      "section": "다음 시간",
+      "note": "44:00 ~ 45:00　브라질과 아라비카가 한 라벨에 나란히 쓰여 있습니다. 어느 말이 종류를 나타내나요? 아라비카입니다. 브라질은 어디에서 자랐는지를 알려 줍니다. 다음에는 세계 지도에서 커피가 자라는 곳을 찾습니다. 라벨은 수업용 예시입니다.",
+      "sources": [
+        [
+          "World Coffee Research · 로부스타와 재배 환경",
+          "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+        ],
+        [
+          "World Coffee Research · 파나마 게이샤",
+          "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+        ],
+        [
+          "아라비카와 로부스타 비교",
+          "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+        ],
+        [
+          "미국커피협회 · 열매와 커피 종류",
+          "https://www.aboutcoffee.org/beans/"
+        ]
+      ],
+      "image": "u5_br",
+      "text": "브라질 · 아라비카",
+      "focusBody": "아라비카",
+      "detail": "두 말 중 어디에서 자랐는지 알려 주는 말은 무엇일까요?",
+      "layout": "B",
+      "type": "summary"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "L05-Q01",
+      "origin": "L05-25",
+      "title": "다음 중 주문할 음료가 아닌 커피 종류는?",
+      "options": [
+        "아메리카노",
+        "아라비카",
+        "카푸치노",
+        "에스프레소"
+      ],
+      "answer": 1,
+      "reason": "아라비카는 커피나무의 종류예요. 나머지는 음료예요."
+    },
+    {
+      "id": "L05-Q02",
+      "origin": "L05-26",
+      "title": "버번과 함께 아라비카의 품종으로 분류되는 이름은?",
+      "options": [
+        "카네포라",
+        "브라질",
+        "카페라테",
+        "게이샤"
+      ],
+      "answer": 3,
+      "reason": "게이샤는 아라비카의 품종이에요. 카네포라는 종 이름이에요."
+    },
+    {
+      "id": "L05-Q03",
+      "origin": "L05-27",
+      "title": "카네포라종에 속하는 로부스타의 일반적인 재배 환경은?",
+      "options": [
+        "낮고 따뜻한 곳",
+        "높고 서늘한 곳",
+        "낮고 추운 곳",
+        "높고 추운 곳"
+      ],
+      "answer": 0,
+      "reason": "로부스타는 비교적 기온이 높은 저지대에서 많이 자라요."
+    },
+    {
+      "id": "L05-Q04",
+      "origin": "L05-28",
+      "title": "같은 무게의 생두에서 카페인 함량은 보통 어떻게 다를까요?",
+      "options": [
+        "아라비카에 항상 카페인이 더 많다.",
+        "두 종류의 카페인 양은 항상 같다.",
+        "로부스타에 보통 카페인이 더 많다.",
+        "향이 진할수록 카페인이 항상 많다."
+      ],
+      "answer": 2,
+      "reason": "로부스타에 보통 더 많아요. 향으로 카페인 양을 판단할 수 없어요."
+    }
+  ],
+  "references": [
+    [
+      "World Coffee Research · 로부스타와 재배 환경",
+      "https://varieties.worldcoffeeresearch.org/robusta-2/history-of-robusta"
+    ],
+    [
+      "World Coffee Research · 파나마 게이샤",
+      "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+    ],
+    [
+      "아라비카와 로부스타 비교",
+      "https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/arabica"
+    ],
+    [
+      "미국커피협회 · 열매와 커피 종류",
+      "https://www.aboutcoffee.org/beans/"
+    ],
+    [
+      "한국커피협회 · 시험규정",
+      "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"
+    ],
+    [
+      "바리스타 2급 예상문제집 서지",
+      "https://www.yes24.com/product/goods/186029895"
+    ]
+  ]
+}
