@@ -390,7 +390,7 @@ function effects(old){
  if(n===10)animate(one('.aromaView'),[{opacity:.25,transform:'translateX(18px)'},{opacity:1,transform:'none'}],390);
  if(n===8||n===17||n===23)animate(one('.spotlight'),[{opacity:.45,transform:'translateY(16px)'},{opacity:1,transform:'none'}],360);
  if(n===18){
- let fluid=one('.fluid'),g=one('.glassTilt');let d=[670,820,1030][state.k];
+ let fluid=one('.glasses .now .fluid'),g=one('.glasses .now .glassTilt');let d=[670,820,1030][state.k];
  animate(g,[{transform:'rotate(0)'},{transform:'rotate(-19deg)',offset:.35},{transform:'rotate(-19deg)',offset:.64},{transform:'rotate(0)'}],d);
  animate(fluid,[{transform:'rotate(0)'},{transform:'rotate(19deg)',offset:.35},{transform:'rotate(19deg)',offset:.64},{transform:'rotate(0)'}],d)}
  if(n===30)animate(one('.bag9'),[{opacity:.5,transform:'translateX(-120px)'},{opacity:1,transform:'none'}],560);
