@@ -1102,7 +1102,8 @@
     "changes": "수업용 WebP 변환",
     "used": [
       "14",
-      "15"
+      "15",
+      "13"
     ]
   },
   "Es0": {
@@ -1143,7 +1144,11 @@
     ],
     "alt": "아메리카노",
     "path": "assets/coffee/culture/menu-am.webp",
-    "changes": "수업용 WebP 변환"
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "03",
+      "13"
+    ]
   },
   "La5": {
     "title": "2019-03-17_Caffè_latte.jpg",
@@ -2347,7 +2352,8 @@
     "used": [
       "11",
       "14",
-      "15"
+      "15",
+      "13"
     ],
     "size": [
       2100,
@@ -2384,7 +2390,8 @@
     "used": [
       "11",
       "14",
-      "15"
+      "15",
+      "13"
     ],
     "size": [
       1235,
@@ -2782,7 +2789,8 @@
     "path": "assets/coffee/culture/l14-C19-90782d489a76.webp",
     "sha256": "90782d489a7683eaab370e44c50bf7b7617f4955f83ce51983f0c5da4329709d",
     "used": [
-      "14"
+      "14",
+      "13"
     ]
   },
   "l14_N78": {
@@ -2799,7 +2807,8 @@
     "path": "assets/coffee/culture/l14-N78-ad2fc80ef724.webp",
     "sha256": "ad2fc80ef724d83752bf52656a9c09e1c5b3316e6c33c01a2d62b389f1736f4c",
     "used": [
-      "14"
+      "14",
+      "13"
     ]
   },
   "l14_W0": {
@@ -2816,7 +2825,8 @@
     "path": "assets/coffee/culture/l14-W0-d192e0535a28.webp",
     "sha256": "d192e0535a287ecbe97442f0e2b6578b96dd0bd8709cee4951205c09c073127e",
     "used": [
-      "14"
+      "14",
+      "13"
     ]
   },
   "l14_grinders23": {
@@ -2896,7 +2906,8 @@
     "path": "assets/coffee/extraction/l15-O36-6bb96c0c9094.webp",
     "sha256": "6bb96c0c9094d17a02359196ddf6de6f1d23b89008579a403c258551f954b58f",
     "used": [
-      "15"
+      "15",
+      "13"
     ]
   },
   "l15_T": {
@@ -2913,7 +2924,8 @@
     "path": "assets/coffee/extraction/l15-T-1396249a7c14.webp",
     "sha256": "1396249a7c14a0d56e5080641bec3ff48a5acf4184ae5df61192fe4af055393f",
     "used": [
-      "15"
+      "15",
+      "13"
     ]
   },
   "l15_H23": {
@@ -2930,7 +2942,8 @@
     "path": "assets/coffee/extraction/l15-H23-7f45ea2c57e5.webp",
     "sha256": "7f45ea2c57e5844dd182d0520206cf5c7a3c695dbaf7eed0200b36692143eb3a",
     "used": [
-      "15"
+      "15",
+      "13"
     ]
   },
   "l15_Co9": {
@@ -3052,7 +3065,144 @@
     "path": "assets/coffee/equipment/l15-B4-25a3b6fd8b38.webp",
     "sha256": "25a3b6fd8b38a633622324817c5d8757e4b568216a00baabdf01c558fc4b112a",
     "used": [
-      "15"
+      "15",
+      "13"
+    ]
+  },
+  "l13_R": {
+    "source": "https://commons.wikimedia.org/wiki/File:Classic_Cappuccino.jpg",
+    "alt": "풍성한 거품을 올린 카푸치노",
+    "author": "Jazzbobrown",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "path": "assets/coffee/culture/l13-R-ab720ea7930b.webp",
+    "sha256": "ab720ea7930bd871259b90cae26fc9b76974e1f8629d6f2018d76ebd12d1627e",
+    "used": [
+      "13"
+    ],
+    "size": [
+      2048,
+      1536
+    ]
+  },
+  "l13_M21": {
+    "source": "https://commons.wikimedia.org/wiki/File:Barista_prepares_coffee_at_a_busy_cafe_in_the_morning_with_customers_waiting_for_their_orders.jpg",
+    "alt": "머신 옆에서 일하는 직원",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "path": "assets/coffee/equipment/l13-M21-537027445bd5.webp",
+    "sha256": "537027445bd5cad3685bec02eb982192dd3b7a9aeeec77785fb4cbc6c10b4112",
+    "used": [
+      "13"
+    ],
+    "size": [
+      1920,
+      1280
+    ]
+  },
+  "l13_L0": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg",
+    "alt": "커피와 받침 접시",
+    "author": "Vee Satayamas",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "path": "assets/coffee/culture/l13-L0-7662faa605df.webp",
+    "sha256": "7662faa605dfe6e00c654a334d6ee7dbf60f4ec3037cad32e5127eed6c14033c",
+    "used": [
+      "13"
+    ],
+    "size": [
+      1920,
+      1280
+    ]
+  },
+  "l13_H21": {
+    "source": "https://commons.wikimedia.org/wiki/File:A_person_holds_a_green_coffee_cup_with_a_logo.jpg",
+    "alt": "뚜껑이 있는 컵을 쥔 손",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "path": "assets/coffee/culture/l13-H21-9b81efe00bd6.webp",
+    "sha256": "9b81efe00bd6d69c76868c873c44ea7ecd034cfa7e92f72d6596c7abc58879dd",
+    "used": [
+      "13"
+    ],
+    "size": [
+      1282,
+      1920
+    ]
+  },
+  "l13_K20": {
+    "source": "https://commons.wikimedia.org/wiki/File:Microfibre_cloth.jpg",
+    "alt": "접어 놓은 행주",
+    "author": "Polyesterchen",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "path": "assets/coffee/equipment/l13-K20-5a13fb354c0a.webp",
+    "sha256": "5a13fb354c0a11a1c837d244ec5ade19c198935458aecfb6981cbba3a6ec6f9a",
+    "used": [
+      "13"
+    ],
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "l13_B9": {
+    "source": "https://commons.wikimedia.org/wiki/File:20140418_broom.jpg",
+    "alt": "바닥을 쓰는 빗자루",
+    "author": "Yoshibay",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "path": "assets/coffee/equipment/l13-B9-9feec994d339.webp",
+    "sha256": "9feec994d339e7cf42a38928ee4c0d2d4ee5204e88e81a9d02ea36682249c237",
+    "used": [
+      "13"
+    ],
+    "size": [
+      1920,
+      1440
+    ]
+  },
+  "l13_U68": {
+    "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_Woman_Holding_Coffee_Cup_at_Cafe_(28217840617).jpg",
+    "alt": "손에 들고 있는 라테에 우유를 붓는 모습",
+    "author": "Chevanon Photography",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "path": "assets/coffee/culture/l13-U68-241dd1875cff.webp",
+    "sha256": "241dd1875cff85c001f3f2107829915639c3a69e49c51b8465ff5aaacb6b214d",
+    "used": [
+      "13"
+    ],
+    "size": [
+      1920,
+      1282
+    ]
+  },
+  "l13_E48": {
+    "source": "https://commons.wikimedia.org/wiki/File:Just_before_pulling_an_espresso_shot.jpg",
+    "alt": "왼쪽의 에스프레소 머신과 오른쪽의 그라인더",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "path": "assets/coffee/equipment/l13-E48-f571a886bd76.webp",
+    "sha256": "f571a886bd76e72663fd5b9b0ac270e0e55d1484d2effc4318ce9e6ea7df8a1e",
+    "used": [
+      "13"
+    ],
+    "size": [
+      2400,
+      3200
     ]
   }
 }
