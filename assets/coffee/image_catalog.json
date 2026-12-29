@@ -16,7 +16,8 @@
     "alt": "통째로 말리는 커피 체리",
     "path": "assets/coffee/beans/d75.webp",
     "used": [
-      "09"
+      "09",
+      "14"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -103,7 +104,8 @@
     "path": "assets/coffee/sensory/lemon.webp",
     "used": [
       "09",
-      "11"
+      "11",
+      "15"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -124,7 +126,8 @@
     "alt": "각설탕",
     "path": "assets/coffee/sensory/Su1.webp",
     "used": [
-      "09"
+      "09",
+      "15"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -166,7 +169,8 @@
     "alt": "장미",
     "path": "assets/coffee/sensory/petal.webp",
     "used": [
-      "09"
+      "09",
+      "15"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -229,7 +233,8 @@
     "alt": "오렌지",
     "path": "assets/coffee/sensory/Or1.webp",
     "used": [
-      "09"
+      "09",
+      "15"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -334,7 +339,9 @@
     "alt": "손에 든 커피잔",
     "path": "assets/coffee/sensory/Es11.webp",
     "used": [
-      "09"
+      "09",
+      "14",
+      "15"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -376,7 +383,8 @@
     "alt": "커핑 평가",
     "path": "assets/coffee/sensory/Co2.webp",
     "used": [
-      "09"
+      "09",
+      "15"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -397,7 +405,8 @@
     "alt": "현장의 커핑 테이블",
     "path": "assets/coffee/sensory/Co4.webp",
     "used": [
-      "09"
+      "09",
+      "15"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -439,7 +448,8 @@
     "alt": "커핑 스푼",
     "path": "assets/coffee/sensory/Co6.webp",
     "used": [
-      "09"
+      "09",
+      "15"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -739,7 +749,8 @@
     "author": "Jyppe Quidores",
     "source": "https://commons.wikimedia.org/wiki/File:Coffee_Ripe_Berries_Red.jpg",
     "used": [
-      "01"
+      "01",
+      "14"
     ],
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
@@ -1088,7 +1099,11 @@
     ],
     "alt": "빨갛게 익은 커피 열매",
     "path": "assets/coffee/culture/menu-ch.webp",
-    "changes": "수업용 WebP 변환"
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "14",
+      "15"
+    ]
   },
   "Es0": {
     "title": "Espresso_BW_1.jpg",
@@ -1261,7 +1276,8 @@
     "path": "assets/coffee/beans/tree4_f80.webp",
     "changes": "수업용 WebP 변환",
     "used": [
-      "04"
+      "04",
+      "14"
     ]
   },
   "tree4_a7": {
@@ -1282,7 +1298,9 @@
     "path": "assets/coffee/beans/tree4_a7.webp",
     "changes": "수업용 WebP 변환",
     "used": [
-      "04"
+      "04",
+      "14",
+      "15"
     ]
   },
   "tree4_b35": {
@@ -1471,7 +1489,8 @@
     "path": "assets/coffee/beans/tree4_f74.webp",
     "changes": "수업용 WebP 변환",
     "used": [
-      "04"
+      "04",
+      "14"
     ]
   },
   "tree4_f79": {
@@ -1514,7 +1533,8 @@
     "path": "assets/coffee/beans/tree4_a5.webp",
     "changes": "수업용 WebP 변환",
     "used": [
-      "04"
+      "04",
+      "14"
     ]
   },
   "tree4_pack39": {
@@ -1535,7 +1555,8 @@
     "path": "assets/coffee/beans/tree4_pack39.webp",
     "changes": "수업용 WebP 변환",
     "used": [
-      "04"
+      "04",
+      "14"
     ]
   },
   "tree4_rob1": {
@@ -1598,7 +1619,8 @@
     "path": "assets/coffee/beans/tree4_e51.webp",
     "changes": "수업용 WebP 변환",
     "used": [
-      "04"
+      "04",
+      "14"
     ]
   },
   "u5_pack39": {
@@ -2012,7 +2034,8 @@
     "alt": "브라질의 야외 커피밭",
     "path": "assets/coffee/beans/u6_b10-9ee6b4adeeb2.webp",
     "used": [
-      "06"
+      "06",
+      "14"
     ]
   },
   "u6_ar4": {
@@ -2083,7 +2106,8 @@
     "changes": "위경도 기준 단순화",
     "path": "assets/coffee/beans/atlas6world-6f52a9a988dd.webp",
     "used": [
-      "06"
+      "06",
+      "14"
     ]
   },
   "atlas6dots": {
@@ -2321,7 +2345,9 @@
     "changes": "WebP 변환 · 화면에 맞게 크기 조절",
     "path": "assets/coffee/equipment/l11-M15.webp",
     "used": [
-      "11"
+      "11",
+      "14",
+      "15"
     ],
     "size": [
       2100,
@@ -2338,7 +2364,8 @@
     "changes": "수업용 크기 조절·WebP 변환",
     "path": "assets/coffee/extraction/l11-machines58.webp",
     "used": [
-      "11"
+      "11",
+      "15"
     ],
     "size": [
       1234,
@@ -2355,7 +2382,9 @@
     "changes": "수업용 크기 조절·WebP 변환",
     "path": "assets/coffee/equipment/l11-grinders19.webp",
     "used": [
-      "11"
+      "11",
+      "14",
+      "15"
     ],
     "size": [
       1235,
@@ -2372,7 +2401,8 @@
     "changes": "그림 4를 WebP로 변환하고 같은 배율로 각 부분 표시",
     "path": "assets/coffee/grinding/l11-grain.webp",
     "used": [
-      "11"
+      "11",
+      "15"
     ],
     "size": [
       1850,
@@ -2388,7 +2418,9 @@
     "changes": "WebP 변환 · 화면에 맞게 크기 조절",
     "path": "assets/coffee/equipment/l11-M87.webp",
     "used": [
-      "11"
+      "11",
+      "14",
+      "15"
     ],
     "size": [
       2100,
@@ -2404,7 +2436,8 @@
     "changes": "WebP 변환 · 화면에 맞게 크기 조절",
     "path": "assets/coffee/equipment/l11-E62.webp",
     "used": [
-      "11"
+      "11",
+      "15"
     ],
     "size": [
       2100,
@@ -2436,7 +2469,8 @@
     "changes": "WebP 변환 · 화면에 맞게 크기 조절",
     "path": "assets/coffee/extraction/l11-E49.webp",
     "used": [
-      "11"
+      "11",
+      "15"
     ],
     "size": [
       2100,
@@ -2452,7 +2486,8 @@
     "changes": "WebP 변환 · 화면에 맞게 크기 조절",
     "path": "assets/coffee/extraction/l11-E36.webp",
     "used": [
-      "11"
+      "11",
+      "15"
     ],
     "size": [
       2100,
@@ -2468,11 +2503,556 @@
     "changes": "WebP 변환 · 화면에 맞게 크기 조절",
     "path": "assets/coffee/extraction/l11-E33.webp",
     "used": [
-      "11"
+      "11",
+      "15"
     ],
     "size": [
       2100,
       1400
+    ]
+  },
+  "l14_cup": {
+    "title": "Espresso_BW_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_BW_1.jpg",
+    "author": "Berthold Werner",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "alt": "작은 잔에 담긴 에스프레소",
+    "changes": "수업용 크기 조절·WebP 변환",
+    "size": [
+      1850,
+      1239
+    ],
+    "path": "assets/coffee/extraction/l14-cup-4d1856440c70.webp",
+    "sha256": "4d1856440c7002580737085027d7104bf1d841dd3a0e82340241cc4b679dddbc",
+    "used": [
+      "14",
+      "15"
+    ]
+  },
+  "l14_roast": {
+    "title": "Roasted Coffee Beans Texture.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Coffee_Beans_Texture.jpg",
+    "author": "freestock.ca",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "볶은 원두",
+    "changes": "수업용 크기 조절·WebP 변환 · 원본과 같은 조건",
+    "size": [
+      1760,
+      1173
+    ],
+    "path": "assets/coffee/beans/l14-roast-4c608eb855fd.webp",
+    "sha256": "4c608eb855fddc041f65a36d89c5280d7bb0ddb56b2ffc9feeb309be8e20b026",
+    "used": [
+      "14",
+      "15"
+    ]
+  },
+  "l14_r20": {
+    "title": "75_degrees_green_coffee.png",
+    "source": "https://commons.wikimedia.org/wiki/File:75_degrees_green_coffee.png",
+    "author": "Dan Bollinger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1400,
+      1400
+    ],
+    "originalSize": [
+      1400,
+      1400
+    ],
+    "alt": "생두",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/roasting/l14-r20-86af633e02eb.webp",
+    "sha256": "86af633e02ebb9979b880424caf489c8f8a582b91a64d1117bb077e3a9cd0297",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_r14": {
+    "title": "425_degrees_city_roast_coffee.png",
+    "source": "https://commons.wikimedia.org/wiki/File:425_degrees_city_roast_coffee.png",
+    "author": "Dan Bollinger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1400,
+      1400
+    ],
+    "originalSize": [
+      1400,
+      1400
+    ],
+    "alt": "갈색원두",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/roasting/l14-r14-f8f072a590b7.webp",
+    "sha256": "f8f072a590b7b56b5d45488a733fdbdf23ffd24002141f235175b368e5d147c6",
+    "used": [
+      "14",
+      "15"
+    ]
+  },
+  "l14_r22": {
+    "title": "A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg",
+    "author": "Jameswasswa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "원두를 볶는 로스터",
+    "changes": "수업용 크기 조절·WebP 변환 · 원본과 같은 조건",
+    "size": [
+      1850,
+      1234
+    ],
+    "path": "assets/coffee/roasting/l14-r22-db07489853b8.webp",
+    "sha256": "db07489853b83945051f55e31aa93a6d4be35d03e5cfc26fcb35ddfc752f1c85",
+    "used": [
+      "14",
+      "15"
+    ]
+  },
+  "l14_r21": {
+    "title": "A_Toper_coffee_roasting_machine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Toper_coffee_roasting_machine.jpg",
+    "author": "Robert-brook",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "size": [
+      1425,
+      1900
+    ],
+    "originalSize": [
+      1536,
+      2048
+    ],
+    "alt": "드럼로스터",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/roasting/l14-r21-7c3509d79484.webp",
+    "sha256": "7c3509d7948489047dcbdfe5ae80edd3794759ef1ee529c6f1d19345f72f38dd",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_g31": {
+    "title": "The_shape,_colour_and_odour_of_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_shape%2C_colour_and_odour_of_beans.jpg",
+    "author": "DFID - UK Department for International Development",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "size": [
+      2200,
+      1467
+    ],
+    "originalSize": [
+      3840,
+      2560
+    ],
+    "alt": "손에 올린 생두",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/beans/l14-g31-492967ca64d3.webp",
+    "sha256": "492967ca64d38831171613dcc0b2fdf7464d17e64e1e84439d33b541dd5a1640",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_r96": {
+    "title": "Colombian_red_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colombian_red_coffee_beans.jpg",
+    "author": "Felipe Quijano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      1267,
+      1900
+    ],
+    "originalSize": [
+      1920,
+      2880
+    ],
+    "alt": "빨간 커피 체리",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/beans/l14-r96-a44fbeaaccc2.webp",
+    "sha256": "a44fbeaaccc2e0be0dd8e59a483773bf14416ff5e4c3592e0c9cf5fc0311ec8b",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_d9": {
+    "title": "Coffee_beans_drying_at_Fairview_Estate,_Kiambu,_KE.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_beans_drying_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "size": [
+      2200,
+      1468
+    ],
+    "originalSize": [
+      7360,
+      4912
+    ],
+    "alt": "과육을 벗긴 커피 건조대",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/beans/l14-d9-7846f2c72ad3.webp",
+    "sha256": "7846f2c72ad3bb50789c7e7e4efa4edde302723aac855fc56f0e4335919b5920",
+    "used": [
+      "14",
+      "15"
+    ]
+  },
+  "l14_d51": {
+    "title": "Drying_coffee_bean_texture_at_Fairview_Estate,_Kiambu,_KE.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Drying_coffee_bean_texture_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "size": [
+      2200,
+      1239
+    ],
+    "originalSize": [
+      7360,
+      4144
+    ],
+    "alt": "건조 중인 파치먼트 커피",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/beans/l14-d51-48e75f1c3430.webp",
+    "sha256": "48e75f1c343060e21319e959fce228a5eb6e7733f081a0ffa4b70654aab8e9fb",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_g34": {
+    "title": "Women_checking_coffee.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Women_checking_coffee.jpg",
+    "author": "Nhb201",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "size": [
+      2200,
+      1650
+    ],
+    "originalSize": [
+      3840,
+      2880
+    ],
+    "alt": "생두를 선별하는 작업자들",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/beans/l14-g34-d1f230b993be.webp",
+    "sha256": "d1f230b993bec176e112dc9122106437cd3d2fd1491d8effa507815672f6b77a",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_d25": {
+    "title": "Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg",
+    "author": "Tarrazu at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "size": [
+      1600,
+      1200
+    ],
+    "originalSize": [
+      1600,
+      1200
+    ],
+    "alt": "두 상태의 커피를 펼친 건조대",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/beans/l14-d25-a3e18d4110ae.webp",
+    "sha256": "a3e18d4110ae5861517b1dedf4f648ec30a7df1737cb7d78595d4c3ba5960f3d",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_C19": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_Hagen_at_1252_Thomas_Street%2C_South_Lake_Union%2C_Seattle_-_1.jpg",
+    "alt": "카페의 주문대와 좌석",
+    "author": "Another Believer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/culture/l14-C19-90782d489a76.webp",
+    "sha256": "90782d489a7683eaab370e44c50bf7b7617f4955f83ce51983f0c5da4329709d",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_N78": {
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Cups_(185095073).jpeg",
+    "alt": "나란히 쌓아 놓은 흰 잔들",
+    "author": "Andrew Currie",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "size": [
+      1920,
+      1280
+    ],
+    "path": "assets/coffee/culture/l14-N78-ad2fc80ef724.webp",
+    "sha256": "ad2fc80ef724d83752bf52656a9c09e1c5b3316e6c33c01a2d62b389f1736f4c",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_W0": {
+    "source": "https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg",
+    "alt": "흐르는 물 옆에서 비누로 씻는 두 손",
+    "author": "Lars Klintwall Malmqvist (Larsklintwallmalmqvist)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "size": [
+      1843,
+      1920
+    ],
+    "path": "assets/coffee/culture/l14-W0-d192e0535a28.webp",
+    "sha256": "d192e0535a287ecbe97442f0e2b6578b96dd0bd8709cee4951205c09c073127e",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_grinders23": {
+    "title": "Coffee_machine_grinding_beans_(Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_machine_grinding_beans_(Unsplash).jpg",
+    "author": "Crew crew",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "카페에 나란히 놓인 그라인더",
+    "changes": "수업용 크기 조절·WebP 변환",
+    "size": [
+      1850,
+      1231
+    ],
+    "path": "assets/coffee/equipment/l14-grinders23-5a7d25419f57.webp",
+    "sha256": "5a7d25419f5711908516efd1f544c3cdad77e51b8a51cf44e5fc999935ee4f6a",
+    "used": [
+      "14",
+      "15"
+    ]
+  },
+  "l14_r10": {
+    "title": "385_degrees_cinnamon_roast_coffee.png",
+    "source": "https://commons.wikimedia.org/wiki/File:385_degrees_cinnamon_roast_coffee.png",
+    "author": "Dan Bollinger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1400,
+      1400
+    ],
+    "originalSize": [
+      1400,
+      1400
+    ],
+    "alt": "연갈색원두",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/roasting/l14-r10-93af428b1d4f.webp",
+    "sha256": "93af428b1d4fb93cf3d0c7a6325e50c3b0416dc5b6200c4ed0e9c6fcbdd0bce9",
+    "used": [
+      "14"
+    ]
+  },
+  "l14_r17": {
+    "title": "460_degrees_french_roast_coffee.png",
+    "source": "https://commons.wikimedia.org/wiki/File:460_degrees_french_roast_coffee.png",
+    "author": "Dan Bollinger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "size": [
+      1400,
+      1400
+    ],
+    "originalSize": [
+      1400,
+      1400
+    ],
+    "alt": "짙은갈색원두",
+    "changes": "기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시",
+    "path": "assets/coffee/roasting/l14-r17-a4f7ab8173b8.webp",
+    "sha256": "a4f7ab8173b8b1742f95f6655749ab6ed044221dbb0e444f774581bbb33ca5b8",
+    "used": [
+      "14"
+    ]
+  },
+  "l15_O36": {
+    "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_Hand_Holding_Coffee_Machine_-_Credit_to_http_homedust.com_(42368420594).jpg",
+    "alt": "머신 앞에 놓인 흰 잔과 손",
+    "author": "Chevanon Photography",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "수업용 WebP 변환 및 화면 맞춤",
+    "size": [
+      1920,
+      1282
+    ],
+    "path": "assets/coffee/extraction/l15-O36-6bb96c0c9094.webp",
+    "sha256": "6bb96c0c9094d17a02359196ddf6de6f1d23b89008579a403c258551f954b58f",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_T": {
+    "source": "https://commons.wikimedia.org/wiki/File:2019-03-17_Caff%C3%A8_latte.jpg",
+    "alt": "카페라테 한 잔",
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "size": [
+      2048,
+      1536
+    ],
+    "path": "assets/coffee/extraction/l15-T-1396249a7c14.webp",
+    "sha256": "1396249a7c14a0d56e5080641bec3ff48a5acf4184ae5df61192fe4af055393f",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_H23": {
+    "source": "https://commons.wikimedia.org/wiki/File:Caffe_latte_(6064969604).jpg",
+    "alt": "위에서 본 하트 라테아트",
+    "author": "cyclonebill from Copenhagen, Denmark",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "size": [
+      2048,
+      1536
+    ],
+    "path": "assets/coffee/extraction/l15-H23-7f45ea2c57e5.webp",
+    "sha256": "7f45ea2c57e5844dd182d0520206cf5c7a3c695dbaf7eed0200b36692143eb3a",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_Co9": {
+    "title": "Fancy_a_cupper.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fancy_a_cupper.jpg",
+    "author": "DFID - UK Department for International Development",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "향을 살피는 평가자",
+    "changes": "수업용 크기 조절·WebP 변환",
+    "size": [
+      1850,
+      1234
+    ],
+    "path": "assets/coffee/sensory/l15-Co9-b653c24d88a8.webp",
+    "sha256": "b653c24d88a875bdfdd4fccc4862e60d910e2048817b7fb19930de51413d9526",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_presses0": {
+    "title": "French_press_2020.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:French_press_2020.jpg",
+    "author": "KoeppiK",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "프렌치프레스 전체 모습",
+    "changes": "수업용 크기 조절·WebP 변환 · 원본과 같은 조건",
+    "size": [
+      1233,
+      1850
+    ],
+    "path": "assets/coffee/equipment/l15-presses0-2d2e4f239c56.webp",
+    "sha256": "2d2e4f239c56c9bd46baf87f3079393ca495844e3985a6499ee52c28542a64d4",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_filters33": {
+    "title": "Hario_V60_dripper_(30519007832).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hario_V60_dripper_(30519007832).jpg",
+    "author": "Olgierd Rudak from Wrocław, Poland / Polska",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "잔 위에 얹은 드리퍼",
+    "changes": "수업용 크기 조절·WebP 변환",
+    "size": [
+      1850,
+      1389
+    ],
+    "path": "assets/coffee/equipment/l15-filters33-0695b4f7e502.webp",
+    "sha256": "0695b4f7e5028d273f45739a4ba6179ed844c39e79d87fd1f61a3f8c3724f1cd",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_Q": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nearly_texturized_milk.jpg",
+    "alt": "우유 피처 안쪽의 고운 표면",
+    "author": "Furlowfurlow",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "size": [
+      1920,
+      1280
+    ],
+    "path": "assets/coffee/extraction/l15-Q-b9fcae243c51.webp",
+    "sha256": "b9fcae243c510dc5d4c5f189ca1ea7506a13a7de9a50fdd15d697759de1e46a9",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_P": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_milk_froth.jpg",
+    "alt": "커피에 우유 거품을 올리는 모습",
+    "author": "Christos Andrews",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "size": [
+      1400,
+      1400
+    ],
+    "path": "assets/coffee/extraction/l15-P-e7a4c07998db.webp",
+    "sha256": "e7a4c07998db6de6ea8cd44277a12266b68d508b5eb28d60b4d6d174e883817b",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_H107": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pouring_Latte_Art.jpg",
+    "alt": "커피에 우유를 부어 하트 무늬를 그리는 손",
+    "author": "Craft Coffee Spot",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "size": [
+      2048,
+      1365
+    ],
+    "path": "assets/coffee/extraction/l15-H107-dbe3bffe15eb.webp",
+    "sha256": "dbe3bffe15eb3cac7499d2edcc949832663e25ec135588befef7992464587468",
+    "used": [
+      "15"
+    ]
+  },
+  "l15_B4": {
+    "source": "https://commons.wikimedia.org/wiki/File:Steaming_(3532381449).jpg",
+    "alt": "머신의 스팀 완드와 피처",
+    "author": "Kenny Louie from Vancouver, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "size": [
+      2048,
+      1361
+    ],
+    "path": "assets/coffee/equipment/l15-B4-25a3b6fd8b38.webp",
+    "sha256": "25a3b6fd8b38a633622324817c5d8757e4b568216a00baabdf01c558fc4b112a",
+    "used": [
+      "15"
     ]
   }
 }
