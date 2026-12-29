@@ -384,7 +384,8 @@
     "path": "assets/coffee/sensory/Co2.webp",
     "used": [
       "09",
-      "15"
+      "15",
+      "16"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -449,7 +450,8 @@
     "path": "assets/coffee/sensory/Co6.webp",
     "used": [
       "09",
-      "15"
+      "15",
+      "16"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -1103,7 +1105,8 @@
     "used": [
       "14",
       "15",
-      "13"
+      "13",
+      "16"
     ]
   },
   "Es0": {
@@ -1147,7 +1150,8 @@
     "changes": "수업용 WebP 변환",
     "used": [
       "03",
-      "13"
+      "13",
+      "16"
     ]
   },
   "La5": {
@@ -1282,7 +1286,8 @@
     "changes": "수업용 WebP 변환",
     "used": [
       "04",
-      "14"
+      "14",
+      "16"
     ]
   },
   "tree4_a7": {
@@ -1305,7 +1310,8 @@
     "used": [
       "04",
       "14",
-      "15"
+      "15",
+      "16"
     ]
   },
   "tree4_b35": {
@@ -1539,7 +1545,8 @@
     "changes": "수업용 WebP 변환",
     "used": [
       "04",
-      "14"
+      "14",
+      "16"
     ]
   },
   "tree4_pack39": {
@@ -1561,7 +1568,8 @@
     "changes": "수업용 WebP 변환",
     "used": [
       "04",
-      "14"
+      "14",
+      "16"
     ]
   },
   "tree4_rob1": {
@@ -1625,7 +1633,8 @@
     "changes": "수업용 WebP 변환",
     "used": [
       "04",
-      "14"
+      "14",
+      "16"
     ]
   },
   "u5_pack39": {
@@ -2444,7 +2453,8 @@
     "path": "assets/coffee/equipment/l11-E62.webp",
     "used": [
       "11",
-      "15"
+      "15",
+      "16"
     ],
     "size": [
       2100,
@@ -2494,7 +2504,8 @@
     "path": "assets/coffee/extraction/l11-E36.webp",
     "used": [
       "11",
-      "15"
+      "15",
+      "16"
     ],
     "size": [
       2100,
@@ -2553,7 +2564,8 @@
     "sha256": "4c608eb855fddc041f65a36d89c5280d7bb0ddb56b2ffc9feeb309be8e20b026",
     "used": [
       "14",
-      "15"
+      "15",
+      "16"
     ]
   },
   "l14_r20": {
@@ -2575,7 +2587,8 @@
     "path": "assets/coffee/roasting/l14-r20-86af633e02eb.webp",
     "sha256": "86af633e02ebb9979b880424caf489c8f8a582b91a64d1117bb077e3a9cd0297",
     "used": [
-      "14"
+      "14",
+      "16"
     ]
   },
   "l14_r14": {
@@ -2598,7 +2611,8 @@
     "sha256": "f8f072a590b7b56b5d45488a733fdbdf23ffd24002141f235175b368e5d147c6",
     "used": [
       "14",
-      "15"
+      "15",
+      "16"
     ]
   },
   "l14_r22": {
@@ -2617,7 +2631,8 @@
     "sha256": "db07489853b83945051f55e31aa93a6d4be35d03e5cfc26fcb35ddfc752f1c85",
     "used": [
       "14",
-      "15"
+      "15",
+      "16"
     ]
   },
   "l14_r21": {
@@ -2639,7 +2654,8 @@
     "path": "assets/coffee/roasting/l14-r21-7c3509d79484.webp",
     "sha256": "7c3509d7948489047dcbdfe5ae80edd3794759ef1ee529c6f1d19345f72f38dd",
     "used": [
-      "14"
+      "14",
+      "16"
     ]
   },
   "l14_g31": {
@@ -2661,7 +2677,8 @@
     "path": "assets/coffee/beans/l14-g31-492967ca64d3.webp",
     "sha256": "492967ca64d38831171613dcc0b2fdf7464d17e64e1e84439d33b541dd5a1640",
     "used": [
-      "14"
+      "14",
+      "16"
     ]
   },
   "l14_r96": {
@@ -2683,7 +2700,8 @@
     "path": "assets/coffee/beans/l14-r96-a44fbeaaccc2.webp",
     "sha256": "a44fbeaaccc2e0be0dd8e59a483773bf14416ff5e4c3592e0c9cf5fc0311ec8b",
     "used": [
-      "14"
+      "14",
+      "16"
     ]
   },
   "l14_d9": {
@@ -2706,7 +2724,8 @@
     "sha256": "7846f2c72ad3bb50789c7e7e4efa4edde302723aac855fc56f0e4335919b5920",
     "used": [
       "14",
-      "15"
+      "15",
+      "16"
     ]
   },
   "l14_d51": {
@@ -2772,7 +2791,8 @@
     "path": "assets/coffee/beans/l14-d25-a3e18d4110ae.webp",
     "sha256": "a3e18d4110ae5861517b1dedf4f648ec30a7df1737cb7d78595d4c3ba5960f3d",
     "used": [
-      "14"
+      "14",
+      "16"
     ]
   },
   "l14_C19": {
@@ -2826,7 +2846,8 @@
     "sha256": "d192e0535a287ecbe97442f0e2b6578b96dd0bd8709cee4951205c09c073127e",
     "used": [
       "14",
-      "13"
+      "13",
+      "16"
     ]
   },
   "l14_grinders23": {
@@ -2867,7 +2888,8 @@
     "path": "assets/coffee/roasting/l14-r10-93af428b1d4f.webp",
     "sha256": "93af428b1d4fb93cf3d0c7a6325e50c3b0416dc5b6200c4ed0e9c6fcbdd0bce9",
     "used": [
-      "14"
+      "14",
+      "16"
     ]
   },
   "l14_r17": {
@@ -2889,7 +2911,8 @@
     "path": "assets/coffee/roasting/l14-r17-a4f7ab8173b8.webp",
     "sha256": "a4f7ab8173b8b1742f95f6655749ab6ed044221dbb0e444f774581bbb33ca5b8",
     "used": [
-      "14"
+      "14",
+      "16"
     ]
   },
   "l15_O36": {
@@ -2961,7 +2984,8 @@
     "path": "assets/coffee/sensory/l15-Co9-b653c24d88a8.webp",
     "sha256": "b653c24d88a875bdfdd4fccc4862e60d910e2048817b7fb19930de51413d9526",
     "used": [
-      "15"
+      "15",
+      "16"
     ]
   },
   "l15_presses0": {
@@ -2979,7 +3003,8 @@
     "path": "assets/coffee/equipment/l15-presses0-2d2e4f239c56.webp",
     "sha256": "2d2e4f239c56c9bd46baf87f3079393ca495844e3985a6499ee52c28542a64d4",
     "used": [
-      "15"
+      "15",
+      "16"
     ]
   },
   "l15_filters33": {
@@ -2997,7 +3022,8 @@
     "path": "assets/coffee/equipment/l15-filters33-0695b4f7e502.webp",
     "sha256": "0695b4f7e5028d273f45739a4ba6179ed844c39e79d87fd1f61a3f8c3724f1cd",
     "used": [
-      "15"
+      "15",
+      "16"
     ]
   },
   "l15_Q": {
@@ -3031,7 +3057,8 @@
     "path": "assets/coffee/extraction/l15-P-e7a4c07998db.webp",
     "sha256": "e7a4c07998db6de6ea8cd44277a12266b68d508b5eb28d60b4d6d174e883817b",
     "used": [
-      "15"
+      "15",
+      "16"
     ]
   },
   "l15_H107": {
@@ -3066,7 +3093,8 @@
     "sha256": "25a3b6fd8b38a633622324817c5d8757e4b568216a00baabdf01c558fc4b112a",
     "used": [
       "15",
-      "13"
+      "13",
+      "16"
     ]
   },
   "l13_R": {
@@ -3079,7 +3107,8 @@
     "path": "assets/coffee/culture/l13-R-ab720ea7930b.webp",
     "sha256": "ab720ea7930bd871259b90cae26fc9b76974e1f8629d6f2018d76ebd12d1627e",
     "used": [
-      "13"
+      "13",
+      "16"
     ],
     "size": [
       2048,
@@ -3147,7 +3176,8 @@
     "path": "assets/coffee/equipment/l13-K20-5a13fb354c0a.webp",
     "sha256": "5a13fb354c0a11a1c837d244ec5ade19c198935458aecfb6981cbba3a6ec6f9a",
     "used": [
-      "13"
+      "13",
+      "16"
     ],
     "size": [
       1280,
@@ -3181,7 +3211,8 @@
     "path": "assets/coffee/culture/l13-U68-241dd1875cff.webp",
     "sha256": "241dd1875cff85c001f3f2107829915639c3a69e49c51b8465ff5aaacb6b214d",
     "used": [
-      "13"
+      "13",
+      "16"
     ],
     "size": [
       1920,
@@ -3198,11 +3229,227 @@
     "path": "assets/coffee/equipment/l13-E48-f571a886bd76.webp",
     "sha256": "f571a886bd76e72663fd5b9b0ac270e0e55d1484d2effc4318ce9e6ea7df8a1e",
     "used": [
-      "13"
+      "13",
+      "16"
     ],
     "size": [
       2400,
       3200
+    ]
+  },
+  "l16_grinders42": {
+    "title": "Just_Grind_it_Out_(Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Just_Grind_it_Out_(Unsplash).jpg",
+    "author": "Nathan Dumlao nate_dumlao",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "호퍼에 원두를 붓는 장면",
+    "changes": "수업용 크기 조절·WebP 변환",
+    "pages": [
+      "L16-05",
+      "L16-28"
+    ],
+    "path": "assets/coffee/equipment/l16-grinders42-8b18986786d0.webp",
+    "sha256": "8b18986786d0bef7f2bbc6c24e6f4a14802ab79645215f83a4a8ea5b7dcf76f6",
+    "used": [
+      "16"
+    ],
+    "size": [
+      1233,
+      1850
+    ]
+  },
+  "l16_M199": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pulling_an_espresso_shot_closeup.jpg",
+    "alt": "추출 중인 에스프레소",
+    "author": "HungryHuy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "pages": [
+      "L16-02",
+      "L16-31"
+    ],
+    "path": "assets/coffee/equipment/l16-M199-0d70b4da15e2.webp",
+    "sha256": "0d70b4da15e22f13e32b705d4632aaa05193a895c3989930ae1f87b120f0884e",
+    "used": [
+      "16"
+    ],
+    "size": [
+      1343,
+      2100
+    ]
+  },
+  "l16_A125": {
+    "source": "https://commons.wikimedia.org/wiki/File:Latte_art_1_2018-11-11.jpg",
+    "alt": "우유로 잎 모양을 그린 한 잔",
+    "author": "FASTILY",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "pages": [
+      "L16-03",
+      "L16-29",
+      "L16-30",
+      "L16-32"
+    ],
+    "path": "assets/coffee/extraction/l16-A125-fbecc0a3405b.webp",
+    "sha256": "fbecc0a3405b103b067b3ea839525ede98d42242561b188deb3f3b7261b90d07",
+    "used": [
+      "16"
+    ],
+    "size": [
+      1536,
+      2048
+    ]
+  },
+  "l16_Es5": {
+    "title": "Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "size": [
+      1425,
+      1900
+    ],
+    "originalSize": [
+      3024,
+      4032
+    ],
+    "alt": "그라인더와 원두",
+    "changes": "수업용 크기 조정 · WebP 변환 · 원본과 같은 조건",
+    "pages": [
+      "L16-02",
+      "L16-09"
+    ],
+    "path": "assets/coffee/equipment/l16-Es5-0730f02c2b20.webp",
+    "sha256": "0730f02c2b20a3f84abcf6bd434865a26c82ca7b82b8f789481192967f1140cf",
+    "used": [
+      "16"
+    ]
+  },
+  "l16_spice": {
+    "title": "Cinnamomum_verum_spices.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+    "author": "Simon A. Eugster",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      2200,
+      1261
+    ],
+    "originalSize": [
+      4816,
+      2760
+    ],
+    "alt": "계피",
+    "changes": "수업용 크기 조정 · WebP 변환 · 원본과 같은 조건",
+    "pages": [
+      "L16-06",
+      "L16-28",
+      "L16-09"
+    ],
+    "path": "assets/coffee/sensory/l16-spice-0162fbca9ced.webp",
+    "sha256": "0162fbca9ceddfcf25a3d1c0685a9891c0d9a25dae59c94f0a23aa2e6c0a1d33",
+    "used": [
+      "16"
+    ]
+  },
+  "l16_Toast1": {
+    "title": "Toast-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toast-2.jpg",
+    "author": "Rainer Z ...",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      1991,
+      1822
+    ],
+    "originalSize": [
+      1991,
+      1822
+    ],
+    "alt": "구운 빵",
+    "changes": "수업용 크기 조정 · WebP 변환 · 원본과 같은 조건",
+    "pages": [
+      "L16-06",
+      "L16-28"
+    ],
+    "path": "assets/coffee/sensory/l16-Toast1-80735ccb1e10.webp",
+    "sha256": "80735ccb1e1060f18465c2a6dc9c39c360dfc24f1c449904cd45e82aaa830f63",
+    "used": [
+      "16"
+    ]
+  },
+  "l16_Co5": {
+    "title": "Coffee_Cupping-2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_Cupping-2.jpg",
+    "author": "Visitor7",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "size": [
+      2200,
+      1466
+    ],
+    "originalSize": [
+      3367,
+      2244
+    ],
+    "alt": "커핑 평가자의 손",
+    "changes": "수업용 크기 조정 · WebP 변환 · 원본과 같은 조건",
+    "pages": [
+      "L16-13",
+      "L16-28",
+      "L16-31"
+    ],
+    "path": "assets/coffee/sensory/l16-Co5-a05196ccacd3.webp",
+    "sha256": "a05196ccacd3b7f099565e5d84950150718900c9b3189321d7c4e56e6993bbb0",
+    "used": [
+      "16"
+    ]
+  },
+  "l16_E30": {
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_machine_filter_baskets.jpg",
+    "alt": "바스켓 세 개",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "pages": [
+      "L16-14",
+      "L16-28",
+      "L16-15"
+    ],
+    "path": "assets/coffee/equipment/l16-E30-add99428d033.webp",
+    "sha256": "add99428d03354d1be4b8a1382919350e14db6ed6d8bf9bede43fc515fd4cce7",
+    "used": [
+      "16"
+    ],
+    "size": [
+      2100,
+      1575
+    ]
+  },
+  "l16_B3": {
+    "source": "https://commons.wikimedia.org/wiki/File:Steamed_milk.jpg",
+    "alt": "스팀을 넣는 동안 보이는 공기 방울",
+    "author": "Original uploader was Tijuana Brass at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "실사진 · WebP 변환, 화면에 맞게 표시",
+    "pages": [
+      "L16-24",
+      "L16-28"
+    ],
+    "path": "assets/coffee/equipment/l16-B3-d9617620b2ad.webp",
+    "sha256": "d9617620b2ad0e350a83c6ce408e9747ad46ec6c1f27307fa954ef0f3bad70f6",
+    "used": [
+      "16"
+    ],
+    "size": [
+      1920,
+      1280
     ]
   }
 }

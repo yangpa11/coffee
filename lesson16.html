@@ -1,0 +1,1444 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>16차시 · 나도 이제 예비 바리스타!</title><style>*{box-sizing:border-box} :root{--ink:#462e22;--co:#573b2c;--mid:#795039;--rust:#a63e18;--paper:#fffaf1;--bg:#f4e7d3;--sage:#dce6ce;--leaf:#395635;--gold:#f4c965;--edge:#d4c1a5;--r:1.05rem}
+html{font-size:19.2px;background:#30221b;color:var(--ink);font-family:"Pretendard","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;word-break:keep-all;line-height:1.35;letter-spacing:-.035em}
+body,h1,h2,h3,p,figure{margin:0}body{min-height:100dvh;display:grid;place-items:center}button,a{font:inherit;color:inherit;text-decoration:none;letter-spacing:inherit}button{cursor:pointer;border:none;background:none;padding:0}button:disabled{cursor:default;opacity:.46}button:focus-visible,a:focus-visible{outline:.25rem solid #006891;outline-offset:.13rem}button:not(:disabled):hover,a:hover{filter:brightness(.955)}button:active:not(:disabled){transform:translateY(1px)}
+#book{width:100rem;height:56.25rem;display:flex;flex-direction:column;background:var(--bg);overflow:hidden}header,nav,.move,.dh,.row,.label,.foot,.tags{display:flex;align-items:center}header{height:5rem;padding:0 3.5rem;position:relative;gap:2rem;background:#fcf4e7;font-size:1.32rem;font-weight:700;flex:none}header b{font-size:1.56rem}header span{color:var(--rust)}nav,.move{gap:.52rem}.move{margin-left:auto}nav>*,.move button,.dh button,.sub,.reset{padding:.53rem 1.12rem;background:#f0e4d2;border-radius:.56rem;white-space:nowrap;font-weight:700}#next,.primary{background:var(--co);color:#fff9ef}#num{min-width:5.3rem;text-align:center;font-variant-numeric:tabular-nums}.track{position:absolute;bottom:0;left:0;right:0;background:#e6d6bf;height:.33rem}#bar{height:100%;background:#d96322}.active #bar{background:#358046}
+#page{flex:1;display:flex;flex-direction:column;min-height:0;padding:2rem 4.15rem 2.4rem;outline:none}
+.label{font-size:1.37rem;color:var(--mid);font-weight:800;gap:.72rem}.label:before{content:"";width:1.85rem;height:.21rem;background:currentColor}.active .label{color:var(--leaf)}
+h1{font-size:3.42rem;line-height:1.28;letter-spacing:-.058em;margin:.59rem 0 1.35rem;font-weight:900}em{font-style:normal;color:var(--rust)}
+dialog{width:74rem;max-width:none;border:0;padding:0;background:var(--paper);color:var(--ink);border-radius:1rem;max-height:928.8px;font-size:1.58rem}dialog::backdrop{background:#231910a6}.dh{justify-content:space-between;background:var(--co);color:white;padding:1.2rem 2rem;position:sticky;top:0;z-index:2}.dh h2{font-size:2rem}.dh button{color:var(--ink);font-size:1.4rem}#inside{padding:1.6rem 2rem 2.2rem}#inside p{line-height:1.75;margin:.7rem 0 1rem}#inside h3{font-size:1.7rem;margin-top:1rem;color:var(--rust)}#inside a{text-decoration:underline;color:var(--rust);overflow-wrap:anywhere}#inside li{margin-bottom:.7rem;font-size:1.33rem}#inside .opt{font-size:1.45rem;background:#f2e6d3;margin:.4rem 0}.toclist{display:grid;grid-template-columns:repeat(2,1fr);gap:.55rem}.toclist button,button.review{display:flex;text-align:left;gap:.8rem;font-size:1.35rem;padding:1rem;font-weight:700;background:#efe4d2;border-radius:.5rem}.toclist button.on{background:var(--sage)}.toclist b{color:var(--rust)}button.review{background:var(--sage);margin:.5rem 0}.row{gap:.72rem;flex-wrap:wrap}.row .primary{font-size:1.5rem}
+html,body{height:100%;width:100%;overflow:hidden;text-size-adjust:none;-webkit-text-size-adjust:none}
+body{display:block;min-height:0}
+#book,dialog{position:fixed;inset:50% auto auto 50%;margin:0;transform-origin:center;transform:translate(-50%,-50%) scale(var(--fit,1))}
+#book{width:1920px;height:1080px}
+dialog{overflow:auto;overscroll-behavior:contain}
+#book header{padding-inline:38px;gap:24px}
+#book nav>*{padding-inline:17px}
+#book nav #method{background:#653b28;color:#fff9ec;min-width:156px}
+#book nav #method[aria-pressed=false]{background:#36594e}
+#book nav #method:after{content:" ⇄";font-size:.95em}
+#resume[hidden]{display:none!important}
+#page{position:relative;overflow:hidden;justify-content:center;gap:28px;padding:70px 105px}
+#book header{gap:17px}#book nav>*{padding-inline:14px}#ready{width:19px;height:19px;border-radius:50%;background:#c18718;flex:none}
+#ready.ok{background:#327747}#ready.fail{background:#9b351a}
+.scene,.hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:0 0}
+.hero{left:40%;width:60%;mask-image:linear-gradient(95deg,transparent,#000 38%)}
+.copy{position:relative;width:50%;font-size:40px}.copy h1{font-size:88px}.copy .action{display:inline-block;margin-top:48px}
+.pin,.place{position:absolute;background:#fff9ed;color:#432812;border-radius:16px;font-size:33px;font-weight:bold;padding:17px 25px;box-shadow:0 5px 20px #28130044}
+.pin{transform:translate(-50%,-50%)}.place{left:55px;bottom:40px}.target,.yes:not(:has(.caption)),.card[aria-pressed=true]{background:#315739!important;color:white}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.action,.yes,.card{border-radius:25px;background:var(--paper);font-weight:700;padding:30px 44px;font-size:44px;text-align:left}
+.options button{min-height:164px;opacity:1}.no{background:#f6d7c3;outline:3px solid var(--rust)}
+.feedback,.sequence,.cardsRow{display:flex;align-items:center;justify-content:space-between;gap:36px;font-size:39px;font-weight:bold}
+.feedback{min-height:130px}.feedback button{font-size:32px;flex:none}
+.card,.sequence button{flex:1;text-align:center;opacity:1}.card img{display:block;width:100%;height:440px;object-fit:contain;margin-bottom:20px}
+.trackway{position:relative;height:10px;background:#dac6ab;margin:80px 20px;border-radius:10px}.token{position:absolute;top:-51px;font-size:74px;color:var(--rust)}
+header{z-index:9} .scene,.hero{pointer-events:none}
+h1{line-height:1.5}.pin{z-index:2;white-space:nowrap}.summary .hero{object-fit:contain}
+button.pin:active:not(:disabled){transform:translate(-50%,-50%)}
+#book #ready{padding:0;line-height:19px;font-size:18px;color:white;font-weight:800}
+#ready.fail{width:34px;height:34px}
+.film{display:flex;align-items:end;gap:24px;min-height:520px}
+.frame{flex:1;display:grid;justify-items:center;gap:12px;font-size:35px;font-weight:700;background:#fffaf1;border-radius:22px;padding:20px}
+.frame[aria-current=true]{background:#dce6ce;flex:1.65}
+.sample{width:240px;height:180px;object-fit:contain}
+.frame[aria-current=true] .sample{width:480px;height:360px}
+.detail{height:75px;font-size:38px}
+.film .frame{min-width:0;flex:1;height:480px;grid-template-rows:1fr auto;align-items:center}
+.film .frame span{grid-row:2}
+.film .frame:disabled{opacity:1;color:#795039}
+.film .sample{max-width:100%;aspect-ratio:4/3;height:auto}
+#ready:disabled{opacity:1}
+#book header{gap:14px}#book header b{white-space:nowrap}#book nav>*{padding-inline:12px}
+#page{background:linear-gradient(122deg,#f9f1e3,#efdfca);gap:18px;padding:60px 92px}
+.picture{position:absolute;right:64px;width:990px;height:805px;display:grid;align-items:center}
+.picture img{width:100%;max-height:800px;object-fit:contain;border-radius:30px}
+.words{position:relative;width:745px}.words h1,.local h1{font-size:70px;margin:38px 0;line-height:1.35}
+.words p,.local p{color:#8f391b;font-size:46px;font-weight:bold;line-height:1.46}
+.extra{font-size:36px;line-height:1.55;margin-top:34px;white-space:pre-line}
+.words .action,.reveal{background:#58331f;color:white;display:inline-block;padding:23px 38px;font-size:34px;border-radius:18px;margin:34px 0}
+.small{font-size:31px}.cover .picture{width:1300px;height:100%;right:0}
+.cover .picture img{height:100%;max-height:none;object-fit:cover;object-position:62%;mask-image:linear-gradient(98deg,transparent 5%,#000 40%);border-radius:0}
+.cover .words{width:830px}.cover h1{font-size:94px;position:relative;margin:80px 0 58px}
+.cover h1:before,.cover h1:after{content:'';position:absolute;left:-32px;width:190px;height:62px;border:7px solid #e8ac22;border-right:none}
+.cover h1:before{top:-22px;border-bottom:none}.cover h1:after{bottom:-22px;border-top:none}
+.cover p{font-size:37px;color:#5b3924}.trail{margin-top:130px;font-weight:700;font-size:30px}
+.tiles,.slots{display:flex;gap:30px}.tile,.slots div{flex:1;min-width:0;text-align:center;font-size:40px;background:#fffaf1;border-radius:26px;padding:25px}
+.tile img{width:100%;height:390px;object-fit:contain;border-radius:16px;display:block;margin-bottom:20px}
+.tile p{font-size:31px;margin-top:18px}.tile[aria-pressed=true],.slots .filled{background:#395635;color:white}
+.tiles:has(>:nth-child(4)) .tile img{height:255px}
+.reveal{align-self:center;min-width:350px;margin:6px 0;height:90px}
+.visual .options{display:flex}.visual .options button{flex:1;text-align:center;min-width:0;font-size:34px;padding:18px}
+.visual .options img{width:100%;object-fit:contain;height:260px;display:block;margin-bottom:14px}
+.feedback{font-size:34px;height:130px}.feedback button{white-space:nowrap}
+.slots{margin:42px 0}.sequence button{font-size:40px}
+.scene{transform-origin:0 0}.maphead,.current{position:absolute;left:60px;top:45px;font-size:49px;background:#fffaf1;padding:12px 28px;border-radius:18px}
+.current{left:470px;top:485px;transform:translate(-50%,-50%);background:#315739;color:white;font-size:39px}
+.local{position:absolute;right:60px;top:45px;width:950px;height:885px;background:#fffbf1;padding:40px 50px;border-radius:36px}
+.local img{width:100%;height:475px;object-fit:contain;border-radius:20px}
+.local h1{font-size:54px;margin:20px 0}.local p{font-size:37px}.local .extra{font-size:31px;margin-top:15px}
+.dot,.stem{position:absolute;background:#953f1b;height:5px;transform-origin:left}
+.dot{width:24px;height:24px;transform:translate(-50%,-50%);border-radius:50%;outline:5px solid #fff}
+.pin{font-size:30px;padding:14px 20px}
+#page .frame{font-size:33px}#page .frame .sample{width:194px}#page .frame[aria-current=true] .sample{width:355px}
+.words h1{line-height:1.5}.words .extra,.words p{text-wrap:balance}
+#page.visual .options button{text-align:left;padding-inline:28px;font-size:31px}
+#page.visual .options button img{margin-bottom:20px}
+#page .options button{white-space:nowrap}
+
+#page .options .yes{background:#315739}
+#page .options button:active{transform:none}
+#inside .review{width:100%}
+#inside .review[aria-pressed=true]{background:#395635;color:#fff}
+#page .pin{font-size:29px}
+.maphead{left:auto;right:55px}
+
+#book #page{padding:54px 89px 52px;gap:28px;background:linear-gradient(117deg,#f5e8d6,#efdfca 69%,#ebd7bd);color:#40281c;letter-spacing:-.045em;font-size:38px;line-height:1.4}
+#page *{letter-spacing:-.04em}
+#page button:active{transform:none}
+#page img{display:block;width:100%;height:100%;object-fit:cover}
+#page em{font-style:normal;color:#a3401c;font-weight:900}
+#page .hd{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:94px}
+#page .ttl{font-weight:850;font-size:65px;line-height:1.25;letter-spacing:-.055em}
+#page .lab10{color:#84401f;font-weight:800;font-size:32px;display:flex;gap:18px;align-items:center}
+#page .lab10:before{content:'';display:inline-block;background:#b75224;width:42px;height:8px;border-radius:5px}
+#book.active .lab10{color:#31593d}#book.active .lab10:before{background:#39774e}
+#page .cols{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:32px;flex:1;min-height:0}
+#page .block{background:#f8f0e3;border-radius:32px;padding:23px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;position:relative;min-width:0;min-height:0;overflow:hidden}
+#page .photo{overflow:hidden;position:relative;flex:1;width:100%;min-height:0;border-radius:21px;display:grid;place-items:center}
+#page .photo>img{position:absolute;inset:0}
+#page .contain>img{object-fit:contain}
+#page .light{background:#fffaf1}
+#page .big{font-size:52px;font-weight:850;line-height:1.32;text-align:center}
+#page .cap{font-size:38px;font-weight:600;color:#5d402e;text-align:center}
+#page .lead{font-size:45px;line-height:1.55;font-weight:650}
+#page .textcol{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:34px;min-width:0;position:relative}
+#page .textcol .ttl{font-size:78px;line-height:1.35}
+#page .pair{display:flex;align-items:stretch;gap:74px;flex:1;min-height:0}
+#page .pair>.textcol{flex:1}#page .pair>.photo{flex:none;width:49%;border-radius:35px}
+#page .pair>.portrait{width:35%}
+#page .coverpic{position:absolute;right:0;top:0;width:74%;height:100%;mask-image:linear-gradient(90deg,transparent 0%,#0001 15%,#000 49%)}
+#page .coverpic img{object-position:97% center}
+#page .covertext{margin-left:35px;width:max-content;position:relative;padding:46px 0 50px 52px;display:flex;flex-direction:column;gap:32px}
+#page .covertext:before{content:'';position:absolute;inset:0 auto 0 0;width:86px;border:10px solid #e3ac39;border-right:0;border-radius:24px 0 0 24px}
+#page .covertext .ttl{font-size:99px;line-height:1.31}
+#page .foot10{display:flex;align-items:center;gap:18px;height:99px;flex:none}
+#page .msg{flex:1;font-size:36px;line-height:1.31;font-weight:700;color:#365537}
+#page .warn{color:#9a381c}
+#page .btn10,#inside .btn10{display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:18px;padding:18px 32px;font-size:33px;font-weight:bold;background:#60412f;color:white;white-space:nowrap}
+#page .pale,#inside .pale{background:#fff9ef;color:#513421;box-shadow:inset 0 0 0 3px #b5997a}
+#page .chosen10,#inside .chosen10{background:#365a40;color:white;box-shadow:none}
+#page .opt10{display:flex;align-items:center;gap:26px;text-align:left;background:#f8f0e3;color:#432e21;border-radius:25px;font-size:44px;font-weight:700;padding:24px 35px;position:relative}
+#page .nr{border-radius:50%;background:#ebdac2;display:grid;place-items:center;width:64px;height:64px;flex:none;font-size:35px;color:#65442d;font-weight:800;font-variant-numeric:tabular-nums}
+#page .name10{width:100%;display:flex;gap:18px;align-items:center;font-size:39px;font-weight:800;padding:5px 12px 0;text-align:left}
+#page .badge10{margin-left:auto;font-size:30px;font-weight:bold;color:#265b39;white-space:nowrap}
+#page .incorrect .badge10{color:#9a341c}
+#page .correct{box-shadow:inset 0 0 0 8px #36714a}
+#page .incorrect{box-shadow:inset 0 0 0 8px #b54622}
+#page .grid4{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:26px;min-height:0;flex:1}
+#page .grid4 .opt10{font-size:40px;gap:18px;padding:24px 27px}
+#page .grid4 .opt10 .badge10{position:absolute;bottom:21px;right:32px}
+#page .list10{display:flex;flex-direction:column;justify-content:center;gap:22px;width:100%}
+#page .list10 .opt10{min-height:124px}
+#page .grainbox{position:relative;width:100%;aspect-ratio:1.068;overflow:hidden;border-radius:19px;container-type:size}
+#page .grainbox img{position:absolute;width:319%;height:auto;max-width:none;left:var(--x);top:var(--y)}
+#page .grwrap{display:grid;place-items:center;width:100%;min-height:0;flex:1;container-type:size}
+#page .grwrap .grainbox{width:min(100cqw,106.8cqh)}
+#page .bag10{border-radius:10px 10px 28px 28px;background:#c49868;padding:24px 34px;box-shadow:inset 0 9px #976639,inset 0 16px #dcb587;gap:12px}
+#page .bag10 .big{width:100%;background:#fff4db;padding:9px;border-radius:8px;font-size:42px}
+#page .part{display:flex;gap:30px;align-items:center;width:100%;padding:20px 28px;border-radius:24px;background:#f8f0e3;min-height:120px;text-align:left;font-size:41px;font-weight:700}
+#page .part.on10{background:#375a40;color:white}
+#page .part.on10 .badge10{color:white}
+#page .portrait10{position:relative;flex:none;aspect-ratio:1235/1850;height:100%;border-radius:28px;overflow:hidden}
+#page .pin10{position:absolute;display:flex;align-items:center;color:white;gap:12px;transform:translateY(-50%);font-weight:800}
+#page .pin10:active{transform:translateY(-50%)}
+#page .pin10:before{content:'';display:block;height:6px;width:100px;background:white;box-shadow:0 0 4px #48220e}
+#page .pin10 .nr{background:#573820;color:white;border:5px solid white;font-size:33px}
+#page .pin10.on10 .nr{background:#31613f}
+#page .reg10{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%}
+#page .reg10 button{flex:1}
+#page input{width:100%;height:38px;accent-color:#96401d;cursor:pointer}
+#page svg{max-height:100%;max-width:100%;overflow:visible;display:block}
+#page .art10{display:grid;place-items:center;width:100%;flex:1;min-height:0;container-type:size}
+#page .art10 svg{height:100cqh;width:100cqw}
+#page .placed{background:#f8f0e3;box-shadow:inset 0 0 0 6px #416a4c}
+#page .targ{background:#fff8eb;box-shadow:inset 0 0 0 6px #a7421f}
+#page .slot10{border-radius:18px;border:3px dashed #aa8161;font-weight:800;background:#f8f0e3;padding:17px;text-align:center;font-size:34px}
+#page .slot10.filled{border:3px solid #396443;color:#30583a}
+#page .small10{font-size:32px;color:#654532;font-weight:650}
+#page .sum10{display:flex;flex-direction:row;gap:23px}#page .sum10 .photo{flex:none;width:39%;height:100%}
+#page .sum10:nth-child(2),#page .sum10:nth-child(3){background:#e4e9d8}
+#page .sum10>div:last-child{flex:1}
+#page .sum10 .cap{font-size:34px;margin-top:12px}
+#page .mov10{transition:transform .5s}
+#inside .bank10{display:flex;gap:14px;margin:13px 0;align-items:center;flex-wrap:wrap}
+#inside .bank10 button{font-size:26px;padding:13px 24px}#inside .bank10 p{flex:1}
+#page button:hover:not(:disabled){filter:brightness(.97)}#page button.block{width:100%}
+#page .textcol>.small10{line-height:1.55}
+#page .arrow10{font-size:65px;color:#91502d;font-weight:bold}
+#page .slim{display:flex;height:140px;align-items:center;justify-content:center;gap:30px;font-size:39px;font-weight:bold}
+#page .slim img{width:190px;height:132px;border-radius:19px}
+#page .slim b{background:#fff8ee;border:3px dashed #9d7858;border-radius:18px;width:155px;text-align:center;padding:26px}
+#page .block .device{background:#fffaf1}
+#page .device img{object-fit:contain}
+#page .ans10{width:100%;display:flex;gap:16px;justify-content:center;align-items:center}
+#page .ans10>*{flex:1}
+#page .quizTitle{display:flex;align-items:center;height:160px;font-size:61px;font-weight:850}
+#page .quizTitle .ttl{font-size:59px}
+#page .mini10{display:flex;gap:14px;align-items:center;justify-content:center}
+#page .mini10 .btn10{font-size:29px;padding:14px 20px}
+#page .seq10{height:95px;flex:none;display:flex;gap:26px}
+#page .seq10>*{flex:1}
+#page .grainbox{aspect-ratio:824/778}
+#page .grwrap .grainbox{width:min(100cqw,105.91cqh)}
+#page .stamp10{width:95%;text-align:center;border-radius:14px;background:#e3ead7;color:#2f4f33;font-weight:800;font-size:34px;padding:9px}
+#page .ticket10{padding-top:34px}
+#page .ticket10:before{content:'';position:absolute;top:9px;left:6%;width:88%;height:9px;border-radius:5px;background:#c6a67e}
+#page .pick4{margin-inline:288px;gap:40px}
+#page .pick4 .photo{background:#fff9ee}
+#page .textcol>.lead{background:#e2e9d5;color:#35543a;padding:20px 33px;border-radius:20px}
+#page .textcol>.lead em{color:#893212}
+#page .textcol>.photo{background:transparent}
+
+
+
+#page .sum10 .photo .grainbox{width:min(100cqw,105.91cqh)}
+#page .sum10 .grwrap{height:100%}
+#page .pick4{margin-inline:365px}
+#page .pick4 .name10{font-size:36px}
+#page .pick4 .name10 .badge10{font-size:28px}
+#page .pick4 .photo img{object-fit:contain}
+#page .pick4 .photo{background:transparent}
+
+
+
+#page .btn10:disabled{opacity:.65}
+
+#page .device{border-radius:20px}
+#page .foot10 .btn10:last-child{width:230px}
+#page .msg{min-height:48px}
+#page .pick4{margin-inline:295px}
+#page .pick4 .photo{border-radius:16px}
+#page .row11{display:flex;gap:16px;align-items:center}
+#page>.row11{justify-content:space-between}
+#page .detail{font-size:34px;font-weight:650;line-height:1.48;color:#59412f}
+#page .headline{font-size:59px;font-weight:850;line-height:1.38;color:#893812}
+#page .textcol>.opt10{width:100%}
+#page .outline11{box-shadow:inset 0 0 0 7px #8e521e}
+#page .summary11>.block:nth-child(n+3){background:#e4e9d8}
+#page .sum10 .big,#page .sum10 .cap{text-align:left}
+#page .sum10>.photo{width:44%}
+#page .sum10>div+div{flex:1}
+#page .sum10{justify-content:flex-start}
+#page .btn10{text-decoration:none}
+#page .list10 .badge10{position:absolute;right:30px;bottom:4px;font-size:25px}
+#page .list10 .opt10{font-size:39px}
+#page .foot10 .btn10:last-child{width:auto;min-width:230px}
+#page .msg{font-size:34px}
+#page .summary11>.block:nth-child(-n+2){background:#f8f0e3}
+#page .block:disabled,#page .roles11 button:disabled{opacity:1}
+#page .list10 .badge10{bottom:auto;top:50%;transform:translateY(-50%);right:20px}
+#page .row11 .btn10{flex-shrink:0}
+#page .foot10 .btn10{width:232px}
+#page .foot10 .btn10:last-child{width:232px}
+#page .foot10 .pale:not(:last-child){width:232px}
+#page .opt10 .badge10{white-space:nowrap}
+#page .summary11 .big,#page .summary11 .cap{text-align:center}
+#page .grid4 .opt10 .badge10{font-size:29px}
+#page .row11 button[aria-pressed=true]{text-decoration:underline;text-underline-offset:8px}
+#page .hero12{position:absolute;inset:48px 115px 48px auto;width:660px;display:flex;gap:20px;flex-direction:column}
+#page .hero12 .photo{border-radius:36px;flex:1}
+#page .hero12 .photo img{object-position:50% 49%}
+#page .covertext{margin-left:4px;padding-left:46px;gap:45px}
+#page .covertext .ttl{font-size:94px}
+#page .say{font-size:42px;font-weight:650;line-height:1.54}
+#page .prompt12{font-size:64px;line-height:1.35;font-weight:850;color:#54301e}
+#page .copy12{font-size:44px;line-height:1.48;font-weight:700;color:#305137;background:#e2ead7;padding:24px 31px;border-radius:20px}
+#page .row11{gap:18px}
+#page>.row11{justify-content:space-between;min-height:82px}
+#page .choices12{margin-inline:115px}
+#page .choices12 .name10{font-size:37px}
+#page .choices12 .name10 .badge10{font-size:28px}
+#page .list10 .opt10{font-size:38px}
+#page .list10 .opt10>.badge10{font-size:26px}
+#page .msg{font-size:33px;line-height:1.38}
+#page .foot10 .btn10{font-size:32px;padding-inline:20px}
+#page .side12{font-size:39px;font-weight:750}
+#page .on12{box-shadow:inset 0 0 0 6px #a74b26}
+#page .on12 .side12{color:#873812}
+#page .ticket{width:100%;background:#fffaf0;color:#513522;border-radius:26px;overflow:hidden;border:2px solid #d8c5a9}
+#page .tickethead{display:flex;align-items:center;justify-content:space-between;background:#603e2d;color:#fff8ed;padding:23px 41px;font-weight:bold;font-size:38px}
+#page .serial{color:#f5cf80;font-size:38px;letter-spacing:.04em}
+#page .line12{width:100%;display:flex;gap:28px;padding:25px 38px;align-items:center;border-bottom:2px dashed #d9cbb5;text-align:left}
+#page .line12:last-child{border:0}
+#page .key12{flex:none;color:#75533a;font-size:34px;font-weight:700;width:145px}
+#page .value12{font-size:46px;font-weight:800}
+#page button.line12 .value12{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:9px}
+#page .shine12{background:#e0ead5;color:#2b5137}
+#page .receipt12>.ticket{flex:none;width:39%;align-self:center}
+#page .receipt12 .textcol{gap:32px}
+#page .receipt12>.orderpic{width:39%;order:-1}
+#page .receipt12 .list10 .opt10{font-size:37px;min-height:120px;padding:20px}
+#page .receipt12 .opt10 .nr{width:54px;height:54px}
+#page .matchpair .big{font-size:42px}
+#page .matchpair .cap{font-size:33px}
+#page .roles11{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+#page .roles11 .btn10{font-size:37px}
+#page .matchpair .block:disabled,#page .roles11 button:disabled{opacity:1}
+#page .product12{padding:25px 32px}
+#page .prodWrap{width:100%;flex:1;min-height:0;display:flex;align-items:stretch;gap:32px}
+#page .prodWrap>.photo{flex:0 0 39%}
+#page .details12{flex:1;align-self:center;text-align:left;min-width:0;display:flex;flex-direction:column;gap:12px}
+#page .itemno{font-size:32px;color:#75422b;font-weight:750}
+#page .brand{font-size:57px;font-weight:800}
+#page .basis{font-size:42px;font-weight:800;padding:10px 19px;border-radius:10px}
+#page .nutrient{display:flex;justify-content:space-between;border-top:2px solid #96795d;font-size:39px;padding:11px 18px;font-weight:650}
+#page .lens12{display:flex}
+#page .lens12 .photo{flex:1}
+#page .miniData{display:flex;justify-content:space-evenly;align-items:center;gap:30px;font-size:36px;padding:18px;border-radius:18px;color:#fef4df;background:#563828;font-weight:700}
+#page .quizTitle .ttl{font-size:54px}
+#page .grid4 .opt10{font-size:39px}
+#page .summary11 .big{font-size:46px}
+#page .summary11 .cap{font-size:32px}
+#page .summary11 .photo{width:39%}
+#inside .filmcard{display:inline-flex;vertical-align:top;flex-direction:column;gap:13px;padding:15px;width:33%;font-size:28px}
+#inside .filmcard img{width:100%;height:295px;object-fit:contain}
+#inside .filmcard a{font-size:22px}
+#page .pair>.end12{width:47%;height:75%;align-self:center}
+#page .end12+.textcol .prompt12{font-size:58px}
+#page .end12+.textcol .copy12{font-size:40px}
+
+
+
+
+
+#page .opt10 .badge10{white-space:nowrap}
+#page .matchpair .matchpic img{object-fit:contain}
+#page .hero12 .photo:last-child img{object-position:center 20%}
+#page em{color:#ad4118}
+#page .choices12 img[data-asset="M199"]{object-fit:contain}
+#inside .miniData{display:flex;justify-content:space-around;background:#573b29;color:#fff9ed;gap:15px;font-size:26px;padding:14px;border-radius:12px;margin:12px 0}
+
+#book #page{background:#f1e6d5;padding:52px 96px 45px;gap:27px;color:#3c251c}
+#book header{background:#fffbf3;padding-inline:52px;gap:24px}
+#book nav{gap:10px}
+#book nav button:not(#method),#book nav a{background:none;color:#593724}
+#book nav button:not(#method):hover,#book nav a:hover{background:#ecdfcd}
+#book nav #method{border-radius:10px}
+#page .lab10{font-size:32px;font-weight:700}
+#page .lab10:before{width:0;display:none}
+#page .hd{min-height:100px}
+#page .ttl{letter-spacing:-.055em;color:#42271d;font-size:63px}
+#page .btn10,#inside .btn10{border-radius:12px}
+#page .btn10.pale{box-shadow:inset 0 0 0 2px #b29a81;background:transparent}
+#page .block,#page .opt10{border-radius:18px}
+#page .photo,#page .pair>.photo{border-radius:15px}
+#page .copy12{background:transparent;padding:0;color:#37513c;font-size:45px}
+#page .nr{background:transparent;border-right:2px solid #bdac93;border-radius:0;width:57px;height:47px;padding-right:14px}
+#page .foot10{height:90px}
+#page .foot10 .btn10{height:75px;font-size:31px}
+#page .msg{font-size:34px}
+#page .foot10 .pale:disabled{opacity:.52}
+
+#page .covertext{margin:0;padding-left:60px;gap:40px}
+#page .covertext:before{border-width:7px;width:69px}
+#page .covertext .lab10{color:#f0d9b4;font-size:34px}
+#page .covertext .ttl{font-size:106px;color:#fff7e9}
+#page .covertext em{color:#f4c965}
+#page .say{font-size:43px;color:#f8ebda;line-height:1.62}
+#page .hero12{inset:0 0 0 auto;gap:6px;width:43%}
+#page .hero12 .photo{border-radius:0}
+#page .hero12 .photo:last-child img{object-position:50% 20%}
+#page .choices12{margin-inline:30px;gap:45px}
+#page .choices12 .block{padding:15px;gap:10px}
+#page .choices12 .photo{border-radius:10px}
+#page .choices12 .name10{padding:14px 22px 17px;font-size:40px}
+#page .choices12 img[data-asset=M199]{object-fit:cover;object-position:50% 75%}
+#page .choices12 .photo:has(img[data-asset=grinders19]){background:#f8f0e3}
+
+
+
+#page .stages{display:flex;align-items:center;gap:34px;position:relative;flex:none}
+#page .stages button{position:relative;font-size:34px;font-weight:650;color:#6a5a48;padding:15px 10px}
+#page .stages .onStep{font-weight:850;color:#2d513c}
+#page .underline{height:6px;background:#385d43;position:absolute;bottom:0;left:0;width:100%;transform-origin:left;border-radius:3px}
+#page .orderStage{position:absolute;inset:0;display:flex;flex-direction:row-reverse;align-items:stretch}
+#page .orderStage>.photo{flex:0 0 43%;border-radius:0}
+#page .orderBody{flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:42px;padding:52px 98px}
+#page .orderBody>.prompt12{font-size:60px;letter-spacing:-.06em}
+
+
+
+#page .ticket{border:0;border-radius:13px;background:#fffbf3;flex:none}
+#page .tickethead{background:#543629;padding:30px 42px;font-size:40px}
+#page .serial{color:#f2d49b}
+#page .line12{position:relative;isolation:isolate;border:0;padding:33px 42px;gap:27px}
+#page .line12+.line12{border-top:2px solid #e3d9c7}
+#page .line12 .key12{width:152px;font-size:37px}
+#page .line12 .value12{font-size:48px}
+#page .ticket .shine12{background:transparent}
+#page .paperMark{position:absolute;inset:0;background:#dce9d6;z-index:-1}
+#page button.line12 .value12{text-decoration:none}
+#page button.line12:hover{background:#f3ecdd}
+#page .receipt12 .ticket{width:41%}
+#page .ticket .contrast12{font-size:32px;min-height:114px;display:flex;align-items:center;padding:0 30px;color:#533929}
+#page .ticket .contrast12:empty{display:none}
+
+
+
+#page .receipt12 .prompt12{font-size:57px}
+#page .receipt12 .list10 .opt10{font-size:36px}
+#page .receipt12 .list10 .badge10{font-size:25px}
+#page .receipt12 .copy12{font-size:40px}
+#page .parallel{gap:46px}
+#page .lane{display:flex;flex-direction:column;gap:18px;min-height:0;position:relative}
+#page .laneLabel{font-size:38px;font-weight:700;color:#685746}
+#page .activePath .laneLabel{color:#315439}
+#page .lane:not(.activePath) .photo{opacity:.72}
+#page .lane .photo{border-radius:12px}
+#page .pourFocus img{object-position:50% 64%}
+#page .flowchart{display:flex;justify-content:center;align-items:center;min-height:0;flex:1;background:#e1e8da;border-radius:14px}
+#page .flowchart svg{width:100%;height:100%;overflow:hidden}
+#page .explainStrip{font-size:42px;font-weight:650;line-height:1.4;color:#fff9ed;background:#503225;padding:24px 38px;border-radius:11px;text-align:center}
+#page .texture{display:flex;align-items:center;gap:73px;flex:1;min-height:0}
+#page .textureText{width:46%;display:flex;flex-direction:column;gap:29px;align-items:flex-start}
+#page .texture .photo{height:78%;order:-1}
+#page .textureText .prompt12{font-size:78px}
+#page .foamDetail{position:absolute;bottom:50px;right:60px;width:286px;text-align:center}
+#page .foamDetail span{display:inline-block;background:#3b523e;color:#fff9ed;font-size:31px;border-radius:7px;padding:7px 22px;margin-top:13px}
+#page .foamDetail svg{width:100%}
+#page .matchpair .block{gap:6px;padding:17px}
+#page .matchpair .matchpic img{object-fit:cover;object-position:50% 40%}
+#page .matchpair .matchpic{max-width:475px;border-radius:10px}
+#page .matchpair .cap{font-size:33px;font-weight:700;color:#30563d}
+#page .matchpair .big{font-size:39px}
+#page .matchpair{margin-inline:115px}
+#page .roles11{margin-inline:115px}
+#page .roles11 .btn10{font-size:35px}
+#page .roles11 button:disabled{box-shadow:none;color:#49634a;background:#e4e9d8}
+#page .packages{margin-inline:178px;gap:52px}
+#page .packages .block{padding:15px 27px;gap:15px}
+#page .packages .photo{background:transparent}
+#page .packages .name10{padding-block:8px}
+#page .matrix{width:87%;margin:auto;display:flex;flex-direction:column;align-self:center;font-variant-numeric:tabular-nums;position:relative}
+#page .matrixTop,#page .dataLine,#page .matrixAnswers{display:grid;grid-template-columns:30% 35% 35%;text-align:center;align-items:center}
+#page .matrixTop{font-size:43px;font-weight:780;height:186px}
+#page .columnHead{display:flex;align-items:center;justify-content:center;gap:28px}
+#page .columnHead>.photo{height:156px;width:72px;flex:none;border-radius:0}
+#page .matrixData{position:relative;isolation:isolate;background:#fff9ef;border-radius:12px}
+#page .dataLine{height:86px;border-top:2px solid #ded4c2;font-size:43px;font-weight:700}
+#page .dataLine>div:nth-child(1){font-size:38px}
+#page .tableFocus{position:absolute;height:86px;width:100%;top:-136px;z-index:-1;border-radius:9px;background:#d8e5d2}
+#page .tableFocus.onFat{top:86px}
+#page .matrixAnswers{margin-top:25px}
+#page .matrixAnswers .colPick{justify-self:center;width:91%;height:96px;background:#f8f0e3;border-radius:13px;padding:15px 20px}
+#page .colPick .name10{font-size:36px;padding:0}
+#page .summary11 .sum10{border-radius:14px;padding:20px}
+#page .summary11 .sum10 .photo{border-radius:9px}
+#page .summary11 .big{font-size:46px}
+#page .grid4>.opt10{font-size:41px;padding:40px;gap:25px}
+#page .quizTitle .ttl{font-size:57px}
+#page .textcol .btn10{flex:0 0 auto}
+#page .end12+.textcol .copy12{font-size:40px}
+#page .end12+.textcol .prompt12{font-size:63px}
+
+
+
+
+
+
+
+
+
+#page .matrixTop{position:relative;z-index:1}
+#page .matrixData{z-index:0}
+#page .matrixTop>div:first-child{font-size:42px}
+#page .tableFocus:not(.onFat){width:30%}
+#page .matrixTop .columnHead .photo{overflow:visible}
+#page .matchpair .matchpic img{object-fit:contain}
+#page .matchpair .matchpic{max-width:100%}
+#page .matrixTop .columnHead img{object-position:center}
+#page .ticket{isolation:isolate}
+#page .line12{isolation:auto}
+#page .line12 .key12,#page .line12 .value12{position:relative;z-index:1}
+#page .paperMark{z-index:0}
+#page .matrixTop .columnHead img{z-index:3}
+#page .hero12 .photo:first-child img{object-position:50% 35%}
+#page .hero12 .photo:last-child img{object-position:50% 11%}
+#page .choices12 img[data-asset=M199]{object-position:50% 69%}
+#page .packages .photo{border-radius:4px}
+#page .matchpair .block{gap:8px}
+#page .matchpair .photo{flex:1}
+#page .flowchart .stream{stroke-dasharray:1 1}
+
+#page .matrixTop b{color:#2e5536}
+
+#page .columnHead img{z-index:2}
+#page .hero12{width:44%}
+#page .hero12 .photo img{object-position:center!important}
+#page .covertext .ttl{font-size:92px}
+#page .covertext .say{font-size:39px}
+#page .pair>.photo.tall{width:37%;background:transparent}
+#page .pair>.photo.balance{width:43%;height:85%;align-self:center}
+#page .pair>.photo.wide{height:75%;align-self:center}
+#page .pair>.photo.wide img{object-position:center}
+#page .list10 .opt10{font-size:39px;padding:20px 136px 20px 28px;gap:23px;min-height:130px}
+#page .list10 .opt10 .badge10{right:17px;font-size:26px}
+#page .pair{gap:60px}
+#page .textcol{gap:28px}
+#page .pair .prompt12{font-size:56px}
+#page .pair .lead{font-size:44px}
+#page .quote13{font-size:54px;font-weight:780;line-height:1.48;letter-spacing:-.052em}
+#page .prompt13{font-size:44px;font-weight:720;line-height:1.46}
+#page .foot10 .msg{font-size:33px}
+#page .pair.ticketRow>.ticket{width:44%;align-self:center}
+#page .paper13{background:#dfead5}
+#page .tickethead{padding:25px 38px}
+#page .line12{padding:27px 38px}
+#page .line12 .key12{width:132px}
+#page .line12 .value12{font-size:44px}
+#page .orderStage .photo img{object-position:center}
+#page .orderStage .ticket{width:100%}
+#page .orderBody .line12{padding:26px 36px}
+#page .orderBody .prompt12{font-size:54px}
+#page .orderStage .line12 .badge10{margin-left:auto}
+#page .orderBody .assist{display:flex;align-items:center;gap:13px;min-height:68px}
+#page .assist .btn10{padding:13px 24px;font-size:30px}
+#page .orderBody .msg{font-size:31px;line-height:1.35}
+#page .orderBody .foot10{width:100%;height:94px}
+#page .orderBody .foot10 .btn10{font-size:29px;padding:12px 14px;width:160px;min-width:170px}
+#page .orderStage .orderBody{gap:24px}
+#page .orderBody .prompt12{line-height:1.42}
+#page .table13{display:grid;grid-template-columns:1fr 1fr;align-content:center;gap:48px;flex:1}
+#page .paper13 .value12{color:#204c31}
+#page .under13 .value12:after{content:'';position:absolute;bottom:-6px;left:0;right:0;height:6px;background:#af5025}
+#page .tray13{display:flex;flex-direction:column;gap:12px;flex:0 0 43%;align-self:center;align-items:center;position:relative;transform:translateY(0)}
+#page .tray13 .photo{flex:none;width:94%;height:365px}
+#page .tray13 .photo img{object-position:50% 51%}
+#page .tray13 .plate13{border-bottom:17px solid #6a4530;padding:12px 15px 26px;text-align:center;border-radius:12px;width:100%;font-size:37px;font-weight:760}
+#page .tray13.held{transform:translateY(75px)}
+#page .tray13.sent{transform:translateY(-76px)}
+#page .tray13 .traytag{font-size:33px;font-weight:740;color:#365737;min-height:50px}
+#page .choiceSide{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:26px}
+#page .choiceSide .ticket{width:100%}
+#page .work13{display:flex;gap:64px;flex:1;min-height:0}
+#page .work13 .textcol{width:600px}
+#page .bench{flex:1;align-self:center;position:relative;aspect-ratio:1.30;overflow:hidden;border-radius:18px;background:#39261a}
+#page .bench img{position:absolute;inset:0;width:100%;height:auto;object-fit:initial;transform-origin:0 0}
+#page .bench button{position:absolute;top:21%;width:23%;height:60%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+#page .bench button span{font-size:32px;font-weight:730;line-height:1.32;padding:11px 21px;background:#422b1e;color:#fffaf0;border-radius:9px}
+#page .bench .seen span{background:#2e583e}
+#page .bench button:hover{outline:4px solid #fff;outline-offset:2px;border-radius:20px}
+#page .bench button:nth-child(2){left:28%;width:29%}
+#page .bench button:nth-child(3){left:68%}
+#page .inspect13{position:relative;flex:1;width:100%;display:flex;gap:30px}
+#page .inspect13>.unit{width:50%;display:flex;flex-direction:column;align-items:center;gap:15px;min-height:0}
+#page .unit .photo{width:100%;background:#fcf6ed}
+#page .unit .big{font-size:44px}
+#page .unit .cap{width:100%;background:#e1e9d6;padding:16px;font-size:36px;border-radius:11px}
+#page .process13{display:grid;grid-template-columns:1fr 1fr 1fr;gap:107px;min-height:0;flex:1;position:relative;align-items:center}
+#page .process13 .node{position:relative;display:flex;flex-direction:column;gap:19px;align-items:center;height:500px}
+#page .process13 .node .photo{border-radius:17px}
+#page .node .big{font-size:43px}
+#page .edge{position:absolute;height:8px;width:83px;top:40%;left:calc(100% + 12px);background:repeating-linear-gradient(90deg,#955029 0 12px,transparent 12px 20px);transform-origin:left}
+#page .edge:after{content:'';position:absolute;right:3px;top:-9px;width:19px;height:19px;transform:rotate(45deg);border:solid #955029;border-width:7px 7px 0 0}
+#page .node .pause13{position:absolute;top:34%;left:calc(100% + 8px);font-size:32px;font-weight:800;background:#36563c;color:white;padding:12px;border-radius:9px}
+#page .band13{display:flex;justify-content:center;align-items:center;min-height:113px;width:100%;font-size:43px;font-weight:690;color:#fff7ee;background:#533426;border-radius:14px}
+#page .film13{display:flex;justify-content:center;gap:38px;flex:1;min-height:0}
+#page .clip13{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:19px;background:#fffbf1;padding:25px;border-radius:16px}
+#page .clip13 .big{font-size:46px}
+#page .clip13 .photo{width:100%}
+#page .clip13 .cap{font-variant-numeric:tabular-nums}
+#page .clip13 .btn10{width:100%}
+#page .film13 .clip13 .photo img{object-position:center 47%}
+#page .summary11 .sum10 .cap{font-size:35px}
+
+#page .ticket .line12:disabled{opacity:1}
+#page .tickRow{display:flex;gap:16px;align-items:center}
+#page .big .correct{box-shadow:none}
+#page .questionTxt{font-size:39px;font-weight:700}
+#page .guide13{font-size:31px;line-height:1.45;color:#724a32}
+#page .grid4 .opt10{padding:20px 26px 40px}
+#page .list10 .opt10>div:not(.nr):not(.badge10){flex:1}
+#page .zoom13{overflow:hidden}
+#page .zoom13 img{object-position:center}
+#page .quiet13{font-size:34px;font-weight:700;color:#462e22}
+#page .desk13{display:flex;flex:1;gap:56px;align-items:center;min-height:0}
+#page .desk13 .ticket{width:44%}
+#page .desk13 .textcol{flex:1}
+#page .seat{display:flex;gap:20px}
+#page .seat .btn10{flex:auto}
+#page .counter13{flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:28px}
+#page .counter13 .ticket{width:100%}
+#page .opt10{line-height:1.34}
+#page .sum10 .photo{border-radius:13px}
+#page .orderStage .foot10 .btn10{min-width:155px}
+#page .stages{flex-wrap:nowrap}
+#page .stages button{white-space:nowrap}
+#page .list10 .opt10>.nr{font-size:32px}
+#page .block .big{font-size:43px}
+#page .pair .list10 .opt10{font-size:37px}
+#page .matchpair .photo{background:#eee7d9}
+#page .seenText{color:#395438;font-size:33px;font-weight:650}
+#page .covertext .ttl{font-size:84px}
+#page .covertext .say{font-size:35px;max-width:874px}
+#page .hero12{width:43%}
+#page .tray13 .photo{background:#f9f3e6;border-radius:24px;width:100%}
+#page .tray13 .plate13{font-size:34px}
+#page .seat .opt10{min-width:330px;justify-content:flex-start;padding-right:144px;font-size:39px}
+#page .seat .opt10 .badge10{position:absolute;right:24px;font-size:25px}
+#page .seat{width:100%}
+#page .seat .nr{flex:none}
+#page .seat .opt10{flex:1}
+#page .node.firstGap{justify-content:center}
+
+
+#page .unit .photo img[data-asset=grinders19]{object-position:50% 39%}
+#page .summary11 .sum10 .big{font-size:40px}
+#page .sum10>.photo{height:100%}
+#page .summary11 .sum10 .cap{font-size:32px}
+#page .seat .opt10{min-height:100px}
+#page .counter13 .seat .opt10{min-width:240px}
+#page .counter13 .line12{padding-block:21px}
+#page .orderStage .ticket .line12 .badge10{font-size:26px}
+#page .counter13 .btn10{height:85px;font-size:36px}
+#page .counter13 .btn10:disabled{opacity:1}
+#page .tray13 .photo{width:84%;height:398px}
+#page .tray13 .plate13{font-size:34px;padding-inline:0}
+
+
+
+#page .photo img[data-asset=H21]{object-position:center}
+#page .unit .cap{font-size:35px}
+
+#page .orderBody .ticket .value12{min-height:62px}
+
+
+
+
+#page .matchpair,#page .roles11{margin-inline:112px}
+#page .work13 .bench{aspect-ratio:1.36}
+#page .bench .wandSpot{position:absolute;left:69.5%;top:58%;height:31%;width:13%;border-radius:58% 42%;border:5px solid #fffdf4;outline:4px solid #793219;transform:rotate(10deg);pointer-events:none}
+#page .clip13 .photo img[data-asset=am]{object-position:center 51%;object-fit:contain}
+#page .clip13 .photo img[data-asset=U68]{object-fit:contain}
+#page .clip13 .photo{background:#f3ebdf}
+#page .film13{margin-inline:85px}
+#page .covertext{width:910px}
+#page .bench .wandSpot{left:73.7%;top:56%;width:6.4%;height:28%;border-radius:47%;transform:rotate(13deg);border-width:4px;outline-width:3px}
+#book #page.frontD{background:#40291f;color:#fff7e9}
+#page .covertext{width:985px;gap:28px}
+#page .covertext .ttl{font-size:105px;line-height:1.18}
+#page .goalD{font-size:37px;line-height:1.56;color:#f1deca}
+#page .hero12 .photo:last-child img{object-position:50% 52%}
+#page .hd .ttl{font-size:57px}
+#page .hd .lab10{white-space:nowrap}
+#page .panelD,#inside .panelD{display:flex;flex-direction:column;gap:25px;flex:1;min-height:0;min-width:0;justify-content:center}
+#page .largeD,.bagD .largeD{font-size:53px;line-height:1.32;font-weight:800}
+#page .bodyD,#page .summaryD{font-size:39px;line-height:1.5;font-weight:600;color:#38553c}
+#page .block{background:#f8f0e3;padding:17px;gap:16px}
+#page .block .legendD{font-size:41px;font-weight:750;padding:0 0 5px}
+#page .task:disabled,#page .opt10:disabled,#inside .revD button:disabled{opacity:1;cursor:default}
+#page .task:hover:not(:disabled){outline:4px solid #895834;outline-offset:1px}
+#page .picksD{display:grid;gap:17px;width:100%}
+#page .picksD .opt10{font-size:39px;min-height:112px}
+#page .refD,#inside .refD{display:flex;min-height:0;min-width:0;align-items:stretch;justify-content:center;flex-direction:column}
+#page .examD,#inside .revD{display:grid;grid-template-columns:43% 1fr;gap:49px;flex:1;min-height:0}
+#page .examD .answersD{display:grid;grid-template-rows:repeat(4,1fr);gap:16px}
+#page .examD .opt10{font-size:38px;padding:12px 22px;gap:17px;background:#f8f0e3}
+#page .examD .nr{font-size:33px;width:50px}
+#page .examD .badge10,#page .picksD .badge10{font-size:26px;min-width:91px;text-align:right}
+#page .examD .opt10>div:nth-child(2){width:calc(100% - 198px)}
+#page .examD .opt10.correct,#page .picksD .correct{background:#e4e9d8}
+#page .qTitle{min-height:107px;display:flex;align-items:center}
+#page .qTitle .ttl{font-size:54px}
+#page .foot10 .msg{font-size:33px}
+#page .statsD{font-size:30px;font-weight:700;color:#3b5a42}
+#page .stopsD{position:absolute;top:7px;right:97px;display:flex;gap:9px}
+#page .stopsD button{background:#f8f0e3;border-radius:6px;font-size:22px;color:#492f24;width:51px;height:39px;font-weight:750;padding:0}
+#page .stopsD .here{background:#42271d;color:white}
+#page .stopsD .was{box-shadow:inset 0 -5px #527653}
+#page .warnD{position:absolute;left:95px;bottom:4px;background:#f8f0e3;color:#882e1c;font-size:24px}
+#page .unitD{display:grid;grid-template-columns:44% 1fr;gap:27px;padding:20px 30px 20px 20px;background:#f8f0e3;border-radius:18px}
+#page .unitD:nth-child(n+3){background:#e4e9d8}
+#page .unitD .panelD{gap:14px}
+#page .unitD .largeD{font-size:48px}
+#page .summaryD{font-size:35px;color:#513524}
+#page .paperD,#inside .paperD,.bagD,.chartD{background:#fff9ef;display:flex;flex-direction:column;justify-content:center;gap:28px;border-radius:16px;padding:54px 55px;min-width:0}
+.bagD{background:#4b3024;color:#fff7e6;font-weight:700;text-align:center}
+.bagD .dimD{color:#efcba5}
+.dimD,#inside .lab10{font-size:30px;font-weight:650;color:#815339}
+.tRow{display:grid;grid-template-columns:24% 1fr;gap:15px;font-weight:750;font-size:41px;align-items:center}
+.chartD table{border-spacing:0;font-size:41px;text-align:center}
+.chartD td,.chartD th{padding:24px 2px}
+.chartD th{background:#e4e9d8;color:#36513c;font-size:34px}
+.chartD td{border-bottom:2px solid #e2d4bf;font-weight:700}
+#inside .revD{height:398px;gap:33px;margin:19px 0 37px}
+#inside .revD .panelD{gap:13px}
+#inside .revD .btn10{font-size:27px;padding:12px 20px;min-height:74px;white-space:normal;justify-content:start;text-align:left}
+#inside .photo{position:relative;overflow:hidden;min-height:0;flex:1}
+#inside .photo img{position:absolute;width:100%;height:100%;object-fit:contain}
+#inside .paperD,#inside .chartD,#inside .bagD{padding:18px;gap:14px;background:#efe3cf;color:#452c21}
+#inside .tRow,#inside .largeD,#inside .chartD table{font-size:30px}
+#inside .dimD,#inside .chartD th{font-size:25px;color:#63402e}
+#inside .chartD td{padding:12px}
+#inside .revD .chosen10{background:#4c3529;color:white}
+#page .stripD{display:flex;gap:19px;align-items:center;flex-wrap:wrap}
+#page .stripD .btn10{font-size:33px}
+#page .bodyD:empty{display:none}
+#page .tagWord{display:grid;grid-template-columns:1fr 1fr;align-items:center;text-align:left;gap:18px;font-size:57px;font-weight:750;min-height:108px}
+#page .tagWord button{background:transparent;text-align:left;padding:10px 24px;color:inherit;border-radius:10px}
+#page .tagWord span{font-size:38px;color:#f2d4ae}
+#page .tagWord .lit{background:#f4e4ca;color:#4a2b1c}
+#page .tagCard{padding:38px 58px}
+#page .orderD{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;flex:1;min-height:0}
+#page .orderD .shelfD{position:relative;min-height:0;display:grid;grid-template-rows:1fr 1fr;gap:22px}
+#page .orderD .binD{border-radius:16px;border:3px dashed #b59b7c;grid-row:2}
+#page .orderD .block{width:100%;position:absolute;left:0;top:0;height:calc(50% - 11px);padding:10px;gap:6px}
+#page .orderD .block.down{top:calc(50% + 11px)}
+#page .orderD .statusD{font-size:31px;font-weight:700}
+#page .machineD{position:relative;width:100%;height:100%;overflow:hidden;display:grid;place-items:center}
+#page .machineD .frameD{position:relative;flex:none;max-height:100%;max-width:100%}
+#page .machineD .frameD img{position:absolute;inset:0}
+#page .circleD{position:absolute;width:12%;height:10%;border:6px solid white;outline:4px solid #9f451f;border-radius:50%}
+#page .machineD .zoomD{transform:scale(2.25)}
+#page .flowD{width:100%;height:100%;min-height:0;flex:1}
+#page .unitD .photo{height:100%}
+#page .cols>.photo{height:100%}
+#page .cols>.panelD{margin-inline:12px}
+#page .cols .block .name10{font-size:36px}
+#page .opt10 .badge10{flex:none}
+#page .examD .refD>.photo{background:#eadcc9}
+#page .examD .refD>.contain{background:transparent}
+#page .foot10 .btn10{padding:12px 16px}
+#page .selectD{font:inherit;background:#f8f0e3;color:#42271d;padding:18px;border-radius:12px}
+#page .tagWord button:disabled{opacity:1;cursor:default}#page .orderD .block{background:#f8f0e3}#page .hero12 .photo:last-child img{object-fit:cover;object-position:center 55%}
+#page .machineD{container-type:size;flex:1;border-radius:13px}
+#page .frameD{width:100%;height:auto}
+#page .liquidD{transform-box:fill-box;transform-origin:center bottom}
+#page[data-stop="L15-28-2"] .panelD button{white-space:normal;text-align:left;justify-content:start;min-height:148px;font-size:37px;line-height:1.45}
+#page[data-stop="L15-02-1"] .cols,#page[data-stop="L15-02-2"] .cols{margin-inline:305px}
+#page[data-stop="L15-28-1"] .panelD .btn10{align-self:flex-start}
+#page .compareD{color:#4f392b;font-size:31px;margin-top:18px;font-weight:680}
+#page .panelD>.bodyD,#page .unitD .largeD{color:#883b1e}
+#page .unitD .largeD{color:#42271d}
+#page .block>.name10{min-height:59px}
+#page .machineD .circleD{border-width:3px;outline-width:2px}
+#page .cols .block .badge10{font-size:28px}
+#page .machineD .frameD{border-radius:10px}
+#page .tagCard .tagWord{height:114px}
+#page .tagCard .tagWord button{opacity:1}
+#page .answersD .opt10{height:100%}
+#page .examD .answersD{grid-template-rows:repeat(4,minmax(0,1fr))}
+#page .examD .opt10>div:nth-child(2){flex:none}
+#page .hero12 .photo:last-child img[data-asset=cup]{object-fit:cover;object-position:center 52%}
+#page[data-stop^="L15-02"] .block img:is([data-asset=r14],[data-asset=a7]){object-fit:cover}
+#page[data-stop^="L15-03"] .cols{margin-inline:32px}
+#page[data-stop^="L15-03"] .block .name10{gap:12px}
+#page[data-stop^="L15-03"] .block .badge10{font-size:26px}
+#page .refD>.compareD{margin-top:12px;line-height:1.2}
+#page .phrase16{display:flex;align-items:center;gap:13px;font-size:49px;font-weight:800}
+#page .word16{font:inherit;line-height:1.4;background:none;color:#43291d;padding:0;border-radius:0;border-bottom:5px solid transparent;white-space:nowrap}
+#page .word16:is(:hover,[aria-pressed=true]){border-color:#926d50}
+.spot16{position:relative;cursor:crosshair}
+.pin16{position:absolute;pointer-events:none;width:54px;height:54px;border:5px solid white;outline:4px solid #543629;border-radius:50%;transform:translate(-50%,-50%)}
+.chartD .fixed16{font-size:27px;line-height:1.45}
+#inside .chartD .fixed16{font-size:22px}
+.double16{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-height:0;height:75%;text-align:center}
+#page .double16 .photo img{object-fit:cover}
+#page .line16{font-size:38px;font-weight:700;line-height:1.42}
+#inside .line16{font-size:28px;font-weight:700}
+#page .refD>.dimD{margin:24px 0 9px}
+#page .chosen16{outline:5px solid #72543b;outline-offset:2px}
+#page .order16{display:grid;grid-template-columns:40% 1fr;gap:68px;flex:1;min-height:0}
+#page .side16{display:flex;align-items:center}
+#page .side16 .value12{font-size:41px}
+#page .order16 .panelD{text-align:center}
+#page .quote16{font-size:58px;line-height:1.65;font-weight:750}
+#page .fold16{clip-path:inset(0 0 78% 0 round 12px);transform:translateY(38%)}
+#page .cup16 .largeD{font-size:44px}
+#page .cup16 .small16{font-size:33px;font-weight:700}
+#page .cup16 .photo{max-height:400px}
+#page .serve16{display:flex;flex-direction:column;text-align:center;gap:24px;height:80%;width:78%;padding:23px;background:#f6ecdf;border-bottom:16px solid #79533b;border-radius:28px}
+#page .sent16{margin-left:175px;background:#e4e9d8}
+#page .pick16{background:#fffaf0;color:#4a3025;padding:22px;font-size:34px;border-radius:15px}
+#page button.unitD{color:#45291f;text-align:left}
+#page .closing16{font-size:32px;font-weight:700;color:#684638}
+#page .final16{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:59px;gap:36px;background:#f8f0e3;border-radius:22px}
+#page .final16:nth-child(2){background:#e4e9d8}
+#page .final16 .largeD{min-height:172px;line-height:1.55}
+#page[data-stop^="L16-32"] .panelD .btn10{font-size:35px;white-space:normal;text-align:left;line-height:1.4;justify-content:flex-start;min-height:121px}
+#page .frontD .covertext{width:930px}
+#page .refD .bagD .largeD{font-size:42px}
+#page .paperD>.line16{font-size:36px}
+#page[data-stop^="L16-30"] .picksD .opt10{font-size:36px}
+#page .hd .ttl{font-size:52px}
+#page[data-stop="L16-02-2"] .cols{margin-inline:405px}
+#page[data-stop="L16-02-3"] .cols{margin-inline:146px}
+#page .recall16{display:flex;align-items:center;gap:14px;height:62px;align-self:stretch;color:#43291d;font-size:33px;font-weight:700;text-align:left}
+#page .recall16 .badge10{margin-left:auto;font-size:24px;white-space:nowrap}
+#page .block>.recall16 .nr{width:31px;font-size:30px}
+#page .response16>.line16:last-child{min-height:106px}
+#page .response16 .bodyD{font-size:37px}
+#page .response16 .opt10{min-height:150px}
+#page .double16 .photo:has([data-asset=E36]) img,#page .double16 .photo:has([data-asset=R]) img{object-fit:contain}
+#page[data-stop="L16-02-2"] .cols{margin-inline:451px}
+#page[data-stop="L16-02-3"] .cols{margin-inline:218px}
+#page .recall16{font-size:30px;gap:10px}
+#page .recall16 .badge10{min-width:0;font-size:22px}
+#page .cup16 .photo img{object-fit:contain}
+#page .cup16 .photo{background:transparent}
+#page .response16 .picksD .opt10{height:154px}
+.origin16>div{display:grid;grid-template-columns:minmax(0,1fr) 52px minmax(0,1fr);align-items:center;justify-items:center;white-space:nowrap}
+.origin16>div>span{display:block;text-align:center}
+</style></head><body><div id="book">
+<header><b><span id="course"></span></b><button id="ready" aria-live="polite" title="자료 준비 중"></button><nav><button id="method" aria-pressed="true">순차 진행</button><button id="resume" hidden>원위치</button><button id="atlas">전체 지도</button><a href="./index.html" id="home">전체 차시</a><button id="toc">목차</button><button id="full">전체화면</button><button id="motion" aria-pressed="true">전환 효과 켬</button></nav>
+<div class="move"><button id="prev" aria-label="이전 화면">← 이전</button><output id="num"></output><button id="next" aria-label="다음 화면">다음 →</button></div><div class="track"><div id="bar"></div></div></header>
+<main id="page" tabindex="-1"></main></div><dialog id="popup" aria-labelledby="dtitle"><div class="dh"><h2 id="dtitle"></h2><button id="close">닫기 ×</button></div><div id="inside"></div></dialog>
+<script>
+"use strict";
+const data={"title":"커피 수업 · 16차시","lesson":16,"pages":[{"id":"L16-01","lesson":16,"version":1,"subject":"전공과 커피교육","period":"00:00–00:45","type":"lesson","title":"첫 출근, 한 잔을 맡다","cues":["문제 순서가 섞여 있어도 어떤 말부터 살펴보면 좋을까?"],"expected":"무엇을 묻는지 살펴봐요.","origin":"15","role":"scene","notes":["문제 순서가 섞여 있어도 어떤 말부터 살펴보면 좋을까?　00:00–00:45　화면 01 · 1/1"],"steps":1,"coach":["기대 반응　무엇을 묻는지 살펴봐요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　두 사진에서 커피가 달라진 점을 봐요.","다시 묻기　한 잔의 커피가 오기까지 내가 가장 잘 설명할 수 있는 장면은 어디일까?","15차시 연결　열매부터 한 잔까지 세 영역의 단서를 찾고 더 연습할 일 하나를 고릅니다. 14·15·16차시 15+15+20은 나눠 푸는 자체 연습입니다. 공식 출제 비율이나 합격 예측이 아닙니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["ICO · 수확 이후 가공과 선별","https://ico.org/documents/cy2024-25/coffee-development-report-2022-23.pdf#page=55"],["15차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson15.html"]]},{"id":"L16-02","lesson":16,"version":1,"subject":"전공과 커피교육","period":"00:45–03:00","type":"lesson","title":"사진으로 떠올리기","cues":["볶은 원두는 어느 쪽인가요?","가루가 나오는 장비는 무엇인가요?","내가 자신 있게 설명할 수 있는 장면은 어디인가요?"],"expected":"갈색 원두와 그라인더를 짚고 한 장면을 골라요.","origin":"14·15","role":"scene","notes":["00:45–03:00　화면 02 · 1/3　“볶은 원두는 어느 쪽인가요?”","00:45–03:00　화면 02 · 2/3　“가루가 나오는 장비는 무엇인가요?”","00:45–03:00　화면 02 · 3/3　“내가 자신 있게 설명할 수 있는 장면은 어디인가요?”"],"steps":3,"coach":["기대 반응　갈색 원두와 그라인더를 짚고 한 장면을 골라요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　갈색이 된 콩과 원두 통 아래를 짚어요.","다시 묻기　가루와 액체 중 무엇이 나오나요?","14·15차시 연결　14차시의 볶기와 15차시의 기구를 다른 사진에서 찾습니다. 장비는 위에서 아래로 짚습니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["NCA · 로스팅과 수분 변화","https://www.aboutcoffee.org/beans/roasts/"],["La Marzocco · GS3 사용 및 관리 예시","https://au.lamarzocco.com/wp-content/uploads/2023/09/MAN.2.1.02_GS3_EN_V2.0_ONLINE.pdf#page=19"],["14차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson14.html"],["15차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson15.html"]]},{"id":"L16-03","lesson":16,"version":1,"subject":"전공과 커피교육","period":"03:00–05:00","type":"lesson","title":"첫 주문표","cues":["손님은 무엇을 부탁했나요?","어느 잔을 준비할까요?","주문표를 접어 둘까요?"],"expected":"주문을 듣고 한 잔을 가리켜요.","origin":"3·13","role":"scene","notes":["03:00–05:00　화면 03 · 1/3　“손님은 무엇을 부탁했나요?”","03:00–05:00　화면 03 · 2/3　“어느 잔을 준비할까요?”","03:00–05:00　화면 03 · 3/3　“주문표를 접어 둘까요?”"],"steps":3,"coach":["기대 반응　주문을 듣고 한 잔을 가리켜요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　두 잔의 준비 표시를 차례로 읽어요.","다시 묻기　두 표시에는 어떤 차이가 있나요?","3·13차시 연결　두 잔의 사진은 같고 준비 표시만 다릅니다. 첫 선택은 채점하지 않고 비교 전까지 판단을 보류합니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["SCA · 우유 거품","https://sca.coffee/sca-news/coffee-decoded-22-microfoam-milk"],["3차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson03.html"],["13차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson13.html"]]},{"id":"L16-04","lesson":16,"version":1,"subject":"전공과 커피교육","period":"05:00–06:12","parts":["농장 일지를 보고","확인할 수 있는 일은 무엇인가요?"],"group":1,"type":"quiz","title":"연습 01　기록과 전설","qid":"L16-Q01","no":1,"area":"개론","origin":"1","topic":"기록과 전설","q":"농장 일지를 보고 확인할 수 있는 일은 무엇인가요?","opts":["염소가 커피를 발견했어요","수요일에 열매를 옮겼어요","화요일에 원두를 볶았어요","목동이 커피를 처음 마셨어요"],"ids":["L16-Q01-A","L16-Q01-B","L16-Q01-C","L16-Q01-D"],"answer":"L16-Q01-B","why":"수요일의 ‘운반’은 열매를 옮겼다는 기록이에요.","hint":"날짜 옆에 적힌 일을 읽어 보세요.","concepts":["염소가 커피를 발견했어요","수요일에 열매를 옮겼어요","화요일에 원두를 볶았어요","목동이 커피를 처음 마셨어요"],"clues":["염소 이야기는 전설이에요.","운반은 옮기는 일이에요.","수확은 열매를 따는 일이에요.","일지에 목동의 말이 있나요?"],"ref":"@농장 일지 · 예시/화요일　열매 수확/수요일　열매 운반","retry":{"q":"수확 사진과 함께 전해 오는 칼디 이야기를 소개할 말은?","opts":["농장의 판매 기록이에요","사진 속 사람의 이름이에요","농부가 직접 쓴 일지예요","오래 전해 온 전설이에요"],"ids":["L16-Q01-RA","L16-Q01-RB","L16-Q01-RC","L16-Q01-RD"],"answer":"L16-Q01-RD","why":"수확 사진만으로 옛이야기가 사실인지 알 수 없어요.","ref":"e51"},"role":"quiz","notes":["05:00–06:12　화면 04 · 1/3　“농장 일지를 보고 확인할 수 있는 일은 무엇인가요?”","05:00–06:12　화면 04 · 2/3　“어떤 보기가 맞았나요?”","05:00–06:12　화면 04 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　수요일에 열매를 옮겼어요","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　날짜 옆에 적힌 일을 읽어 보세요.","다시 묻기　다른 상황도 생각해 볼까요? 수확 사진과 함께 전해 오는 칼디 이야기를 소개할 말은?","1차시 연결　수요일의 ‘운반’은 열매를 옮겼다는 기록이에요. 변형 답은 ‘오래 전해 온 전설이에요’. 수확 사진만으로 옛이야기가 사실인지 알 수 없어요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["NCA · 칼디 전설","https://www.aboutcoffee.org/origins/history-of-coffee/"],["1차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson01.html"]]},{"id":"L16-05","lesson":16,"version":1,"subject":"전공과 커피교육","period":"06:12–07:24","parts":["사진 속 장비 중","원두를 갈아","가루가 나오는 곳은 어디인가요?"],"group":1,"type":"quiz","title":"연습 02　장비와 배출물","qid":"L16-Q02","no":2,"area":"추출","origin":"10·11","topic":"장비와 배출물","q":"사진 속 장비 중 원두를 갈아 가루가 나오는 곳은 어디인가요?","opts":["왼쪽 압력계","왼쪽 추출구","왼쪽 스팀 봉","오른쪽 원두 통 아래"],"ids":["L16-Q02-A","L16-Q02-B","L16-Q02-C","L16-Q02-D"],"answer":"L16-Q02-D","why":"오른쪽 그라인더는 통 아래에서 원두를 갈아요.","hint":"원두가 들어가는 통부터 찾아보세요.","concepts":["왼쪽 압력계","왼쪽 추출구","왼쪽 스팀 봉","오른쪽 원두 통 아래"],"clues":["둥근 눈금은 압력을 알려 줘요.","추출구에서는 액체가 나와요.","스팀 봉에서는 수증기가 나와요.","통 아래에서 갈아요."],"ref":"E48","retry":{"q":"사진처럼 원두를 그라인더에 넣고 갈면 무엇을 받나요?","opts":["커피 가루","뜨거운 물","우유 거품","커피 추출액"],"ids":["L16-Q02-RA","L16-Q02-RB","L16-Q02-RC","L16-Q02-RD"],"answer":"L16-Q02-RA","why":"그라인더는 원두를 갈고 머신은 물로 커피를 추출해요.","ref":"grinders42"},"role":"quiz","notes":["06:12–07:24　화면 05 · 1/3　“사진 속 장비 중 원두를 갈아 가루가 나오는 곳은 어디인가요?”","06:12–07:24　화면 05 · 2/3　“어떤 보기가 맞았나요?”","06:12–07:24　화면 05 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　오른쪽 원두 통 아래","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　원두가 들어가는 통부터 찾아보세요.","다시 묻기　다른 상황도 생각해 볼까요? 사진처럼 원두를 그라인더에 넣고 갈면 무엇을 받나요?","10·11차시 연결　오른쪽 그라인더는 통 아래에서 원두를 갈아요. 변형 답은 ‘커피 가루’. 그라인더는 원두를 갈고 머신은 물로 커피를 추출해요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["La Marzocco · GS3 사용 및 관리 예시","https://au.lamarzocco.com/wp-content/uploads/2023/09/MAN.2.1.02_GS3_EN_V2.0_ONLINE.pdf#page=19"],["10차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson10.html"],["11차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson11.html"]]},{"id":"L16-06","lesson":16,"version":1,"subject":"전공과 커피교육","period":"07:24–08:36","parts":["커피를 마시기 전에","코로 느낀 것을","기록한 문장은 무엇인가요?"],"group":1,"type":"quiz","title":"연습 03　향의 표현","qid":"L16-Q03","no":3,"area":"로스팅·향미","origin":"9","topic":"향의 표현","q":"커피를 마시기 전에 코로 느낀 것을 기록한 문장은 무엇인가요?","opts":["계피 냄새가 나요","손에 따뜻해요","혀끝에서 달아요","입안에서 묵직해요"],"ids":["L16-Q03-A","L16-Q03-B","L16-Q03-C","L16-Q03-D"],"answer":"L16-Q03-A","why":"계피 냄새는 코로 맡은 향을 표현한 말이에요.","hint":"컵에 코를 가까이 댄 순간을 떠올려요.","concepts":["계피 냄새가 나요","손에 따뜻해요","혀끝에서 달아요","입안에서 묵직해요"],"clues":["코로 느끼는 말이에요.","손으로 느낀 온도예요.","혀로 느낀 맛이에요.","입 안에서 느낀 무게감이에요."],"ref":"spice","retry":{"q":"‘구운 빵 냄새가 나요.’ 이 문장을 어느 칸에 적을까요?","opts":["물의 온도","입자의 크기","커피의 향","음료의 양"],"ids":["L16-Q03-RA","L16-Q03-RB","L16-Q03-RC","L16-Q03-RD"],"answer":"L16-Q03-RC","why":"냄새를 어떤 음식에 빗대어 향을 표현할 수 있어요.","ref":"Toast1"},"role":"quiz","notes":["07:24–08:36　화면 06 · 1/3　“커피를 마시기 전에 코로 느낀 것을 기록한 문장은 무엇인가요?”","07:24–08:36　화면 06 · 2/3　“어떤 보기가 맞았나요?”","07:24–08:36　화면 06 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　계피 냄새가 나요","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　컵에 코를 가까이 댄 순간을 떠올려요.","다시 묻기　다른 상황도 생각해 볼까요? ‘구운 빵 냄새가 나요.’ 이 문장을 어느 칸에 적을까요?","9차시 연결　계피 냄새는 코로 맡은 향을 표현한 말이에요. 변형 답은 ‘커피의 향’. 냄새를 어떤 음식에 빗대어 향을 표현할 수 있어요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["9차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson09.html"]]},{"id":"L16-07","lesson":16,"version":1,"subject":"전공과 커피교육","period":"08:36–09:48","parts":["생산국을 묻는 손님에게","라벨의 어떤 말을 읽어 줄까요?"],"group":1,"type":"quiz","title":"연습 04　라벨 읽기","qid":"L16-Q04","no":4,"area":"개론","origin":"5·6","topic":"라벨 읽기","q":"생산국을 묻는 손님에게 라벨의 어떤 말을 읽어 줄까요?","opts":["워시드","중간 볶음","과테말라","아라비카"],"ids":["L16-Q04-A","L16-Q04-B","L16-Q04-C","L16-Q04-D"],"answer":"L16-Q04-C","why":"과테말라는 이 커피를 기른 나라예요.","hint":"세계 지도에서 찾을 수 있는 이름을 골라요.","concepts":["워시드","중간 볶음","과테말라","아라비카"],"clues":["워시드는 가공 방법이에요.","중간 볶음은 볶은 정도예요.","과테말라는 나라 이름이에요.","아라비카는 커피 종류예요."],"ref":"@과테말라　·　워시드/아라비카　·　중간 볶음","retry":{"q":"새 원두의 생산국 칸에 옮겨 적을 말은 무엇인가요?","opts":["내추럴","케냐","아라비카","약한 볶음"],"ids":["L16-Q04-RA","L16-Q04-RB","L16-Q04-RC","L16-Q04-RD"],"answer":"L16-Q04-RB","why":"케냐가 나라 이름이고 내추럴은 가공 방법이에요.","ref":"@내추럴　·　케냐/약한 볶음　·　아라비카"},"role":"quiz","notes":["08:36–09:48　화면 07 · 1/3　“생산국을 묻는 손님에게 라벨의 어떤 말을 읽어 줄까요?”","08:36–09:48　화면 07 · 2/3　“어떤 보기가 맞았나요?”","08:36–09:48　화면 07 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　과테말라","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　세계 지도에서 찾을 수 있는 이름을 골라요.","다시 묻기　다른 상황도 생각해 볼까요? 새 원두의 생산국 칸에 옮겨 적을 말은 무엇인가요?","5·6차시 연결　과테말라는 이 커피를 기른 나라예요. 변형 답은 ‘케냐’. 케냐가 나라 이름이고 내추럴은 가공 방법이에요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["5차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson05.html"],["6차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson06.html"]]},{"id":"L16-08","lesson":16,"version":1,"subject":"전공과 커피교육","period":"09:48–11:00","parts":["드리퍼에 물을 부었어요.","컵까지 물은 어떻게 이동할까요?"],"group":1,"type":"quiz","title":"연습 05　물의 이동","qid":"L16-Q05","no":5,"area":"추출","origin":"10","topic":"물의 이동","q":"드리퍼에 물을 부었어요. 컵까지 물은 어떻게 이동할까요?","opts":["잔에서 거꾸로 올라가요","가루와 필터를 지나가요","옆의 스팀 봉으로 나가요","통 속에 계속 고여 있어요"],"ids":["L16-Q05-A","L16-Q05-B","L16-Q05-C","L16-Q05-D"],"answer":"L16-Q05-B","why":"물은 가루 사이로 흘러 필터를 지나 아래 잔으로 내려가요.","hint":"필터 바로 아래를 짚어 보세요.","concepts":["잔에서 거꾸로 올라가요","가루와 필터를 지나가요","옆의 스팀 봉으로 나가요","통 속에 계속 고여 있어요"],"clues":["컵은 물을 받는 곳이에요.","필터가 가루를 걸러 줘요.","스팀 봉은 머신 부품이에요.","아래 잔으로 이어진 길을 보세요."],"ref":"filters33","retry":{"q":"물을 붓고 한동안 가루를 담가 두는 기구를 찾아보세요.","opts":["그라인더","로스터","스팀 피처","프렌치프레스"],"ids":["L16-Q05-RA","L16-Q05-RB","L16-Q05-RC","L16-Q05-RD"],"answer":"L16-Q05-RD","why":"프렌치프레스는 가루를 물에 담가 우린 뒤 필터를 눌러요.","ref":"presses0"},"role":"quiz","notes":["09:48–11:00　화면 08 · 1/3　“드리퍼에 물을 부었어요. 컵까지 물은 어떻게 이동할까요?”","09:48–11:00　화면 08 · 2/3　“어떤 보기가 맞았나요?”","09:48–11:00　화면 08 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　가루와 필터를 지나가요","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　필터 바로 아래를 짚어 보세요.","다시 묻기　다른 상황도 생각해 볼까요? 물을 붓고 한동안 가루를 담가 두는 기구를 찾아보세요.","10차시 연결　물은 가루 사이로 흘러 필터를 지나 아래 잔으로 내려가요. 변형 답은 ‘프렌치프레스’. 프렌치프레스는 가루를 물에 담가 우린 뒤 필터를 눌러요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["10차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson10.html"]]},{"id":"L16-09","lesson":16,"version":1,"subject":"전공과 커피교육","period":"11:00–12:00","type":"lesson","title":"첫 번째 점검","cues":["무슨 말이 단서였나요?","그 말이 알려 준 것은 무엇인가요?"],"expected":"생산국이라는 말에서 나라를 떠올려요.","origin":"1·6·10","role":"check","group":1,"notes":["11:00–12:00　화면 09 · 1/2　“무슨 말이 단서였나요?”","11:00–12:00　화면 09 · 2/2　“그 말이 알려 준 것은 무엇인가요?”"],"steps":2,"coach":["기대 반응　생산국이라는 말에서 나라를 떠올려요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　묻는 말 하나만 짚어요.","다시 묻기　나라를 찾게 한 말이 무엇이었나요?","1·6·10차시 연결　학생이 선택한 낱말 한 개만 설명합니다. 시범은 생산국으로 합니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["NCA · 칼디 전설","https://www.aboutcoffee.org/origins/history-of-coffee/"],["1차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson01.html"],["6차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson06.html"],["10차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson10.html"]]},{"id":"L16-10","lesson":16,"version":1,"subject":"전공과 커피교육","period":"12:00–13:12","parts":["사진 속 기계에","생두를 넣고 열을 가해요.","무슨 작업을 하나요?"],"group":2,"type":"quiz","title":"연습 06　열을 쓰는 장비","qid":"L16-Q06","no":6,"area":"로스팅·향미","origin":"8","topic":"열을 쓰는 장비","q":"사진 속 기계에 생두를 넣고 열을 가해요. 무슨 작업을 하나요?","opts":["분쇄","추출","로스팅","수확"],"ids":["L16-Q06-A","L16-Q06-B","L16-Q06-C","L16-Q06-D"],"answer":"L16-Q06-C","why":"로스팅은 생두에 열을 가해 볶는 일이에요.","hint":"이 기계에서 볶은 향이 나기 시작해요.","concepts":["분쇄","추출","로스팅","수확"],"clues":["분쇄는 잘게 가는 일이에요.","추출에는 물이 필요해요.","로스팅은 볶는 일이에요.","수확은 나무에서 열매를 따는 일이에요."],"ref":"r22","retry":{"q":"로스팅을 마치고 식힘 통으로 내보낸 것은 무엇인가요?","opts":["볶은 원두","수확한 열매","씻은 생두","추출한 커피"],"ids":["L16-Q06-RA","L16-Q06-RB","L16-Q06-RC","L16-Q06-RD"],"answer":"L16-Q06-RA","why":"로스터에서 열을 받아 볶인 원두를 식혀요.","ref":"r21"},"role":"quiz","notes":["12:00–13:12　화면 10 · 1/3　“사진 속 기계에 생두를 넣고 열을 가해요. 무슨 작업을 하나요?”","12:00–13:12　화면 10 · 2/3　“어떤 보기가 맞았나요?”","12:00–13:12　화면 10 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　로스팅","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　이 기계에서 볶은 향이 나기 시작해요.","다시 묻기　다른 상황도 생각해 볼까요? 로스팅을 마치고 식힘 통으로 내보낸 것은 무엇인가요?","8차시 연결　로스팅은 생두에 열을 가해 볶는 일이에요. 변형 답은 ‘볶은 원두’. 로스터에서 열을 받아 볶인 원두를 식혀요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["NCA · 로스팅과 수분 변화","https://www.aboutcoffee.org/beans/roasts/"],["8차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson08.html"]]},{"id":"L16-11","lesson":16,"version":1,"subject":"전공과 커피교육","period":"13:12–14:24","parts":["주문표의 음료를 만들 때","에스프레소에 무엇을 더할까요?"],"group":2,"type":"quiz","title":"연습 07　메뉴와 재료","qid":"L16-Q07","no":7,"area":"추출","origin":"3·12","topic":"메뉴와 재료","q":"주문표의 음료를 만들 때 에스프레소에 무엇을 더할까요?","opts":["뜨거운 물만","차가운 탄산수","얼음과 물","데운 우유"],"ids":["L16-Q07-A","L16-Q07-B","L16-Q07-C","L16-Q07-D"],"answer":"L16-Q07-D","why":"따뜻한 카페라테에는 에스프레소와 데운 우유가 들어가요.","hint":"라테에 쓰는 흰색 재료를 떠올려요.","concepts":["뜨거운 물만","차가운 탄산수","얼음과 물","데운 우유"],"clues":["물만 더하면 아메리카노예요.","탄산수는 라테의 기본 재료가 아니에요.","얼음은 차가운 음료에 넣어요.","우유가 들어가요."],"ref":"@주문　·　카페라테/따뜻하게　한 잔/시럽 없이","retry":{"q":"아이스 아메리카노를 주문했어요. 에스프레소에 더할 것은?","opts":["우유와 시럽","물과 얼음","우유와 초콜릿","크림과 설탕"],"ids":["L16-Q07-RA","L16-Q07-RB","L16-Q07-RC","L16-Q07-RD"],"answer":"L16-Q07-RB","why":"아이스 아메리카노는 에스프레소에 물과 얼음을 더해요.","ref":"am"},"role":"quiz","notes":["13:12–14:24　화면 11 · 1/3　“주문표의 음료를 만들 때 에스프레소에 무엇을 더할까요?”","13:12–14:24　화면 11 · 2/3　“어떤 보기가 맞았나요?”","13:12–14:24　화면 11 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　데운 우유","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　라테에 쓰는 흰색 재료를 떠올려요.","다시 묻기　다른 상황도 생각해 볼까요? 아이스 아메리카노를 주문했어요. 에스프레소에 더할 것은?","3·12차시 연결　따뜻한 카페라테에는 에스프레소와 데운 우유가 들어가요. 변형 답은 ‘물과 얼음’. 아이스 아메리카노는 에스프레소에 물과 얼음을 더해요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["SCA · 우유 거품","https://sca.coffee/sca-news/coffee-decoded-22-microfoam-milk"],["3차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson03.html"],["12차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson12.html"]]},{"id":"L16-12","lesson":16,"version":1,"subject":"전공과 커피교육","period":"14:24–15:36","parts":["수확한 커피 체리를 열었어요.","안쪽의 단단한 알은 무엇인가요?"],"group":2,"type":"quiz","title":"연습 08　열매와 씨","qid":"L16-Q08","no":8,"area":"개론","origin":"4","topic":"열매와 씨","q":"수확한 커피 체리를 열었어요. 안쪽의 단단한 알은 무엇인가요?","opts":["씨","껍질","과육","잎"],"ids":["L16-Q08-A","L16-Q08-B","L16-Q08-C","L16-Q08-D"],"answer":"L16-Q08-A","why":"열매 안의 씨를 가공하고 말려 생두로 만들어요.","hint":"빨간 부분에서 떨어져 나온 알을 보세요.","concepts":["씨","껍질","과육","잎"],"clues":["씨는 안쪽에 있어요.","껍질은 겉을 감싸요.","과육은 씨를 둘러싸고 있어요.","잎은 가지에서 자라요."],"ref":"a5","retry":{"q":"이 열매에서 씨를 꺼내 가공하고 말렸어요. 볶기 전 이름은?","opts":["원두","커피 가루","생두","크레마"],"ids":["L16-Q08-RA","L16-Q08-RB","L16-Q08-RC","L16-Q08-RD"],"answer":"L16-Q08-RC","why":"생두를 볶으면 원두가 돼요.","ref":"tree4_f80"},"role":"quiz","notes":["14:24–15:36　화면 12 · 1/3　“수확한 커피 체리를 열었어요. 안쪽의 단단한 알은 무엇인가요?”","14:24–15:36　화면 12 · 2/3　“어떤 보기가 맞았나요?”","14:24–15:36　화면 12 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　씨","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　빨간 부분에서 떨어져 나온 알을 보세요.","다시 묻기　다른 상황도 생각해 볼까요? 이 열매에서 씨를 꺼내 가공하고 말렸어요. 볶기 전 이름은?","4차시 연결　열매 안의 씨를 가공하고 말려 생두로 만들어요. 변형 답은 ‘생두’. 생두를 볶으면 원두가 돼요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["ICO · 수확 이후 가공과 선별","https://ico.org/documents/cy2024-25/coffee-development-report-2022-23.pdf#page=55"],["4차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson04.html"]]},{"id":"L16-13","lesson":16,"version":1,"subject":"전공과 커피교육","period":"15:36–16:48","parts":["‘꽃 향이 나고","입안에서 묵직해요.’","바디를 나타낸 말은 무엇인가요?"],"group":2,"type":"quiz","title":"연습 09　향과 바디","qid":"L16-Q09","no":9,"area":"로스팅·향미","origin":"9","topic":"향과 바디","q":"‘꽃 향이 나고 입안에서 묵직해요.’ 바디를 나타낸 말은 무엇인가요?","opts":["꽃 향이 나요","입안에서 묵직해요","혀에서 달게 느껴져요","잔이 뜨거워요"],"ids":["L16-Q09-A","L16-Q09-B","L16-Q09-C","L16-Q09-D"],"answer":"L16-Q09-B","why":"바디는 입 안에서 느낀 무게감이에요.","hint":"마신 뒤 입 안의 느낌을 생각해요.","concepts":["꽃 향이 나요","입안에서 묵직해요","혀에서 달게 느껴져요","잔이 뜨거워요"],"clues":["꽃은 코로 맡은 향의 표현이에요.","묵직함은 무게감이에요.","단맛은 맛의 표현이에요.","잔의 온도와 입안의 느낌을 구분해요."],"ref":"Co5","retry":{"q":"‘견과류 냄새가 나고 물처럼 가벼워요.’ 향을 나타낸 말은?","opts":["물처럼 가벼워요","부드럽게 넘어가요","입안이 산뜻해요","견과류 냄새가 나요"],"ids":["L16-Q09-RA","L16-Q09-RB","L16-Q09-RC","L16-Q09-RD"],"answer":"L16-Q09-RD","why":"코로 맡은 견과류 냄새가 향이고 가벼움은 바디예요.","ref":"Co6"},"role":"quiz","notes":["15:36–16:48　화면 13 · 1/3　“‘꽃 향이 나고 입안에서 묵직해요.’ 바디를 나타낸 말은 무엇인가요?”","15:36–16:48　화면 13 · 2/3　“어떤 보기가 맞았나요?”","15:36–16:48　화면 13 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　입안에서 묵직해요","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　마신 뒤 입 안의 느낌을 생각해요.","다시 묻기　다른 상황도 생각해 볼까요? ‘견과류 냄새가 나고 물처럼 가벼워요.’ 향을 나타낸 말은?","9차시 연결　바디는 입 안에서 느낀 무게감이에요. 변형 답은 ‘견과류 냄새가 나요’. 코로 맡은 견과류 냄새가 향이고 가벼움은 바디예요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["9차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson09.html"]]},{"id":"L16-14","lesson":16,"version":1,"subject":"전공과 커피교육","period":"16:48–18:00","parts":["포터필터에 끼워","커피 가루를 직접 담는","사진 속 부품은 무엇인가요?"],"group":2,"type":"quiz","title":"연습 10　가루를 담는 곳","qid":"L16-Q10","no":10,"area":"추출","origin":"11","topic":"가루를 담는 곳","q":"포터필터에 끼워 커피 가루를 직접 담는 사진 속 부품은 무엇인가요?","opts":["스팀 봉","그룹헤드","필터 바스켓","압력계"],"ids":["L16-Q10-A","L16-Q10-B","L16-Q10-C","L16-Q10-D"],"answer":"L16-Q10-C","why":"작은 구멍이 있는 바스켓에 커피 가루를 담아요.","hint":"손잡이에서 빼낸 작은 금속 그릇을 보세요.","concepts":["스팀 봉","그룹헤드","필터 바스켓","압력계"],"clues":["스팀 봉은 우유를 데워요.","그룹헤드는 물을 보내요.","바스켓 안에 가루를 담아요.","압력계는 눈금으로 압력을 보여 줘요."],"ref":"E30","retry":{"q":"사진의 바스켓을 받치고 손잡이로 머신에 끼우는 것은?","opts":["포터필터","원두 통","드리퍼","스팀 피처"],"ids":["L16-Q10-RA","L16-Q10-RB","L16-Q10-RC","L16-Q10-RD"],"answer":"L16-Q10-RA","why":"포터필터가 바스켓을 받쳐요. 손잡이를 잡고 그룹헤드에 끼워요.","ref":"E62"},"role":"quiz","notes":["16:48–18:00　화면 14 · 1/3　“포터필터에 끼워 커피 가루를 직접 담는 사진 속 부품은 무엇인가요?”","16:48–18:00　화면 14 · 2/3　“어떤 보기가 맞았나요?”","16:48–18:00　화면 14 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　필터 바스켓","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　손잡이에서 빼낸 작은 금속 그릇을 보세요.","다시 묻기　다른 상황도 생각해 볼까요? 사진의 바스켓을 받치고 손잡이로 머신에 끼우는 것은?","11차시 연결　작은 구멍이 있는 바스켓에 커피 가루를 담아요. 변형 답은 ‘포터필터’. 포터필터가 바스켓을 받쳐요. 손잡이를 잡고 그룹헤드에 끼워요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["La Marzocco · GS3 사용 및 관리 예시","https://au.lamarzocco.com/wp-content/uploads/2023/09/MAN.2.1.02_GS3_EN_V2.0_ONLINE.pdf#page=19"],["11차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson11.html"]]},{"id":"L16-15","lesson":16,"version":1,"subject":"전공과 커피교육","period":"18:00–19:00","type":"lesson","title":"두 번째 점검","cues":["사진에서 단서 한 곳을 짚어 볼까요?","무엇을 보고 골랐나요?"],"expected":"바스켓의 구멍이나 둥근 안쪽을 짚어요.","origin":"4·11","role":"check","group":2,"notes":["18:00–19:00　화면 15 · 1/2　“사진에서 단서 한 곳을 짚어 볼까요?”","18:00–19:00　화면 15 · 2/2　“무엇을 보고 골랐나요?”"],"steps":2,"coach":["기대 반응　바스켓의 구멍이나 둥근 안쪽을 짚어요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　작은 금속 그릇을 보세요.","다시 묻기　가루는 어디에 담나요?","4·11차시 연결　포터필터에 넣는 바스켓입니다. 가루는 담고 액체는 통과시킵니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["La Marzocco · GS3 사용 및 관리 예시","https://au.lamarzocco.com/wp-content/uploads/2023/09/MAN.2.1.02_GS3_EN_V2.0_ONLINE.pdf#page=19"],["4차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson04.html"],["11차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson11.html"]]},{"id":"L16-16","lesson":16,"version":1,"subject":"전공과 커피교육","period":"19:00–20:12","parts":["사진 오른쪽의 빨간 열매를","통째로 말려요.","과육은 언제 벗길까요?"],"group":3,"type":"quiz","title":"연습 11　과육을 벗기는 때","qid":"L16-Q11","no":11,"area":"개론","origin":"7","topic":"과육을 벗기는 때","q":"사진 오른쪽의 빨간 열매를 통째로 말려요. 과육은 언제 벗길까요?","opts":["수확하기 전에","말리기 직전에","볶고 나서","다 말린 뒤에"],"ids":["L16-Q11-A","L16-Q11-B","L16-Q11-C","L16-Q11-D"],"answer":"L16-Q11-D","why":"대표적인 내추럴 방식은 열매째 말린 뒤 마른 과육과 껍질을 벗겨요.","hint":"말리는 동안 빨간 겉부분이 남아 있어요.","concepts":["수확하기 전에","말리기 직전에","볶고 나서","다 말린 뒤에"],"clues":["나무에서 열매부터 따요.","말리기 전에 벗기면 통째로 말릴 수 없어요.","볶기 전에는 과육을 벗겨요.","통째로 말린 뒤 벗겨요."],"ref":"d25","retry":{"q":"대표적인 워시드에서 말리기 전에 이미 마친 작업은?","opts":["원두 볶기","열매의 과육 벗기기","볶은 원두 갈기","커피 추출하기"],"ids":["L16-Q11-RA","L16-Q11-RB","L16-Q11-RC","L16-Q11-RD"],"answer":"L16-Q11-RB","why":"워시드는 과육을 먼저 제거하고 씻는 과정을 거쳐 말려요.","ref":"d9"},"role":"quiz","notes":["19:00–20:12　화면 16 · 1/3　“사진 오른쪽의 빨간 열매를 통째로 말려요. 과육은 언제 벗길까요?”","19:00–20:12　화면 16 · 2/3　“어떤 보기가 맞았나요?”","19:00–20:12　화면 16 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　다 말린 뒤에","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　말리는 동안 빨간 겉부분이 남아 있어요.","다시 묻기　다른 상황도 생각해 볼까요? 대표적인 워시드에서 말리기 전에 이미 마친 작업은?","7차시 연결　대표적인 내추럴 방식은 열매째 말린 뒤 마른 과육과 껍질을 벗겨요. 변형 답은 ‘열매의 과육 벗기기’. 워시드는 과육을 먼저 제거하고 씻는 과정을 거쳐 말려요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["ICO · 수확 이후 가공과 선별","https://ico.org/documents/cy2024-25/coffee-development-report-2022-23.pdf#page=55"],["7차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson07.html"]]},{"id":"L16-17","lesson":16,"version":1,"subject":"전공과 커피교육","period":"20:12–21:24","parts":["생두를 볶았어요.","사진으로 직접 확인할 변화는?"],"group":3,"type":"quiz","title":"연습 12　볶기 전과 후","qid":"L16-Q12","no":12,"area":"로스팅·향미","origin":"8","topic":"볶기 전과 후","q":"생두를 볶았어요. 사진으로 직접 확인할 변화는?","opts":["색이 진한 갈색이 됐어요","수분이 줄었어요","볶은 향이 생겼어요","무게가 줄었어요"],"ids":["L16-Q12-A","L16-Q12-B","L16-Q12-C","L16-Q12-D"],"answer":"L16-Q12-A","why":"눈으로는 색을 비교할 수 있어요. 수분이나 무게는 따로 재야 해요.","hint":"눈으로 알 수 있는 것만 찾아요.","concepts":["색이 진한 갈색이 됐어요","수분이 줄었어요","볶은 향이 생겼어요","무게가 줄었어요"],"clues":["두 사진의 색을 비교해요.","사진으로 수분량을 잴 수 없어요.","향은 코로 확인해요.","무게는 저울로 재요."],"ref":"#beans","retry":{"q":"볶은 뒤 무게가 줄었는지 확인하려면 무엇이 필요할까요?","opts":["원두 색 사진","향을 적은 메모","저울로 잰 전후 기록","원산지 표시"],"ids":["L16-Q12-RA","L16-Q12-RB","L16-Q12-RC","L16-Q12-RD"],"answer":"L16-Q12-RC","why":"같은 묶음의 콩을 볶기 전과 후에 저울로 재서 비교해요.","ref":"r10"},"role":"quiz","notes":["20:12–21:24　화면 17 · 1/3　“생두를 볶았어요. 사진으로 직접 확인할 변화는?”","20:12–21:24　화면 17 · 2/3　“어떤 보기가 맞았나요?”","20:12–21:24　화면 17 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　색이 진한 갈색이 됐어요","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　눈으로 알 수 있는 것만 찾아요.","다시 묻기　다른 상황도 생각해 볼까요? 볶은 뒤 무게가 줄었는지 확인하려면 무엇이 필요할까요?","8차시 연결　눈으로는 색을 비교할 수 있어요. 수분이나 무게는 따로 재야 해요. 변형 답은 ‘저울로 잰 전후 기록’. 같은 묶음의 콩을 볶기 전과 후에 저울로 재서 비교해요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["NCA · 로스팅과 수분 변화","https://www.aboutcoffee.org/beans/roasts/"],["8차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson08.html"]]},{"id":"L16-18","lesson":16,"version":1,"subject":"전공과 커피교육","period":"21:24–22:36","parts":["사용한 행주를 정리했어요.","새 음료를 만들기 전","어떻게 할까요?"],"group":3,"type":"quiz","title":"연습 13　작업 전 손 위생","qid":"L16-Q13","no":13,"area":"개론","origin":"13","topic":"작업 전 손 위생","q":"사용한 행주를 정리했어요. 새 음료를 만들기 전 어떻게 할까요?","opts":["앞치마에 손 닦기","행주에 손 닦기","비누로 손 씻고 말리기","손을 씻지 않고 장갑 끼기"],"ids":["L16-Q13-A","L16-Q13-B","L16-Q13-C","L16-Q13-D"],"answer":"L16-Q13-C","why":"비누와 흐르는 물로 손을 씻고 깨끗이 말려요.","hint":"도구를 치운 손으로 새 잔을 잡아도 될까요?","concepts":["앞치마에 손 닦기","행주에 손 닦기","비누로 손 씻고 말리기","손을 씻지 않고 장갑 끼기"],"clues":["앞치마에 오염이 묻을 수 있어요.","사용한 행주의 오염이 옮을 수 있어요.","깨끗이 씻고 말려요.","장갑을 끼기 전에도 손을 씻어요."],"ref":"K20","retry":{"q":"손을 씻은 뒤 물기를 닦을 때 알맞은 것은?","opts":["사용한 행주","깨끗한 일회용 종이타월","앞치마 자락","공용 바닥 수건"],"ids":["L16-Q13-RA","L16-Q13-RB","L16-Q13-RC","L16-Q13-RD"],"answer":"L16-Q13-RB","why":"씻은 손에 다시 오염이 묻지 않도록 깨끗한 종이타월을 써요.","ref":"W0"},"role":"quiz","notes":["21:24–22:36　화면 18 · 1/3　“사용한 행주를 정리했어요. 새 음료를 만들기 전 어떻게 할까요?”","21:24–22:36　화면 18 · 2/3　“어떤 보기가 맞았나요?”","21:24–22:36　화면 18 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　비누로 손 씻고 말리기","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　도구를 치운 손으로 새 잔을 잡아도 될까요?","다시 묻기　다른 상황도 생각해 볼까요? 손을 씻은 뒤 물기를 닦을 때 알맞은 것은?","13차시 연결　비누와 흐르는 물로 손을 씻고 깨끗이 말려요. 변형 답은 ‘깨끗한 일회용 종이타월’. 씻은 손에 다시 오염이 묻지 않도록 깨끗한 종이타월을 써요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["식약처 · 위생 관리","https://www.foodsafetykorea.go.kr/portal/board/board.do?menu_grp=MENU_NEW02&menu_no=4419"],["13차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson13.html"]]},{"id":"L16-19","lesson":16,"version":1,"subject":"전공과 커피교육","period":"22:36–23:48","parts":["같은 시간 동안","어느 쪽에서","평균적으로 더 빠르게 흘렀나요?"],"group":3,"type":"quiz","title":"연습 14　흐름 비교","qid":"L16-Q14","no":14,"area":"추출","origin":"10·11","topic":"흐름 비교","q":"같은 시간 동안 어느 쪽에서 평균적으로 더 빠르게 흘렀나요?","opts":["가와 나의 속도가 같아요","가에서 더 빨랐어요","나에서 더 빨랐어요","두 잔 모두 멈췄어요"],"ids":["L16-Q14-A","L16-Q14-B","L16-Q14-C","L16-Q14-D"],"answer":"L16-Q14-B","why":"시간이 같으면 더 많이 모인 가의 평균 흐름이 빨라요.","hint":"같은 시간에 모인 양을 비교하세요.","concepts":["가와 나의 속도가 같아요","가에서 더 빨랐어요","나에서 더 빨랐어요","두 잔 모두 멈췄어요"],"clues":["같은 것은 시간이에요. 모인 양도 같나요?","가에 더 많이 모였어요.","나는 더 적게 모였어요.","두 잔 모두 커피가 모였어요."],"ref":"#flow","retry":{"q":"새 표에서 평균 흐름이 더 느린 쪽과 그 단서는 무엇인가요?","opts":["나 · 모인 양이 많아요","나 · 시간이 더 길어요","가 · 시간이 더 짧아요","가 · 모인 양이 적어요"],"ids":["L16-Q14-RA","L16-Q14-RB","L16-Q14-RC","L16-Q14-RD"],"answer":"L16-Q14-RD","why":"추출 시간은 같고 가에 적게 모였으므로 가가 더 느려요.","ref":"#again"},"role":"quiz","notes":["22:36–23:48　화면 19 · 1/3　“같은 시간 동안 어느 쪽에서 평균적으로 더 빠르게 흘렀나요?”","22:36–23:48　화면 19 · 2/3　“어떤 보기가 맞았나요?”","22:36–23:48　화면 19 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　가에서 더 빨랐어요","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　같은 시간에 모인 양을 비교하세요.","다시 묻기　다른 상황도 생각해 볼까요? 새 표에서 평균 흐름이 더 느린 쪽과 그 단서는 무엇인가요?","10·11차시 연결　시간이 같으면 더 많이 모인 가의 평균 흐름이 빨라요. 변형 답은 ‘가 · 모인 양이 적어요’. 추출 시간은 같고 가에 적게 모였으므로 가가 더 느려요. 같은 원두, 양, 장비, 온도, 압력 설정, 준비 방법입니다. 분쇄 굵기만 바꾼 교육용 사례이며 실측값이나 모든 추출에 적용할 법칙은 아닙니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["La Marzocco · GS3 사용 및 관리 예시","https://au.lamarzocco.com/wp-content/uploads/2023/09/MAN.2.1.02_GS3_EN_V2.0_ONLINE.pdf#page=19"],["10차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson10.html"],["11차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson11.html"]]},{"id":"L16-20","lesson":16,"version":1,"subject":"전공과 커피교육","period":"23:48–25:00","parts":["두 커피를 같은 방법으로 준비했어요.","각 잔의 향과 맛을 적는 이유는?"],"group":3,"type":"quiz","title":"연습 15　비교 기록의 목적","qid":"L16-Q15","no":15,"area":"로스팅·향미","origin":"9","topic":"비교 기록의 목적","q":"두 커피를 같은 방법으로 준비했어요. 각 잔의 향과 맛을 적는 이유는?","opts":["향미 차이를 비교하려고","컵의 높이를 재려고","수확 날짜를 계산하려고","가격을 바로 정하려고"],"ids":["L16-Q15-A","L16-Q15-B","L16-Q15-C","L16-Q15-D"],"answer":"L16-Q15-A","why":"같은 조건으로 커핑하면 향과 맛의 차이를 비교하기 쉬워요.","hint":"기록지의 ‘향’과 ‘맛’ 칸을 살펴요.","concepts":["향미 차이를 비교하려고","컵의 높이를 재려고","수확 날짜를 계산하려고","가격을 바로 정하려고"],"clues":["차이를 나란히 살펴요.","높이는 자로 재요.","수확일은 농장의 기록이 필요해요.","가격에는 비용 등 다른 정보도 필요해요."],"ref":"Co9","retry":{"q":"다음에 향미 차이를 떠올리는 데 도움이 되는 기록은?","opts":["가와 나의 잔 번호","가와 나의 판매 가격","가의 꽃 향과 나의 빵 향","가와 나의 포장 크기"],"ids":["L16-Q15-RA","L16-Q15-RB","L16-Q15-RC","L16-Q15-RD"],"answer":"L16-Q15-RC","why":"각 잔에서 느낀 향을 구체적으로 적으면 다시 비교할 수 있어요.","ref":"Co2"},"role":"quiz","notes":["23:48–25:00　화면 20 · 1/3　“두 커피를 같은 방법으로 준비했어요. 각 잔의 향과 맛을 적는 이유는?”","23:48–25:00　화면 20 · 2/3　“어떤 보기가 맞았나요?”","23:48–25:00　화면 20 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　향미 차이를 비교하려고","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　기록지의 ‘향’과 ‘맛’ 칸을 살펴요.","다시 묻기　다른 상황도 생각해 볼까요? 다음에 향미 차이를 떠올리는 데 도움이 되는 기록은?","9차시 연결　같은 조건으로 커핑하면 향과 맛의 차이를 비교하기 쉬워요. 변형 답은 ‘가의 꽃 향과 나의 빵 향’. 각 잔에서 느낀 향을 구체적으로 적으면 다시 비교할 수 있어요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["9차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson09.html"]]},{"id":"L16-21","lesson":16,"version":1,"subject":"전공과 커피교육","period":"25:00–26:00","type":"lesson","title":"세 번째 점검","cues":["두 잔의 기록에서 한 가지를 골라 볼까요?","같은 조건인가요, 달라진 조건인가요?"],"expected":"시간은 같고 모인 양이 달라요.","origin":"10·11","role":"check","group":3,"notes":["25:00–26:00　화면 21 · 1/2　“두 잔의 기록에서 한 가지를 골라 볼까요?”","25:00–26:00　화면 21 · 2/2　“같은 조건인가요, 달라진 조건인가요?”"],"steps":2,"coach":["기대 반응　시간은 같고 모인 양이 달라요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　표에서 한 열을 위아래로 읽어요.","다시 묻기　두 줄에 같은 말이 있나요?","10·11차시 연결　가상 비교입니다. 시간은 공통 조건이고 분쇄 굵기만 바꾸었습니다. 모인 양은 관찰 결과입니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["La Marzocco · GS3 사용 및 관리 예시","https://au.lamarzocco.com/wp-content/uploads/2023/09/MAN.2.1.02_GS3_EN_V2.0_ONLINE.pdf#page=19"],["10차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson10.html"],["11차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson11.html"]]},{"id":"L16-22","lesson":16,"version":1,"subject":"전공과 커피교육","period":"26:00–27:12","parts":["나중에 더한","흰 거품은","어디에서 왔나요?"],"group":4,"type":"quiz","title":"연습 16　거품이 생긴 과정","qid":"L16-Q16","no":16,"area":"추출","origin":"11·12","topic":"거품이 생긴 과정","q":"나중에 더한 흰 거품은 어디에서 왔나요?","opts":["분쇄한 커피 가루","에스프레소 크레마","머신을 헹군 물","공기를 넣은 우유"],"ids":["L16-Q16-A","L16-Q16-B","L16-Q16-C","L16-Q16-D"],"answer":"L16-Q16-D","why":"추출할 때 생긴 크레마 위에 우유 거품을 더했어요.","hint":"두 번째 장면에서 더한 재료를 찾아요.","concepts":["분쇄한 커피 가루","에스프레소 크레마","머신을 헹군 물","공기를 넣은 우유"],"clues":["가루를 컵에 부은 것이 아니에요.","크레마는 우유를 붓기 전부터 있어요.","헹군 물은 음료에 넣지 않아요.","우유에 공기를 넣으면 거품이 생겨요."],"ref":"#foam","retry":{"q":"우유 거품을 얹기 전, 갓 추출한 커피 표면의 갈색 거품은?","opts":["크레마","우유 거품","생크림","우유 단백질"],"ids":["L16-Q16-RA","L16-Q16-RB","L16-Q16-RC","L16-Q16-RD"],"answer":"L16-Q16-RA","why":"크레마는 에스프레소 추출 때 생겨요. 겉모습만으로 품질을 단정하지 않아요.","ref":"P"},"role":"quiz","notes":["26:00–27:12　화면 22 · 1/3　“나중에 더한 흰 거품은 어디에서 왔나요?”","26:00–27:12　화면 22 · 2/3　“어떤 보기가 맞았나요?”","26:00–27:12　화면 22 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　공기를 넣은 우유","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　두 번째 장면에서 더한 재료를 찾아요.","다시 묻기　다른 상황도 생각해 볼까요? 우유 거품을 얹기 전, 갓 추출한 커피 표면의 갈색 거품은?","11·12차시 연결　추출할 때 생긴 크레마 위에 우유 거품을 더했어요. 변형 답은 ‘크레마’. 크레마는 에스프레소 추출 때 생겨요. 겉모습만으로 품질을 단정하지 않아요. 전후를 설명하는 서로 다른 예시 사진입니다. 같은 잔의 연속 촬영이 아닙니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["Breville · 크레마","https://www.breville.com/en-us/blog/coffee-and-espresso/the-secret-to-perfect-espresso-crema"],["SCA · 우유 거품","https://sca.coffee/sca-news/coffee-decoded-22-microfoam-milk"],["11차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson11.html"],["12차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson12.html"]]},{"id":"L16-23","lesson":16,"version":1,"subject":"전공과 커피교육","period":"27:12–28:24","parts":["사진 아래 검사 기록에서","따로 골라낼 것은 무엇인가요?"],"group":4,"type":"quiz","title":"연습 17　생두 선별","qid":"L16-Q17","no":17,"area":"개론","origin":"7","topic":"생두 선별","q":"사진 아래 검사 기록에서 따로 골라낼 것은 무엇인가요?","opts":["온전한 생두","생두 사이의 작은 돌","크기가 비슷한 생두","모양이 고른 생두"],"ids":["L16-Q17-A","L16-Q17-B","L16-Q17-C","L16-Q17-D"],"answer":"L16-Q17-B","why":"돌은 커피가 아닌 이물질이에요. 따로 골라내고 담당자에게 알려요.","hint":"검사자가 발견한 이물질을 찾아요.","concepts":["온전한 생두","생두 사이의 작은 돌","크기가 비슷한 생두","모양이 고른 생두"],"clues":["온전한 콩이 문제인가요?","돌은 이물질이에요.","크기가 비슷한 것은 이상이 아니에요.","고른 모양과 이물질을 구분해요."],"ref":"#inspect","retry":{"q":"새 검사 기록에서 생두와 함께 볶으면 안 되는 것은?","opts":["온전한 생두","타원형 생두","고른 크기의 생두","나뭇가지 조각"],"ids":["L16-Q17-RA","L16-Q17-RB","L16-Q17-RC","L16-Q17-RD"],"answer":"L16-Q17-RD","why":"나뭇가지도 커피에 섞인 이물질이므로 골라내요.","ref":"#inspect2"},"role":"quiz","notes":["27:12–28:24　화면 23 · 1/3　“사진 아래 검사 기록에서 따로 골라낼 것은 무엇인가요?”","27:12–28:24　화면 23 · 2/3　“어떤 보기가 맞았나요?”","27:12–28:24　화면 23 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　생두 사이의 작은 돌","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　검사자가 발견한 이물질을 찾아요.","다시 묻기　다른 상황도 생각해 볼까요? 새 검사 기록에서 생두와 함께 볶으면 안 되는 것은?","7차시 연결　돌은 커피가 아닌 이물질이에요. 따로 골라내고 담당자에게 알려요. 변형 답은 ‘나뭇가지 조각’. 나뭇가지도 커피에 섞인 이물질이므로 골라내요. 사진은 생두 예시입니다. 이물질 여부는 검사 기록으로만 판단합니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["ICO · 수확 이후 가공과 선별","https://ico.org/documents/cy2024-25/coffee-development-report-2022-23.pdf#page=55"],["7차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson07.html"]]},{"id":"L16-24","lesson":16,"version":1,"subject":"전공과 커피교육","period":"28:24–29:36","parts":["우유를 데운 직후예요.","스팀 봉 관리가 알맞은 경우는?"],"group":4,"type":"quiz","title":"연습 18　스팀 봉 관리","qid":"L16-Q18","no":18,"area":"추출","origin":"11·13","topic":"스팀 봉 관리","q":"우유를 데운 직후예요. 스팀 봉 관리가 알맞은 경우는?","opts":["마감 때 손님이 닦아요","식기 전에 학생이 손으로 만져요","사용 직후 담당자가 관리해요","다음 날 첫 손님이 확인해요"],"ids":["L16-Q18-A","L16-Q18-B","L16-Q18-C","L16-Q18-D"],"answer":"L16-Q18-C","why":"담당자가 사용 직후 기기 지침에 따라 닦고 잔여물을 빼요.","hint":"우유가 마르기 전 누가 관리해야 할까요?","concepts":["마감 때 손님이 닦아요","식기 전에 학생이 손으로 만져요","사용 직후 담당자가 관리해요","다음 날 첫 손님이 확인해요"],"clues":["손님에게 맡기지 않아요.","뜨거운 봉에 손을 대면 위험해요.","담당자가 바로 관리해요.","우유가 마르기 전에 관리해요."],"ref":"B3","retry":{"q":"스팀 봉에 우유가 말라붙기 전에 관리하는 이유는?","opts":["우유 잔여물을 제거하려고","커피 가루를 곱게 하려고","잔의 크기를 바꾸려고","추출 압력을 높이려고"],"ids":["L16-Q18-RA","L16-Q18-RB","L16-Q18-RC","L16-Q18-RD"],"answer":"L16-Q18-RA","why":"우유가 남지 않도록 기기별 절차에 따라 관리해요.","ref":"B4"},"role":"quiz","notes":["28:24–29:36　화면 24 · 1/3　“우유를 데운 직후예요. 스팀 봉 관리가 알맞은 경우는?”","28:24–29:36　화면 24 · 2/3　“어떤 보기가 맞았나요?”","28:24–29:36　화면 24 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　사용 직후 담당자가 관리해요","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　우유가 마르기 전 누가 관리해야 할까요?","다시 묻기　다른 상황도 생각해 볼까요? 스팀 봉에 우유가 말라붙기 전에 관리하는 이유는?","11·13차시 연결　담당자가 사용 직후 기기 지침에 따라 닦고 잔여물을 빼요. 변형 답은 ‘우유 잔여물을 제거하려고’. 우유가 남지 않도록 기기별 절차에 따라 관리해요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["La Marzocco · GS3 사용 및 관리 예시","https://au.lamarzocco.com/wp-content/uploads/2023/09/MAN.2.1.02_GS3_EN_V2.0_ONLINE.pdf#page=19"],["11차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson11.html"],["13차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson13.html"]]},{"id":"L16-25","lesson":16,"version":1,"subject":"전공과 커피교육","period":"29:36–30:48","parts":["뜨거운 창가에","원두 봉지가 열려 있어요.","어떻게 바꿀까요?"],"group":4,"type":"quiz","title":"연습 19　원두 향 지키기","qid":"L16-Q19","no":19,"area":"로스팅·향미","origin":"8","topic":"원두 향 지키기","q":"뜨거운 창가에 원두 봉지가 열려 있어요. 어떻게 바꿀까요?","opts":["닫아서 서늘한 찬장에 둬요","열어서 햇빛 아래 둬요","열어서 물 가까이 둬요","닫아서 뜨거운 기계 위에 둬요"],"ids":["L16-Q19-A","L16-Q19-B","L16-Q19-C","L16-Q19-D"],"answer":"L16-Q19-A","why":"빛과 열, 습기와 공기를 피해 밀폐하면 향을 지키는 데 도움이 돼요.","hint":"봉지 입구와 보관 위치를 함께 보세요.","concepts":["닫아서 서늘한 찬장에 둬요","열어서 햇빛 아래 둬요","열어서 물 가까이 둬요","닫아서 뜨거운 기계 위에 둬요"],"clues":["열을 피하고 공기도 막아요.","빛과 공기에 계속 닿아요.","습기와 공기를 피해야 해요.","닫아도 기계 위는 뜨거워요."],"ref":"roast","retry":{"q":"건조하고 어두운 찬장에 둔 원두 봉지의 입구를 닫는 이유는?","opts":["수분을 넣으려고","공기와 접촉을 줄이려고","볶은 색을 진하게 하려고","콩의 크기를 키우려고"],"ids":["L16-Q19-RA","L16-Q19-RB","L16-Q19-RC","L16-Q19-RD"],"answer":"L16-Q19-RB","why":"공기와의 접촉을 줄여 향이 변하는 것을 늦춰요.","ref":"tree4_pack39"},"role":"quiz","notes":["29:36–30:48　화면 25 · 1/3　“뜨거운 창가에 원두 봉지가 열려 있어요. 어떻게 바꿀까요?”","29:36–30:48　화면 25 · 2/3　“어떤 보기가 맞았나요?”","29:36–30:48　화면 25 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　닫아서 서늘한 찬장에 둬요","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　봉지 입구와 보관 위치를 함께 보세요.","다시 묻기　다른 상황도 생각해 볼까요? 건조하고 어두운 찬장에 둔 원두 봉지의 입구를 닫는 이유는?","8차시 연결　빛과 열, 습기와 공기를 피해 밀폐하면 향을 지키는 데 도움이 돼요. 변형 답은 ‘공기와 접촉을 줄이려고’. 공기와의 접촉을 줄여 향이 변하는 것을 늦춰요."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["NCA · 보관","https://www.aboutcoffee.org/beans/storage-and-shelf-life/"],["8차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson08.html"]]},{"id":"L16-26","lesson":16,"version":1,"subject":"전공과 커피교육","period":"30:48–32:00","parts":["가상 매장의 주문 기록에","빠진 내용은 무엇인가요?"],"group":4,"type":"quiz","title":"연습 20　주문 누락 확인","qid":"L16-Q20","no":20,"area":"개론","origin":"3·13","topic":"주문 누락 확인","q":"가상 매장의 주문 기록에 빠진 내용은 무엇인가요?","opts":["메뉴 이름","음료 수량","음료 온도","시럽 요청"],"ids":["L16-Q20-A","L16-Q20-B","L16-Q20-C","L16-Q20-D"],"answer":"L16-Q20-D","why":"손님이 말한 ‘시럽 빼기’가 빠졌어요. 만들기 전에 요청을 확인해요.","hint":"손님이 마지막에 덧붙인 말을 찾아요.","concepts":["메뉴 이름","음료 수량","음료 온도","시럽 요청"],"clues":["음료 이름은 양쪽에 있어요.","한 잔이라고 적혀 있어요.","따뜻하게가 적혀 있어요.","시럽 요청이 빠졌어요."],"ref":"#order","retry":{"q":"다른 주문에서 직원이 확인해 채울 칸은 무엇인가요?","opts":["메뉴 이름","음료 온도","음료 수량","포장 여부"],"ids":["L16-Q20-RA","L16-Q20-RB","L16-Q20-RC","L16-Q20-RD"],"answer":"L16-Q20-RC","why":"주문에는 두 잔이라고 했지만 직원 기록에는 수량이 없어요.","ref":"#order2"},"role":"quiz","notes":["30:48–32:00　화면 26 · 1/3　“가상 매장의 주문 기록에 빠진 내용은 무엇인가요?”","30:48–32:00　화면 26 · 2/3　“어떤 보기가 맞았나요?”","30:48–32:00　화면 26 · 3/3　“어떤 말이나 모습이 단서였나요?”"],"steps":3,"coach":["기대 반응　시럽 요청","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　손님이 마지막에 덧붙인 말을 찾아요.","다시 묻기　다른 상황도 생각해 볼까요? 다른 주문에서 직원이 확인해 채울 칸은 무엇인가요?","3·13차시 연결　손님이 말한 ‘시럽 빼기’가 빠졌어요. 만들기 전에 요청을 확인해요. 변형 답은 ‘음료 수량’. 주문에는 두 잔이라고 했지만 직원 기록에는 수량이 없어요. 개론을 매장 상황에 적용한 자체 문항입니다. 응대 대화는 직업생활 활동으로 분리합니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["3차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson03.html"],["13차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson13.html"]]},{"id":"L16-27","lesson":16,"version":1,"subject":"전공과 커피교육","period":"32:00–33:00","type":"lesson","title":"네 번째 점검","cues":["자신 있게 말할 수 있는 낱말은 무엇인가요?","고른 낱말을 설명해 볼까요?"],"expected":"스스로 고른 개념의 특징 하나를 말해요.","origin":"7·8·12","role":"check","group":4,"notes":["32:00–33:00　화면 27 · 1/2　“자신 있게 말할 수 있는 낱말은 무엇인가요?”","32:00–33:00　화면 27 · 2/2　“고른 낱말을 설명해 볼까요?”"],"steps":2,"coach":["기대 반응　스스로 고른 개념의 특징 하나를 말해요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　거품이 언제 생겼는지 떠올려요.","다시 묻기　한 문장으로 말해 볼까요?","7·8·12차시 연결　선호를 채점하지 않습니다. 첫 주문의 선택을 아직 공개하지 않습니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["SCA · 우유 거품","https://sca.coffee/sca-news/coffee-decoded-22-microfoam-milk"],["NCA · 보관","https://www.aboutcoffee.org/beans/storage-and-shelf-life/"],["ICO · 수확 이후 가공과 선별","https://ico.org/documents/cy2024-25/coffee-development-report-2022-23.pdf#page=55"],["7차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson07.html"],["8차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson08.html"],["12차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson12.html"]]},{"id":"L16-28","lesson":16,"version":1,"subject":"전공과 커피교육","period":"33:00–35:00","type":"lesson","title":"한 번 더 구별하기","cues":["이번에는 무엇을 비교할까요?","새 사례에서 알맞은 답은 무엇인가요?","두 가지를 어떻게 구별했나요?"],"expected":"다른 상황에 같은 단서를 적용해요.","origin":"14·15","role":"scene","notes":["33:00–35:00　화면 28 · 1/3　“이번에는 무엇을 비교할까요?”","33:00–35:00　화면 28 · 2/3　“새 사례에서 알맞은 답은 무엇인가요?”","33:00–35:00　화면 28 · 3/3　“두 가지를 어떻게 구별했나요?”"],"steps":3,"coach":["기대 반응　다른 상황에 같은 단서를 적용해요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　화면의 자료에서 달라진 점을 보세요.","다시 묻기　어떤 낱말이 선택을 도왔나요?","14·15차시 연결　이번 수업에서 처음 혼자 틀린 개념 쌍을 우선합니다. 동률은 교사가 선택할 수 있습니다. 본문 점수에는 더하지 않습니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["14차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson14.html"],["15차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson15.html"]]},{"id":"L16-29","lesson":16,"version":1,"subject":"전공과 커피교육","period":"35:00–37:30","type":"lesson","title":"주문표 다시 펼치기","cues":["손님의 부탁을 다시 읽어 볼까요?","손님이 부탁한 잔을 다시 골라 볼까요?","주문과 일치하는 말은 무엇인가요?"],"expected":"거품 적게라고 적힌 잔을 찾아요.","origin":"3·13","role":"scene","notes":["35:00–37:30　화면 29 · 1/3　“손님의 부탁을 다시 읽어 볼까요?”","35:00–37:30　화면 29 · 2/3　“손님이 부탁한 잔을 다시 골라 볼까요?”","35:00–37:30　화면 29 · 3/3　“주문과 일치하는 말은 무엇인가요?”"],"steps":3,"coach":["기대 반응　거품 적게라고 적힌 잔을 찾아요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　메뉴와 온도 다음에 있는 부탁을 읽어요.","다시 묻기　준비 표시의 마지막 말은 무엇인가요?","3·13차시 연결　준비 표시의 위치를 바꿨습니다. 이전 선택이 없어도 지금 선택을 존중합니다. 응답이 없으면 첫 기록을 가리고 시범만 보입니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["SCA · 우유 거품","https://sca.coffee/sca-news/coffee-decoded-22-microfoam-milk"],["3차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson03.html"],["13차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson13.html"]]},{"id":"L16-30","lesson":16,"version":1,"subject":"전공과 커피교육","period":"37:30–40:00","type":"lesson","title":"건네기 전 확인","cues":["이대로 손님에게 건네도 될까요?","손님께 어떻게 말씀드릴까요?","마지막으로 주문과 준비 표시를 비교해 볼까요?"],"expected":"맞으면 안내하고 다르면 멈춘 뒤 담당자에게 알려요.","origin":"13","role":"scene","notes":["37:30–40:00　화면 30 · 1/3　“이대로 손님에게 건네도 될까요?”","37:30–40:00　화면 30 · 2/3　“손님께 어떻게 말씀드릴까요?”","37:30–40:00　화면 30 · 3/3　“마지막으로 주문과 준비 표시를 비교해 볼까요?”"],"steps":3,"coach":["기대 반응　맞으면 안내하고 다르면 멈춘 뒤 담당자에게 알려요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　준비 표시가 손님의 부탁과 같은지 확인해요.","다시 묻기　확인한 뒤에는 어떤 말을 할까요?","13차시 연결　직업생활 적용입니다. 같은 뜻의 다른 표현도 인정합니다. 담당자가 바로잡은 뒤 요청을 다시 확인해야 전달할 수 있습니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["SCA · 우유 거품","https://sca.coffee/sca-news/coffee-decoded-22-microfoam-milk"],["13차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson13.html"]]},{"id":"L16-31","lesson":16,"version":1,"subject":"전공과 커피교육","period":"40:00–42:00","type":"lesson","title":"열매에서 한 잔까지","cues":["설명할 수 있는 장면을 하나 골라 볼까요?","첫 시간의 빨간 열매부터 손님이 고른 메뉴까지, 내가 설명할 수 있는 과정을 하나 골라 보자."],"expected":"씨를 볶아 원두가 된다고 설명해요.","origin":"1·3·8·9·11","role":"scene","notes":["40:00–42:00　화면 31 · 1/2　“설명할 수 있는 장면을 하나 골라 볼까요?”","40:00–42:00　화면 31 · 2/2　“첫 시간의 빨간 열매부터 손님이 고른 메뉴까지, 내가 설명할 수 있는 과정을 하나 골라 보자.”"],"steps":2,"coach":["기대 반응　씨를 볶아 원두가 된다고 설명해요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　사진 한 장에서 출발해요.","다시 묻기　그 장면에서 커피는 어떻게 바뀌나요?","1·3·8·9·11차시 연결　네 개념을 잇는 복습입니다. 향미는 여러 시점에 살펴볼 수 있습니다. 설명 가능한 장면 하나를 관찰합니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["ICO · 수확 이후 가공과 선별","https://ico.org/documents/cy2024-25/coffee-development-report-2022-23.pdf#page=55"],["NCA · 로스팅과 수분 변화","https://www.aboutcoffee.org/beans/roasts/"],["La Marzocco · GS3 사용 및 관리 예시","https://au.lamarzocco.com/wp-content/uploads/2023/09/MAN.2.1.02_GS3_EN_V2.0_ONLINE.pdf#page=19"],["1차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson01.html"],["3차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson03.html"],["8차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson08.html"],["9차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson09.html"],["11차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson11.html"]]},{"id":"L16-32","lesson":16,"version":1,"subject":"전공과 커피교육","period":"42:00–45:00","type":"lesson","title":"내가 고른 두 문장","cues":["내가 잘한 일은 무엇인가요?","다음에는 어떤 일을 연습할까요?","내가 고른 두 문장을 읽어 볼까요?"],"expected":"잘한 일과 연습할 일을 하나씩 말하거나 가리켜요.","origin":"1·8·13","role":"scene","notes":["42:00–45:00　화면 32 · 1/3　“내가 잘한 일은 무엇인가요?”","42:00–45:00　화면 32 · 2/3　“다음에는 어떤 일을 연습할까요?”","42:00–45:00　화면 32 · 3/3　“내가 고른 두 문장을 읽어 볼까요?”"],"steps":3,"coach":["기대 반응　잘한 일과 연습할 일을 하나씩 말하거나 가리켜요.","처음에는 7초 이상 기다리고 말하거나 가리키거나 누르게 합니다. 도움이 필요하면 두 보기부터 비교합니다. 단서　같은 내용을 두 번 골라도 좋아요.","다시 묻기　바꾸고 싶은 말이 있나요?","1·8·13차시 연결　기다렸다가 입력합니다. 시범은 개인 선택에 넣지 않습니다. 이 창의 활동을 학생별 성취로 단정하지 않습니다. 여기서 16차시를 마칩니다."],"sources":[["한국커피협회 · 2급 시험규정","https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=630"],["예상문제집 개정 7판 · 공개 목차","https://www.yes24.com/product/goods/186029895"],["1차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson01.html"],["8차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson08.html"],["13차시 · 수업 자료","https://yangpa11.github.io/coffee/lesson13.html"]]}],"home":"https://yangpa11.github.io/coffee/","build":"P4 0.4.0 · 14/15 e57f27f6 · 13 0b6c56a2 · 지침 339 · 교육과정 v2 / review v1","id":"lesson16","version":"fe087fe0551bead85eee"},media={"r96":{"title":"Colombian_red_coffee_beans.jpg","source":"https://commons.wikimedia.org/wiki/File:Colombian_red_coffee_beans.jpg","author":"Felipe Quijano","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","size":[1267,1900],"originalSize":[1920,2880],"alt":"빨간 커피 체리","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-01"],"catalogId":"l14_r96","url":"assets/coffee/beans/l14-r96-a44fbeaaccc2.webp?v=a44fbeaaccc2e0be"},"U68":{"source":"https://commons.wikimedia.org/wiki/File:Close-up_of_Woman_Holding_Coffee_Cup_at_Cafe_(28217840617).jpg","alt":"손에 들고 있는 라테에 우유를 붓는 모습","author":"Chevanon Photography","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"수업용 WebP 변환 및 화면 맞춤","pages":["L16-01"],"catalogId":"l13_U68","url":"assets/coffee/culture/l13-U68-241dd1875cff.webp?v=241dd1875cff85c0"},"r20":{"title":"75_degrees_green_coffee.png","source":"https://commons.wikimedia.org/wiki/File:75_degrees_green_coffee.png","author":"Dan Bollinger","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","size":[1400,1400],"originalSize":[1400,1400],"alt":"생두","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-28","L16-02","L16-17"],"catalogId":"l14_r20","url":"assets/coffee/roasting/l14-r20-86af633e02eb.webp?v=86af633e02ebb997"},"r14":{"title":"425_degrees_city_roast_coffee.png","source":"https://commons.wikimedia.org/wiki/File:425_degrees_city_roast_coffee.png","author":"Dan Bollinger","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","size":[1400,1400],"originalSize":[1400,1400],"alt":"갈색원두","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-02"],"catalogId":"l14_r14","url":"assets/coffee/roasting/l14-r14-f8f072a590b7.webp?v=f8f072a590b7b56b"},"grinders42":{"title":"Just_Grind_it_Out_(Unsplash).jpg","source":"https://commons.wikimedia.org/wiki/File:Just_Grind_it_Out_(Unsplash).jpg","author":"Nathan Dumlao nate_dumlao","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","alt":"호퍼에 원두를 붓는 장면","changes":"수업용 크기 조절·WebP 변환","pages":["L16-05","L16-28"],"catalogId":"l16_grinders42","url":"assets/coffee/equipment/l16-grinders42-8b18986786d0.webp?v=8b18986786d0bef7"},"M199":{"source":"https://commons.wikimedia.org/wiki/File:Pulling_an_espresso_shot_closeup.jpg","alt":"추출 중인 에스프레소","author":"HungryHuy","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","changes":"WebP 변환 · 화면에 맞게 크기 조절","pages":["L16-02","L16-31"],"catalogId":"l16_M199","url":"assets/coffee/equipment/l16-M199-0d70b4da15e2.webp?v=0d70b4da15e22f13"},"A125":{"source":"https://commons.wikimedia.org/wiki/File:Latte_art_1_2018-11-11.jpg","alt":"우유로 잎 모양을 그린 한 잔","author":"FASTILY","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","changes":"실사진 · WebP 변환, 화면에 맞게 표시","pages":["L16-03","L16-29","L16-30","L16-32"],"catalogId":"l16_A125","url":"assets/coffee/extraction/l16-A125-fbecc0a3405b.webp?v=fbecc0a3405b103b"},"ch":{"title":"Coffee_arabica_cherry.jpg","source":"https://commons.wikimedia.org/wiki/File:Coffee_arabica_cherry.jpg","author":"Roger Burger","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","size":[2200,1650],"originalSize":[3968,2976],"alt":"빨갛게 익은 커피 열매","path":"assets/coffee/culture/menu-ch.webp","changes":"수업용 WebP 변환","pages":["L16-31"],"catalogId":"ch","url":"assets/coffee/culture/menu-ch.webp?v=e509801702bdb941"},"e51":{"title":"The_start_of_your_morning_coffee_(5984450578).jpg","source":"https://commons.wikimedia.org/wiki/File:The_start_of_your_morning_coffee_%285984450578%29.jpg","author":"DFID - UK Department for International Development","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","size":[2200,1467],"originalSize":[3888,2592],"alt":"에티오피아에서 열매를 따는 모습","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-04","L16-28"],"catalogId":"tree4_e51","url":"assets/coffee/beans/tree4_e51.webp?v=add2266ff1b7a0bd"},"Es5":{"title":"Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg","source":"https://commons.wikimedia.org/wiki/File:Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg","author":"massage-techniques","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","size":[1425,1900],"originalSize":[3024,4032],"alt":"그라인더와 원두","changes":"수업용 크기 조정 · WebP 변환 · 원본과 같은 조건","pages":["L16-02","L16-09"],"catalogId":"l16_Es5","url":"assets/coffee/equipment/l16-Es5-0730f02c2b20.webp?v=0730f02c2b20a3f8"},"E48":{"source":"https://commons.wikimedia.org/wiki/File:Just_before_pulling_an_espresso_shot.jpg","alt":"왼쪽의 에스프레소 머신과 오른쪽의 그라인더","author":"massage-techniques","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","changes":"수업용 WebP 변환 및 화면 맞춤","pages":["L16-05","L16-28"],"catalogId":"l13_E48","url":"assets/coffee/equipment/l13-E48-f571a886bd76.webp?v=f571a886bd76e726"},"spice":{"title":"Cinnamomum_verum_spices.jpg","source":"https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg","author":"Simon A. Eugster","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","size":[2200,1261],"originalSize":[4816,2760],"alt":"계피","changes":"수업용 크기 조정 · WebP 변환 · 원본과 같은 조건","pages":["L16-06","L16-28","L16-09"],"catalogId":"l16_spice","url":"assets/coffee/sensory/l16-spice-0162fbca9ced.webp?v=0162fbca9ceddfcf"},"Toast1":{"title":"Toast-2.jpg","source":"https://commons.wikimedia.org/wiki/File:Toast-2.jpg","author":"Rainer Z ...","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","size":[1991,1822],"originalSize":[1991,1822],"alt":"구운 빵","changes":"수업용 크기 조정 · WebP 변환 · 원본과 같은 조건","pages":["L16-06","L16-28"],"catalogId":"l16_Toast1","url":"assets/coffee/sensory/l16-Toast1-80735ccb1e10.webp?v=80735ccb1e1060f1"},"filters33":{"title":"Hario_V60_dripper_(30519007832).jpg","source":"https://commons.wikimedia.org/wiki/File:Hario_V60_dripper_(30519007832).jpg","author":"Olgierd Rudak from Wrocław, Poland / Polska","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","alt":"잔 위에 얹은 드리퍼","changes":"수업용 크기 조절·WebP 변환","pages":["L16-08","L16-28"],"catalogId":"l15_filters33","url":"assets/coffee/equipment/l15-filters33-0695b4f7e502.webp?v=0695b4f7e5028d27"},"presses0":{"title":"French_press_2020.jpg","source":"https://commons.wikimedia.org/wiki/File:French_press_2020.jpg","author":"KoeppiK","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","alt":"프렌치프레스 전체 모습","changes":"수업용 크기 조절·WebP 변환 · 원본과 같은 조건","pages":["L16-08","L16-28"],"catalogId":"l15_presses0","url":"assets/coffee/equipment/l15-presses0-2d2e4f239c56.webp?v=2d2e4f239c56c9bd"},"r22":{"title":"A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg","source":"https://commons.wikimedia.org/wiki/File:A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg","author":"Jameswasswa","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","alt":"원두를 볶는 로스터","changes":"수업용 크기 조절·WebP 변환 · 원본과 같은 조건","size":[1850,1234],"pages":["L16-10","L16-28","L16-31","L16-32"],"catalogId":"l14_r22","url":"assets/coffee/roasting/l14-r22-db07489853b8.webp?v=db07489853b83945"},"r21":{"title":"A_Toper_coffee_roasting_machine.jpg","source":"https://commons.wikimedia.org/wiki/File:A_Toper_coffee_roasting_machine.jpg","author":"Robert-brook","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/deed.en","size":[1425,1900],"originalSize":[1536,2048],"alt":"드럼로스터","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-10","L16-28"],"catalogId":"l14_r21","url":"assets/coffee/roasting/l14-r21-7c3509d79484.webp?v=7c3509d794848904"},"am":{"title":"Caffè_americano_in_the_Philippines.jpg","source":"https://commons.wikimedia.org/wiki/File:Caff%C3%A8_americano_in_the_Philippines.jpg","author":"Ramon FVelasquez","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","size":[2200,1650],"originalSize":[4608,3456],"alt":"아메리카노","path":"assets/coffee/culture/menu-am.webp","changes":"수업용 WebP 변환","pages":["L16-11","L16-28"],"catalogId":"am","url":"assets/coffee/culture/menu-am.webp?v=1e97a15fde8cfac6"},"a5":{"title":"Open_coffee_cherry.jpg","source":"https://commons.wikimedia.org/wiki/File:Open_coffee_cherry.jpg","author":"Roger Burger","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/deed.en","size":[2200,1650],"originalSize":[3968,2976],"alt":"붉은 껍질을 벌려 꺼낸 씨","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-12","L16-28","L16-32"],"catalogId":"tree4_a5","url":"assets/coffee/beans/tree4_a5.webp?v=99e66cf47822c704"},"tree4_f80":{"title":"Coffee_cherry_cross_section.JPG","source":"https://commons.wikimedia.org/wiki/File:Coffee_cherry_cross_section.JPG","author":"Michael.C.Wright","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","size":[1280,984],"originalSize":[1280,984],"alt":"손가락 위에 놓인 커피 열매 단면","path":"assets/coffee/beans/tree4_f80.webp","changes":"수업용 WebP 변환","used":["04"],"pages":["L16-12","L16-28"],"catalogId":"tree4_f80","url":"assets/coffee/beans/tree4_f80.webp?v=f140aae05b743c97"},"Co5":{"title":"Coffee_Cupping-2.jpg","source":"https://commons.wikimedia.org/wiki/File:Coffee_Cupping-2.jpg","author":"Visitor7","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","size":[2200,1466],"originalSize":[3367,2244],"alt":"커핑 평가자의 손","changes":"수업용 크기 조정 · WebP 변환 · 원본과 같은 조건","pages":["L16-13","L16-28","L16-31"],"catalogId":"l16_Co5","url":"assets/coffee/sensory/l16-Co5-a05196ccacd3.webp?v=a05196ccacd3b7f0"},"Co6":{"title":"Coffee_Cupping-3.jpg","source":"https://commons.wikimedia.org/wiki/File:Coffee_Cupping-3.jpg","author":"Visitor7","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","size":[2200,1466],"originalSize":[2975,1983],"alt":"커핑 스푼","changes":"수업용 크기 조정 · WebP 변환 · 원본과 같은 조건","pages":["L16-13","L16-28"],"catalogId":"Co6","url":"assets/coffee/sensory/Co6.webp?v=1d42db6b3777e349"},"E30":{"source":"https://commons.wikimedia.org/wiki/File:Espresso_machine_filter_baskets.jpg","alt":"바스켓 세 개","author":"massage-techniques","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","changes":"WebP 변환 · 화면에 맞게 크기 조절","pages":["L16-14","L16-28","L16-15"],"catalogId":"l16_E30","url":"assets/coffee/equipment/l16-E30-add99428d033.webp?v=add99428d03354d1"},"E62":{"source":"https://commons.wikimedia.org/wiki/File:Portafilter_on_a_tamping_mat.jpg","alt":"포터필터와 바스켓","author":"massage-techniques","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","changes":"WebP 변환 · 화면에 맞게 크기 조절","size":[2100,1575],"pages":["L16-14","L16-28"],"catalogId":"l11_E62","url":"assets/coffee/equipment/l11-E62.webp?v=a53d30cbccee213e"},"d25":{"title":"Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg","source":"https://commons.wikimedia.org/wiki/File:Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg","author":"Tarrazu at en.wikipedia","license":"Public domain","licenseUrl":"","size":[1600,1200],"originalSize":[1600,1200],"alt":"두 상태의 커피를 펼친 건조대","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-16","L16-28"],"catalogId":"l14_d25","url":"assets/coffee/beans/l14-d25-a3e18d4110ae.webp?v=a3e18d4110ae5861"},"d9":{"title":"Coffee_beans_drying_at_Fairview_Estate,_Kiambu,_KE.jpg","source":"https://commons.wikimedia.org/wiki/File:Coffee_beans_drying_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg","author":"Daniel Case","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","size":[2200,1468],"originalSize":[7360,4912],"alt":"과육을 벗긴 커피 건조대","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-16","L16-28"],"catalogId":"l14_d9","url":"assets/coffee/beans/l14-d9-7846f2c72ad3.webp?v=7846f2c72ad3bb50"},"r17":{"title":"460_degrees_french_roast_coffee.png","source":"https://commons.wikimedia.org/wiki/File:460_degrees_french_roast_coffee.png","author":"Dan Bollinger","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","size":[1400,1400],"originalSize":[1400,1400],"alt":"짙은갈색원두","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-28","L16-17"],"catalogId":"l14_r17","url":"assets/coffee/roasting/l14-r17-a4f7ab8173b8.webp?v=a4f7ab8173b8b174"},"r10":{"title":"385_degrees_cinnamon_roast_coffee.png","source":"https://commons.wikimedia.org/wiki/File:385_degrees_cinnamon_roast_coffee.png","author":"Dan Bollinger","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","size":[1400,1400],"originalSize":[1400,1400],"alt":"연갈색원두","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-17","L16-28"],"catalogId":"l14_r10","url":"assets/coffee/roasting/l14-r10-93af428b1d4f.webp?v=93af428b1d4fb93c"},"W0":{"source":"https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg","alt":"흐르는 물 옆에서 비누로 씻는 두 손","author":"Lars Klintwall Malmqvist (Larsklintwallmalmqvist)","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/","changes":"수업용 WebP 변환 및 화면 맞춤","size":[1843,1920],"pages":["L16-18","L16-28"],"catalogId":"l14_W0","url":"assets/coffee/culture/l14-W0-d192e0535a28.webp?v=d192e0535a287ecb"},"K20":{"source":"https://commons.wikimedia.org/wiki/File:Microfibre_cloth.jpg","alt":"접어 놓은 행주","author":"Polyesterchen","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/","changes":"수업용 WebP 변환 및 화면 맞춤","pages":["L16-18","L16-28"],"catalogId":"l13_K20","url":"assets/coffee/equipment/l13-K20-5a13fb354c0a.webp?v=5a13fb354c0a11a1"},"Co9":{"title":"Fancy_a_cupper.jpg","source":"https://commons.wikimedia.org/wiki/File:Fancy_a_cupper.jpg","author":"DFID - UK Department for International Development","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","alt":"향을 살피는 평가자","changes":"수업용 크기 조절·WebP 변환","pages":["L16-20","L16-28"],"catalogId":"l15_Co9","url":"assets/coffee/sensory/l15-Co9-b653c24d88a8.webp?v=b653c24d88a875bd"},"Co2":{"title":"CATACION_VALDESIA.jpg","source":"https://commons.wikimedia.org/wiki/File:CATACION_VALDESIA.jpg","author":"Rpdecamps","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","size":[2200,1459],"originalSize":[2256,1496],"alt":"커핑 평가","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-20","L16-28"],"catalogId":"Co2","url":"assets/coffee/sensory/Co2.webp?v=fbca5925e8162e2f"},"E36":{"source":"https://commons.wikimedia.org/wiki/File:Espresso_shot.jpg","alt":"잔에 떠 있는 크레마","author":"massage-techniques","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","changes":"WebP 변환 · 화면에 맞게 크기 조절","pages":["L16-28","L16-22","L16-27"],"catalogId":"l11_E36","url":"assets/coffee/extraction/l11-E36.webp?v=7640ad46330b2cf2"},"R":{"source":"https://commons.wikimedia.org/wiki/File:Classic_Cappuccino.jpg","alt":"풍성한 거품을 올린 카푸치노","author":"Jazzbobrown","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/","changes":"실사진 · WebP 변환, 화면에 맞게 표시","pages":["L16-28","L16-22"],"catalogId":"l13_R","url":"assets/coffee/culture/l13-R-ab720ea7930b.webp?v=ab720ea7930bd871"},"P":{"source":"https://commons.wikimedia.org/wiki/File:Cappuccino_milk_froth.jpg","alt":"커피에 우유 거품을 올리는 모습","author":"Christos Andrews","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","changes":"실사진 · WebP 변환, 화면에 맞게 표시","pages":["L16-22","L16-28"],"catalogId":"l15_P","url":"assets/coffee/extraction/l15-P-e7a4c07998db.webp?v=e7a4c07998db6de6"},"g31":{"title":"The_shape,_colour_and_odour_of_beans.jpg","source":"https://commons.wikimedia.org/wiki/File:The_shape%2C_colour_and_odour_of_beans.jpg","author":"DFID - UK Department for International Development","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","size":[2200,1467],"originalSize":[3840,2560],"alt":"손에 올린 생두","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-28","L16-23","L16-27"],"catalogId":"l14_g31","url":"assets/coffee/beans/l14-g31-492967ca64d3.webp?v=492967ca64d38831"},"a7":{"title":"Green_arabica_coffee_beans.jpg","source":"https://commons.wikimedia.org/wiki/File:Green_arabica_coffee_beans.jpg","author":"Roger Burger","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/deed.en","size":[1425,1900],"originalSize":[2976,3968],"alt":"볶기 전 아라비카 생두","changes":"기존 차시의 수업용 WebP 사본 · 화면에 맞춰 표시","pages":["L16-28","L16-23"],"catalogId":"tree4_a7","url":"assets/coffee/beans/tree4_a7.webp?v=3c66878552f12278"},"B3":{"source":"https://commons.wikimedia.org/wiki/File:Steamed_milk.jpg","alt":"스팀을 넣는 동안 보이는 공기 방울","author":"Original uploader was Tijuana Brass at en.wikipedia","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","changes":"실사진 · WebP 변환, 화면에 맞게 표시","pages":["L16-24","L16-28"],"catalogId":"l16_B3","url":"assets/coffee/equipment/l16-B3-d9617620b2ad.webp?v=d9617620b2ad0e35"},"B4":{"source":"https://commons.wikimedia.org/wiki/File:Steaming_(3532381449).jpg","alt":"머신의 스팀 완드와 피처","author":"Kenny Louie from Vancouver, Canada","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","changes":"실사진 · WebP 변환, 화면에 맞게 표시","pages":["L16-24","L16-28"],"catalogId":"l15_B4","url":"assets/coffee/equipment/l15-B4-25a3b6fd8b38.webp?v=25a3b6fd8b38a633"},"roast":{"title":"Roasted Coffee Beans Texture.jpg","source":"https://commons.wikimedia.org/wiki/File:Roasted_Coffee_Beans_Texture.jpg","author":"freestock.ca","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","alt":"볶은 원두","changes":"수업용 크기 조절·WebP 변환 · 원본과 같은 조건","size":[1760,1173],"pages":["L16-25","L16-28","L16-27"],"catalogId":"l14_roast","url":"assets/coffee/beans/l14-roast-4c608eb855fd.webp?v=4c608eb855fddc04"},"tree4_pack39":{"title":"Supermarket_Coffee_Bags.jpg","source":"https://commons.wikimedia.org/wiki/File:Supermarket_Coffee_Bags.jpg","author":"Jmcronald","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","size":[1600,1143],"originalSize":[1600,1143],"alt":"진열된 여러 종류의 커피 봉투","path":"assets/coffee/beans/tree4_pack39.webp","changes":"수업용 WebP 변환","used":["04"],"pages":["L16-25","L16-28","L16-09"],"catalogId":"tree4_pack39","url":"assets/coffee/beans/tree4_pack39.webp?v=1c750040de4e6400"}};
+function fitLesson(){
+ const ratio=Math.min(document.documentElement.clientWidth/1920,document.documentElement.clientHeight/1080);
+ document.documentElement.style.setProperty('--fit',String(ratio||1));
+}
+fitLesson();
+window.addEventListener('resize',fitLesson);
+window.addEventListener('pageshow',fitLesson);
+document.addEventListener('fullscreenchange',fitLesson);
+if(window.visualViewport)window.visualViewport.addEventListener('resize',fitLesson);
+
+const $=id=>document.getElementById(id),pg=$('page'),dialog=$('popup'),inside=$('inside');
+const one=(q,r=pg)=>r.querySelector(q),all=(q,r=pg)=>Array.from(r.querySelectorAll(q));
+function alignLines(root){
+ const range=document.createRange();
+ for(let el of root.querySelectorAll('.line16,.panelD>.btn10,.revD button,.goalD,.bodyD,.largeD,.itemText,.summaryD,.quote13,.prompt13,.questionTxt,.plate13,.guide13,.prompt12,.say,.copy12,.ttl,.lead,.cap,.msg,.opt10>div:not(.nr),.caption11,.detail,.headline,h1:not(.herocopy h1),.prompt,.memo,.subline,.foot>div,.quiet,.caption,.opt span,.words p,.extra,.story p,.pad p,.band,#inside p,#inside h3')){
+  if(el.querySelector('img,svg,button')||!el.textContent.includes(' '))continue;
+  const breaks=el.querySelectorAll('br.auto');
+  if(breaks.length){breaks.forEach(b=>b.replaceWith(' '));el.normalize()}
+  if(el.querySelector('br'))continue;
+  const rows=()=>{range.selectNodeContents(el);let groups=[];for(let rect of range.getClientRects()){if(rect.width<.5)continue;let g=groups.find(r=>Math.abs(r.y-rect.top)<3);if(!g){g={y:rect.top,l:rect.left,r:rect.right};groups.push(g)}g.l=Math.min(g.l,rect.left);g.r=Math.max(g.r,rect.right)}return groups.map(g=>g.r-g.l)};
+  let rr=rows();if(rr.length!==2||rr[0]<rr[1])continue;
+  let all=el.textContent,candidates=[],j=0,it=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
+  for(let node=it.nextNode();node;node=it.nextNode()){for(let p=0;p<node.length;p++)if(node.data[p]===' ')candidates.push([node,p,Math.abs(j+p-all.length*.415)]);j+=node.length}
+  for(let [node,p] of candidates.sort((x,y)=>x[2]-y[2])){
+   let prev=node.data;if(prev[p]!==' ')continue;
+   let br=document.createElement('br');br.className='auto';let right=node.splitText(p+1);node.data=node.data.slice(0,-1);right.before(br);let w=rows();
+   if(w.length===2&&w[0]<w[1]&&w[0]>.26*w[1])break;
+   br.remove();right.remove();node.data=prev
+  }
+ }
+}
+let timer;
+window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(()=>{alignLines(pg);if(dialog.open)alignLines(dialog)},130)});
+
+let guided=true, enabled=!matchMedia('(prefers-reduced-motion: reduce)').matches,playing=[],lock=0
+const pages=data.pages, historyStack=[],seen=new Set(), exposed=new Set(), answers={}, chosen={},done={}
+let i=0,k=0,resume=null,reversing=false
+const current=()=>pages[i], point=()=>[i,k], key=()=>current().scene?.[k].id || current().id+'-'+(k+1)
+const el=(tag,text='',cls='',parent=pg)=>{
+ const a=document.createElement(tag)
+ a.className=cls;a.textContent=text;parent.append(a);return a
+}
+function button(text,fn,parent,cls='action'){
+ const b=el('button',text,cls,parent)
+ b.onclick=fn;return b
+}
+function show(title,write){
+ $('dtitle').textContent=title; inside.replaceChildren();write()
+ dialog.showModal();dialog.scrollTop=0;alignLines(dialog)
+}
+
+// history records the sequential return anchor, never the student's answers.
+const visits=new Set()
+const locked=()=>performance.now()<lock
+function jump(j,t=0,reverse=false,anchor=resume){
+ if(!pages[j]||t<0||t>=pages[j].steps)return
+ if(dialog.open)dialog.close()
+ if(!reverse)historyStack.push([...point(),resume])
+ const prior=point(), before=enabled?captureMotion():null
+ halt()
+ i=j;k=t;resume=anchor;reversing=reverse
+ paint()
+ const duration=playTransition(before,prior)
+ lock=performance.now()+(enabled?duration:90)
+ pg.focus({preventScroll:true})
+ const frame=current().scene?.[k]
+ const returned=frame?.overview&&prior[0]===i?frame.nodes.find(n=>n.to===prior[1]):null
+ const focus=returned?.id||frame?.focus
+ if(focus)one('[data-node="'+focus+'"]')?.focus({preventScroll:true})
+}
+function back(){
+ if(reversing&&locked())return
+ if(historyStack.length){
+  const [j,t,r]=historyStack.pop()
+  jump(j,t,true,r)
+ }
+}
+function detour(j,t=0){
+ if(locked()||j===i&&t===k)return
+ jump(j,t,false,resume||point())
+}
+function restore(){
+ if(resume)jump(...resume,false,null)
+}
+function goToPage(j){jump(j,0,false,null)}
+function endPage(){return i+1<pages.length?[i+1,0]:null}
+function forward(){if(locked())return;if(resume)return restore();const d=target();if(d)jump(...d)}
+$('course').textContent=data.title
+$('home').href=data.home
+$('home').hidden=!data.home
+$('atlas').hidden=!pages.some(q=>q.point||q.type==='map')
+function paint(){
+ const p=current()
+ pg.replaceChildren();pg.className='';pg.removeAttribute('style');pg.scrollTop=pg.scrollLeft=0;pg.dataset.stop=key()
+ const ordinal=(i+1)+' / '+pages.length
+ if($('num').textContent!==ordinal)$('num').textContent=ordinal
+ $('bar').style.width=100*(i+1)/pages.length+'%'
+ $('book').classList.toggle('active',['quiz','steps','cards'].includes(p.type)||!!p.interactive||!!p.cases||!!p.reveal)
+ if($('method').getAttribute('aria-pressed')!==String(guided)||!$('method').textContent){
+  $('method').textContent=guided?'순차 진행':'자유 탐색'
+  $('method').setAttribute('aria-pressed',guided)
+ }
+ $('prev').disabled=!historyStack.length
+ $('resume').hidden=!resume
+ $('next').disabled=!target()
+ visits.add(key())
+ render(p)
+ 
+ designPage(p);alignLines(pg)
+}
+$('method').onclick=()=>{halt();lock=0;guided=!guided;paint()}
+$('prev').onclick=back;$('next').onclick=forward;$('resume').onclick=restore
+$('atlas').textContent=data.atlasLabel||'전체 지도'
+$('atlas').onclick=()=>current().point?(k?jump(i):back()):current().type==='map'?back():detour(
+ pages.some(q=>q.point)?pages.findIndex(q=>q.point):Math.max(pages.findLastIndex((q,j)=>q.type==='map'&&j<=i),pages.findIndex(q=>q.type==='map')))
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
+$('close').onclick=()=>dialog.close()
+$('toc').onclick=()=>show('목차',()=>{
+ halt();lock=0
+ const list=el('div','','toclist',inside)
+ pages.forEach((p,j)=>button((j+1)+'　'+p.title,()=>goToPage(j),list,j===i?'on':''))
+ if(data.assessment||pages.some(page=>page.type==='quiz'))button('문제은행 · 오답 기록',shelf,inside,'review')
+})
+document.addEventListener('keydown',e=>{
+ if(e.target.type==='range'&&['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return; if(e.repeat){if(['Enter',' ','ArrowRight','ArrowLeft','PageDown','PageUp'].includes(e.key))e.preventDefault();return}
+ if(e.target.matches?.('textarea,select,[contenteditable=true]'))return
+ if(e.ctrlKey||e.altKey||e.metaKey)return
+ if(e.code==='KeyN'){
+  if(dialog.open)return dialog.close()
+  return show('강의자 노트',()=>{
+   el('h3',current().title,'',inside);el('p',current().scene?.[k].note||current().notes?.[k]||current().note,'',inside)
+   addNote()
+   for(const line of current().coach)el('p',line,'coach12',inside)
+   if(current().sources?.length||data.references&&(i===0||i===pages.length-1)){
+    el('h3','자료 출처', '',inside)
+    for(const [name,url] of current().sources?.length?current().sources:data.references){
+     const a=el('a',name,'',el('p','','',inside));a.href=url;a.target='_blank';a.rel='noopener'
+    }
+   }
+   if(current().point)el('p','지도 자료 · Natural Earth / world-atlas 110m','',inside)
+   const used=new Set()
+   for(const a of pg.querySelectorAll('img')){
+    if(used.has(a.dataset.asset))continue;used.add(a.dataset.asset)
+    const m=media[a.dataset.asset];if(!m)continue
+    const item=el('p',[m.alt,m.author,m.changes].filter(Boolean).join(' · ')+'　','',inside)
+    for(const [title,url] of [[m.license,m.licenseUrl],['원본',m.source]]){
+     if(/^https:\/\//.test(url)){const link=el('a',title+'　','',item);link.href=url;link.target='_blank';link.rel='noopener noreferrer'}
+     else el('span',(title==='원본'?url:title)+'　','',item)
+    }
+   }
+  })
+ }
+ if(dialog.open){if(["PageDown","ArrowRight"].includes(e.key)){e.preventDefault();dialog.close()}return}
+ const fn={ArrowRight:forward,PageDown:forward,ArrowLeft:back,PageUp:back,Home:()=>goToPage(0),End:()=>goToPage(pages.length-1)}[e.key]
+ if(fn){e.preventDefault();fn()}
+})
+
+const cleanups=new Set()
+function halt(){for(const f of cleanups)f();cleanups.clear();playing.forEach(x=>x.cancel());playing=[];all('.ghost,.lab-ghost',$('book')).forEach(x=>x.remove())}
+function animate(el,frames,ms=380,delay=0,pseudoElement=null){
+ if(!enabled||!el)return;
+ let a=el.animate(frames,{pseudoElement,duration:ms,delay,easing:'cubic-bezier(.25,.72,.25,1)',fill:'backwards'});playing.push(a);return a
+}
+function motionLabel(){ $('motion').textContent='전환 효과 '+(enabled?'켬':'끔');$('motion').setAttribute('aria-pressed',String(enabled));$('book').classList.toggle('still',!enabled)}
+$('motion').onclick=()=>{halt();lock=0;enabled=!enabled;motionLabel()};motionLabel();
+const S={},seenParts=new Set(),db='coffee:16:review:v1'
+let persistent=true,booklog={},mock=null
+try{booklog=JSON.parse(localStorage.getItem(db)||'{}');localStorage.setItem(db,JSON.stringify(booklog))}catch{persistent=false}
+function writeLog(){try{localStorage.setItem(db,JSON.stringify(booklog))}catch{persistent=false}}
+function rec(p){return booklog[p.qid]??={subject:p.subject,lesson:p.lesson,version:p.version,trials:[],reviews:[],mocks:[]}}
+function st(){return S[i]??={manual:[],sel:null,fb:''}}
+const box=(cls='',r=pg)=>el('div','',cls,r),txt=(r,str,cls='cap')=>{let a=box(cls,r);a.innerHTML=str;return a}
+const btn=(r,s,f,cls='btn10')=>button(s,f,r,cls)
+function pic(r,id,cls=''){let a=el('img','',cls,r);a.dataset.asset=id;a.alt=media[id].alt;a.src=media[id].url;return a}
+function photo(r,id,cls=''){let a=box('photo '+cls,r);pic(a,id);return a}
+const lab=(r,s)=>txt(r,s,'lab10'),big=(r,s)=>txt(r,s,'big'),ttl=(r,s)=>txt(r,s,'ttl'),cols=(r=pg)=>box('cols',r),card=r=>box('block',r)
+function head(s,l=''){let r=box('hd');ttl(r,s);if(l)lab(r,l);return r}
+function split(id,cls=''){let a=box('pair');if(id)photo(a,id,cls);return box('textcol',a)}
+function intro(a,l,h,s){lab(a,l);ttl(a,h);txt(a,s,'lead')}
+function foot(s='',warn=false){let r=box('foot10');txt(r,s,'msg'+(warn?' warn':'')).setAttribute('role','status');return r}
+function repaint(){halt();paint()}
+
+function tag(r,s){return txt(r,s,'badge10')}
+function number(r,j){txt(r,String(j+1),'nr')}
+function opt(r,j,s,fn){let b=btn(r,'',fn,'opt10');number(b,j);txt(b,s,'');return b}
+function drag(a,id){a.draggable=true;a.ondragstart=e=>e.dataTransfer.setData('text/plain',String(id))}
+function drop(a,fn){a.ondragover=e=>e.preventDefault();a.ondrop=e=>{e.preventDefault();let d=e.dataTransfer.getData('text/plain');if(/^[012]$/.test(d))fn(+d)}}
+const qs=pages.filter(p=>p.qid),L=data.lesson,sid=Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)
+const val=(p,id=p.answer)=>p.opts[p.ids.indexOf(id)],trial=p=>rec(p).trials.filter(x=>x.session===sid),first=p=>trial(p).find(x=>x.mode==='첫 응답')
+const mod=(p=current())=>p.steps-1
+function target(){
+ const p=current(),t=st()
+ if(p.qid&&!k&&t.pass)return endPage()
+ return k<mod()?[i,k+1]:endPage()
+}
+function designPage(p){
+ $('book').classList.toggle('active',p.qid?!k&&!st().pass:!!one('button.task:not(:disabled)')||p.role==='check'&&!k)
+ if(!guided&&p.steps>1){
+ let nav=box('stopsD')
+ for(let t=0;t<p.steps;t++){let b=btn(nav,t+1,()=>t===k?null:detour(i,t),t===k?'here':visits.has(p.id+'-'+(t+1))?'was':'');b.title=(t+1)+'단계'+(t===k?' · 현재':visits.has(p.id+'-'+(t+1))?' · 확인함':'')}
+ }
+ if(!persistent)txt(pg,'이 창에만 기록','warnD')
+}
+function captureMotion(){return Array.from(pg.querySelectorAll('[data-move]'),a=>[a.dataset.move,a.getBoundingClientRect()])}
+function playTransition(old,prior){
+ if(!enabled||!old)return 0
+ let d=360,scale=$('book').getBoundingClientRect().width/1920
+ for(let [id,r] of old){
+ let a=one('[data-move="'+id+'"]');if(!a)continue
+ let q=a.getBoundingClientRect(),x=(r.left-q.left)/scale,y=(r.top-q.top)/scale
+ if(!q.width||!q.height||Math.abs(x)+Math.abs(y)+Math.abs(q.width-r.width)<1)continue
+ let ms=Math.abs(q.width-r.width)>100?880:590
+ animate(a,[{transformOrigin:'top left',transform:'translate('+x+'px,'+y+'px) scale('+r.width/q.width+','+r.height/q.height+')'},{transformOrigin:'top left',transform:'none'}],ms);d=Math.max(ms,d)
+ }
+ if(i===28&&!k&&prior[0]!==i){animate(one('.ticket'),[{clipPath:'inset(0 0 78% 0)',transform:'translateY(38%)'},{clipPath:'inset(0)',transform:'none'}],650);d=650}
+ if(prior[0]!==i&&d===360)animate(pg,[{opacity:.6,transform:'translateX('+(reversing?-18:18)+'px)'},{opacity:1,transform:'none'}],360)
+ else for(let a of all('.enterD'))animate(a,[{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],360)
+ if(prior[0]===i&&!reversing) d=Math.max(d,customMotion(prior[1])||0)
+ return d
+}
+function move(a,id){a.dataset.move=id;return a}
+function go(t){if(!locked()&&t!==k)jump(i,t)}
+function record(key,j,ok=true){
+ let t=st();(t.log??=[]).push({key,j,ok,stage:k,afterShow:!!t.showed?.[key]})
+ if(ok){t[key]=j;if(!t.manual.includes(key))t.manual.push(key)}
+}
+function action(r,s,fn,sel=false){let a=btn(r,s,()=>{if(!locked())fn()},'btn10 task '+(sel?'chosen10':'pale'));a.setAttribute('aria-pressed',String(sel));return a}
+function display(r,s,cls='largeD'){return txt(r,s,cls)}
+function panel(r){return box('panelD',r)}
+function testQ(p){
+ let t=st(),a=rec(p),showing=k>0
+ if(showing&&a.shown!==sid){a.shown=sid;writeLog()}
+ lab(pg,'바리스타 2급　·　자체 연습　　 '+p.group+'묶음　　　 '+String(p.no).padStart(2,'0')+' / '+qs.length)
+ let q=box('qTitle');clueTitle(q,p,t)
+ let r=box('examD'),left=box('refD',r);reference(left,p.ref,t)
+ let opts=box('answersD',r)
+ p.opts.forEach((s,j)=>{
+ let id=p.ids[j],b=opt(opts,j,s,()=>{
+ if(showing||t.pass||locked()||t.sel===id)return
+ let mode=a.shown===sid?'공개 후':trial(p).length?'재시도':a.hintSession===sid?'힌트 후':'첫 응답'
+ t.sel=id;t.pass=id===p.answer
+ a.trials.push({mode,id,correct:t.pass,session:sid,hint:!!t.hint,word:t.word,pin:t.pin});writeLog();repaint()
+ })
+ b.disabled=showing||!!t.pass
+ if((showing||t.pass)&&id===p.answer){b.classList.add('correct');tag(b,'✓ 정답')}
+ else if(!showing&&id===t.sel){b.classList.add('incorrect');tag(b,'다시')}
+ })
+ let m=k===2?'정답 해설　'+p.why:k?'정답 보기　어떤 말이 단서였나요?':t.pass?'정답　'+p.why:t.sel?'다시 생각해 봐요　'+p.clues[p.ids.indexOf(t.sel)]:t.hint?p.hint:''
+ let f=foot(m,!showing&&!t.pass&&t.sel!=null)
+ btn(f,'힌트',()=>{t.hint=true;t.sel=null;a.hintSession=sid;a.hints=(a.hints||0)+1;writeLog();repaint()},'btn10 pale').disabled=showing||!!t.pass||!!t.hint
+ btn(f,'다시 풀기',()=>{Object.assign(t,{hint:false,sel:null,pass:false});if(k)go(0);else repaint()},'btn10 pale')
+ btn(f,['정답 확인','해설 보기','문제 보기'][k],()=>go((k+1)%3)).disabled=!k&&!!t.pass
+}
+const groups=qs.reduce((g,p)=>{(g[p.group]??=[]).push(p);return g},{})
+const areas=[...new Set(qs.map(p=>p.area))]
+function report(a){
+ const f=a.filter(first),help=a.filter(p=>!first(p)&&trial(p).length)
+ return '스스로 '+f.length+'개　·　그중 정답 '+f.filter(p=>first(p).correct).length+'개　·　도움 후 '+help.length+'개　·　미응답 '+(a.length-f.length-help.length)+'개'
+}
+function addNote(){
+ const p=current(),t=st(),say=s=>el('p',s,'',inside)
+ if(p.qid){
+ say('이번 묶음　'+report(groups[p.group]))
+ say(p.qid+' · '+p.area+' · 자체 연습　'+p.opts.map((x,j)=>(j+1)+'번 '+(p.ids[j]===p.answer?'정답':p.clues[j])).join('　'))
+ say('이번 응답　'+(trial(p).map(x=>x.mode+' ‘'+val(p,x.id)+'’'+(x.correct?' 정답':' → '+p.clues[p.ids.indexOf(x.id)])+(x.word!=null?' / 밑줄 ‘'+p.parts[x.word]+'’':'')+(x.pin?' / 사진 지점 '+x.pin.map(Math.round).join(', ')+'%':'')).join('　')||'미기록'))
+ say('직접 짚은 단서　'+(p.parts[t.word]||'밑줄 없음')+(t.pin?' · 사진 표시':'')+'　힌트 '+(rec(p).hintSession===sid?'사용':'미사용'))
+ }
+ if(p.role==='check'||i>=26)for(let name of areas)say(name+'　'+report(qs.filter(q=>q.area===name)))
+ if(i===27){let h=extra();say('다시 묻기　'+h.retry.q+'　단서　'+h.hint);say(h.topic+'　'+h.retry.q+'　'+val(h.retry)+'　'+h.retry.why);for(let [n,u] of h.sources){let a=el('a',n,'',el('p','','',inside));a.href=u;a.target='_blank';a.rel='noopener'}}
+ if([2,28].includes(i))say(t.cup?'학생이 고른 준비 표시　'+cups[t.cup]:'학생 선택 없음')
+ if(i===29)say(mismatch()?'보류 → 기다려 달라고 안내 → 담당자에게 알림 → 거품 적게로 수정 확인 → 전달':'요청과 같은지 확인 → 따뜻한 카페라테와 거품 요청을 안내 → 전달')
+ say(key()+'　'+(guided?'순차 진행':'자유 탐색')+'　'+(persistent?'필기 기록은 이 브라우저에 저장합니다.':'이 창에만 기록합니다.')+' 활동 선택과 묶음 통계는 이 창에만 유지됩니다. 학생별 통합은 하지 않습니다.')
+}
+
+function clueTitle(r,p,t){
+ let line=box('phrase16',r)
+ p.parts.forEach((s,j)=>{
+ let a=btn(line,s,()=>{t.word=t.word===j?null:j;all('button',line).forEach((b,l)=>b.setAttribute('aria-pressed',String(l===t.word)))},'word16')
+ a.setAttribute('aria-pressed',String(j===t.word));a.title='단서 밑줄 표시 또는 취소'
+ })
+}
+function pinpoint(b,t){
+ b.classList.add('spot16');b.tabIndex=0;b.role='button';b.setAttribute('aria-label','사진에서 단서 짚기 또는 지우기')
+ const draw=()=>{one('.pin16',b)?.remove();if(t.pin){let a=box('pin16',b);a.style.left=t.pin[0]+'%';a.style.top=t.pin[1]+'%'}}
+ b.onclick=e=>{let r=b.getBoundingClientRect();let x=e.detail?100*(e.clientX-r.left)/r.width:50,y=e.detail?100*(e.clientY-r.top)/r.height:50
+ t.pin=t.pin&&Math.hypot(t.pin[0]-x,t.pin[1]-y)<5?null:[x,y];draw()}
+ b.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();b.click()}};draw()
+}
+function reference(r,s,t){
+ if(s[0]==='@'){
+ let a=box('bagD',r),arr=s.slice(1).split('/'),type=arr[0].includes('농장')||arr[0].includes('주문')?arr.shift():'원두 라벨'
+ if(type==='원두 라벨'&&[pages[6].ref,pages[6].retry.ref].includes(s)){
+  a.classList.add('origin16')
+  for(const [row,cls] of [['원두 라벨 · 교육용 예시','dimD'],...arr.map(x=>[x,'largeD'])]){
+   const line=box(cls,a)
+   for(const cell of row.split(/\s*(·)\s*/))el('span',cell,'',line)
+  }
+  return
+ }
+ txt(a,type.replace(' · 예시','')+'　·　교육용 예시','dimD');arr.forEach(x=>display(a,x));return}
+ if(['#flow','#again'].includes(s)){
+ let a=box('chartD',r),flip=s==='#again'
+ txt(a,'추출 비교　·　교육용 예시','dimD')
+ let table=el('table','','',a)
+ for(let [j,row] of [['잔','분쇄','시간','모인 양'],['가',flip?'고움':'굵음','같음',flip?'적음':'많음'],['나',flip?'굵음':'고움','같음',flip?'많음':'적음']].entries()){
+ let tr=el('tr','','',table);for(let x of row)el(j?'td':'th',x,'',tr)}
+ let cell=el('td','같은 원두와 양 · 같은 물 온도와 압력 설정','fixed16',el('tr','','',table));cell.colSpan=4;return}
+ if(s.startsWith('#order')){
+ let alt=s.endsWith('2'),z=box('paperD',r)
+ for(let [h,a] of [['손님 말씀　·　가상 매장',alt?'차가운 라테 두 잔 포장이요.':'따뜻한 라테 한 잔, 시럽은 빼 주세요.'],['직원 기록',alt?'차가운 라테 · 포장':'따뜻한 라테 · 한 잔']]){txt(z,h,'dimD');display(z,a,'line16')}return}
+ if(['#beans','#foam'].includes(s)){
+ let a=box('double16',r),foam=s==='#foam'
+ for(let [id,h] of foam?[['E36','추출 직후'],['R','우유를 더한 예']]:[['r20','볶기 전'],['r17','볶은 뒤']]){
+ let d=panel(a);photo(d,id);txt(d,h,'dimD')}
+ if(t)pinpoint(a,t);return}
+ let sample=s.startsWith('#inspect')
+ let a=photo(r,sample?s.endsWith('2')?'a7':'g31':s,'contain')
+ if(t)pinpoint(a,t)
+ if(sample){txt(r,'검사 기록　·　가상 사례','dimD');display(r,s.endsWith('2')?'나뭇가지 조각이 섞여 있었어요.':'작은 돌이 섞여 있었어요.','line16')}
+}
+const scenes=[['ch','커피 체리','열매 속 씨를 가공하고 말려 생두를 얻어요.'],['r22','로스팅','생두에 열을 가해 원두로 볶아요.'],['Co5','향미','커피에서 느낀 향과 맛을 말해요.'],['M199','추출','물로 커피 가루의 성분을 우려내요.']]
+function recall(t,c){
+ head(c,'사진으로 복습')
+ let d=cols(),set=[[['r20','생두'],['r14','볶은 원두']],[['Es5','그라인더'],['M199','에스프레소 머신']],[['r14','원두 볶기'],['Es5','원두 갈기'],['M199','커피 추출하기']]][k],id='memory'+k,sel=t[id]
+ set.forEach(([src,name],j)=>{
+ let a=btn(d,'',()=>{if(!locked()&&!t['demo'+k]){record(id,j);repaint()}},'block task'+(sel===j?' chosen16':''))
+ move(photo(a,src,k?'contain':''),src)
+ let title=box('recall16',a);number(title,j);txt(title,k===2||sel!=null||t['demo'+k]?name:'사진 '+['가','나'][j],'')
+ if(t['demo'+k]&&j===1-k){a.classList.add('correct');tag(title,'시범 정답')}else if(sel===j){a.classList.remove('chosen16');let right=k===2||sel===1-k;a.classList.add(k===2?'chosen16':right?'correct':'incorrect');tag(title,k===2?'내 선택':right?'✓ 정답':'다시')}})
+ let msg=t['demo'+k]?(k?'원두 통 아래에서 원두를 갈아요.':'볶으면 갈색이 돼요.'):sel==null?'':k===2?'어떻게 달라지는지 설명해 볼까요?':k?sel===0?'그라인더에서 원두가 가루로 나와요.':'머신에서 나오는 것은 액체예요.':sel===1?'볶으면 갈색 원두가 돼요.':'이것은 볶기 전 생두예요.'
+ let f=foot(msg||(k===1&&!t.demo0&&t.memory0!==1?'시범　앞 사진에서는 갈색이 된 쪽이 볶은 원두예요.':k===2&&!t.demo1&&t.memory1!==0?'시범　그라인더는 가루를 만들고 머신은 커피를 추출해요.':''))
+ if(k!==2){btn(f,'다시 풀기',()=>{delete t[id];delete t['demo'+k];repaint()},'btn10 pale');btn(f,'정답 확인',()=>{t['demo'+k]=true;repaint()}).disabled=!!t['demo'+k]||sel===1-k}
+}
+const cups={less:'거품 적게',usual:'거품 보통'},mismatch=()=>S[28]?.cup==='usual'
+function order(t,c,later){
+ head(c,later?'다시 만난 주문':'첫 출근')
+ let row=box('order16'),side=box('side16',row),ticket=box('ticket',side),h=box('tickethead',ticket)
+ txt(h,'주문표','');txt(h,'01','serial')
+ for(let [a,b] of [['메뉴','따뜻한 카페라테'],['수량','한 잔'],['요청','거품은 조금만']]){let r=box('line12',ticket);txt(r,a,'key12');txt(r,b,'value12')}
+ let d=panel(row)
+ if(!k){display(d,'“따뜻한 카페라테<br>한 잔, 거품은 조금만 주세요.”','quote16');return}
+ if(k===1){
+ let tray=cols(d)
+ for(let id of later?['usual','less']:['less','usual']){
+ let selected=t.cup===id,b=btn(tray,'',()=>{if(!locked()&&!t.cup){record('cup',id);repaint()}},'block task cup16 enterD'+(selected?' chosen16':''))
+ b.dataset.cup=id;b.disabled=!!t.cup;photo(b,'A125')
+ txt(b,'따뜻한 카페라테 한 잔','small16');display(b,cups[id]);txt(b,selected?'내 선택':'　','dimD')}
+ txt(d,t.cup?'선택했어요.':'준비 표시를 읽고 골라 보세요.','bodyD');return}
+ if(!later){ticket.classList.add('fold16');display(d,'마지막에 다시 펼쳐 봐요.');txt(d,t.cup?'선택했어요.':'첫 선택 없음','bodyD');return}
+ if(t.cup){
+ if(S[2]?.cup)txt(d,'처음 고른 잔　　'+cups[S[2].cup],'largeD')
+ txt(d,'다시 고른 잔　　'+cups[t.cup],'largeD')
+ }else lab(d,'교사 시범')
+ txt(d,'손님이 부탁한 잔　·　거품 적게','bodyD enterD')
+}
+function serve(t,c){
+ let bad=mismatch(),demo=!S[28]?.cup
+ head(c,'전달하기')
+ let row=cols(),station=panel(row),d=panel(row);d.classList.add('response16')
+ let tray=box('serve16',station);photo(tray,'A125','contain')
+ display(tray,'따뜻한 카페라테　·　'+cups[bad&&k<2&&!(k===1&&t.say===1)?'usual':'less'],'line16')
+ if(k===2){
+ if(bad)txt(d,'처음 준비　거품 보통 → 수정　거품 적게','line16')
+ tray.classList.add('sent16')
+ lab(d,(t.decision==null||t.say==null?'교사 시범　·　':'')+(bad?'담당자가 다시 준비했어요':'준비 확인'))
+ if(bad&&t.say==null)txt(d,'“잠시만 기다려 주세요. 주문을 다시 확인하겠습니다.”','line16')
+ display(d,'요청과 같아요.')
+ txt(d,'거품을 적게 한 따뜻한 카페라테입니다.','bodyD');return}
+ lab(d,(demo?'교사 시범 잔　·　':'')+'주문　거품 적게')
+ if(k&&bad)txt(d,t.say===1?'거품 보통 → 거품 적게':'전달을 멈추고 담당자에게 알려요.','bodyD')
+ if(k&&!bad)txt(d,'주문과 준비 표시가 같아요.','bodyD')
+ let opts=k?['거품을 적게 한 따뜻한 카페라테입니다.','잠시만 기다려 주세요. 주문을 다시 확인하겠습니다.']:['손님에게 건네도 돼요.','잠시 멈추고 다시 확인해요.']
+ let name=k?'say':'decision',z=box('picksD',d)
+ opts.forEach((s,j)=>{
+ let b=opt(z,j,s,()=>{if(!locked()){record(name,j,j===+bad);t.err=j!==+bad?name:null;repaint()}})
+ b.classList.add('task');b.disabled=t[name]!=null
+ if(t[name]===j)b.classList.add('correct');if(t.err===name&&j!==+bad)b.classList.add('incorrect')})
+ txt(d,t.err===name?'거품 요청과 준비 표시를 다시 보세요.':t[name]!=null?k?bad?'담당자가 수정했어요. ‘거품 적게’를 확인해요.':'요청을 확인했어요.':'손님께 할 말도 생각해 봐요.':'　','line16')
+}
+const checks=[
+ [['생산국','커피를 기른 나라를 찾아요.'],['냄새','코로 맡은 향을 찾아요.'],['가루','그라인더에서 나오는 것을 찾아요.']],
+ [],[['시간','두 잔을 같은 시간 동안 받았어요.'],['분쇄','가의 가루가 더 굵어요.'],['모인 양','가에 커피가 더 많이 모였어요.']],
+ [['크레마','추출할 때 커피 위에 생기는 거품이에요.'],['선별','생두 사이의 이물질을 골라내요.'],['보관','원두 봉지를 닫아 빛과 열을 피해요.']]]
+function check(p,t,c){
+ const g=p.group,z=checks[g-1],sel=t.check??0
+ head(c,g+'묶음 점검');txt(pg,report(groups[g]),'statsD')
+ let row=cols(),a=panel(row),d=panel(row)
+ if(g===3)reference(a,'#flow')
+ else if(g===2)pinpoint(photo(a,'E30','contain'),t)
+ else photo(a,g===4?['E36','g31','roast'][sel]:['tree4_pack39','spice','Es5'][sel],'contain')
+ if(k)lab(d,(g===2?t.pin:t.check!=null)?'내 단서':'교사 시범')
+ if(g===2)display(d,k?'작은 구멍으로 커피가 흘러요.':'가루를 담는 부분을 짚어 보세요.')
+ else if(!k)z.forEach(([s],j)=>action(d,s,()=>{record('check',j);repaint()},t.check===j))
+ else{display(d,z[sel][0]);txt(d,z[sel][1],'bodyD enterD')}
+}
+const pairCodes=['기록과 전설','분쇄와 추출','향과 입안의 느낌','생산국과 종류','통과와 담그기','볶기와 갈기','라테와 아메리카노','과육과 씨','향과 입안의 느낌','바스켓과 손잡이','가공 순서','색과 무게','씻기와 닦기','시간과 양','향미와 가격','크레마와 우유 거품','생두와 이물질','사용과 관리','보관 위치와 밀폐','주문과 기록']
+function candidates(){
+ let misses=qs.filter(p=>first(p)?.correct===false),count=new Map
+ for(let p of misses){let id=pairCodes[p.no-1];count.set(id,(count.get(id)||0)+1)}
+ let max=Math.max(...count.values())
+ return misses.length?misses.filter(p=>count.get(pairCodes[p.no-1])===max):[qs[1]]
+}
+function extra(){return qs.find(q=>q.qid===S[27]?.pick)||candidates()[0]}
+function revisit(t,c){
+ let p=extra(),v=p.retry,cur=(t.practice??={})[p.qid]??={},arr=candidates()
+ if(!k){
+ head(c,'추가 연습')
+ let r=cols(),a=panel(r),d=panel(r);reference(a,v.ref)
+ display(d,pairCodes[p.no-1]);txt(d,v.q,'bodyD')
+ if(arr.length>1){
+ let s=el('select','','pick16',d);s.setAttribute('aria-label','연습할 사례 선택')
+ for(let x of arr){let o=el('option',x.no+'　'+x.topic,'',s);o.value=x.qid;o.selected=x===p}
+ s.onchange=()=>{t.pick=s.value;repaint()}}
+ return}
+ head(v.q,'추가 연습')
+ let r=box('examD'),left=box('refD',r);reference(left,v.ref)
+ let opts=box('answersD',r)
+ v.opts.forEach((s,j)=>{
+ let id=v.ids[j],b=opt(opts,j,s,()=>{
+ if(!locked()){cur.id=id;(cur.trials??=[]).push(id);repaint()}
+ });b.classList.add('task');b.disabled=k===2||cur.id===v.answer
+ if((k===2||cur.id===v.answer)&&id===v.answer){b.classList.add('correct');tag(b,'정답')}
+ else if(id===cur.id){b.classList.add('incorrect');tag(b,'다시')}})
+ foot(k===2?(cur.id===v.answer?'확인　':'시범　')+v.why:cur.id?cur.id===v.answer?'맞았어요. 어떤 단서가 있었나요?':'다시 생각해 봐요. '+p.hint:'')
+}
+function recap(t,c){
+ head(k?'열매에서 손님에게 건네는 한 잔까지':c,'핵심정리')
+ let r=box('grid4 recapD')
+ scenes.forEach(([id,s,v],j)=>{
+ let a=btn(r,'',()=>{if(!locked()){record('scene',j);repaint()}},'unitD task'+(t.scene===j?' chosen16':''))
+ photo(a,id,id==='M199'?'contain':'');let z=panel(a);display(z,s);if(k||t.scene===j)txt(z,v,'summaryD enterD')})
+ if(k)txt(pg,'첫 시간의 빨간 열매부터 손님이 고른 메뉴까지, 내가 설명할 수 있는 과정을 하나 골라 보자.','closing16')
+}
+const goals=[
+ ['나는 열매 속 씨를 찾을 수 있어요.','나는 원두가 어떻게 바뀌는지 설명할 수 있어요.','나는 주문표에서 부탁한 말을 찾을 수 있어요.'],
+ ['다음에는 열매 속 씨를 찾아볼래요.','다음에는 볶기 전과 후를 비교할래요.','다음에는 거품 요청을 먼저 읽을래요.']]
+function finish(t,c){
+ head(c,'나의 다음 목표')
+ let r=cols()
+ if(k<2){
+ let a=panel(r),z=panel(r);photo(a,['a5','r22','A125'][t[k]??(k?2:1)],'contain')
+ goals[k].forEach((s,j)=>action(z,s,()=>{record(k,j);repaint()},t[k]===j))
+ txt(z,'말하거나 가리켜도 좋아요.','dimD');return}
+ for(let j of [0,1]){
+ let a=box('final16',r);lab(a,(t[j]==null?'교사 예시　·　':'내 선택　·　')+(j?'연습할 일':'잘한 일'))
+ display(a,goals[j][t[j]??(j?2:1)]);btn(a,'바꾸기',()=>go(j),'btn10 pale')}
+ let f=foot('나도 이제 예비 바리스타!')
+ btn(f,'전체 차시',()=>$('home').click(),'btn10 pale');btn(f,'처음으로',()=>goToPage(0),'btn10 pale');btn(f,'문제은행',shelf)
+}
+function render(p){
+ if(p.qid)return testQ(p)
+ let t=st(),c=p.cues[k]
+ if(p.role==='check')return check(p,t,c)
+ switch(i+1){
+ case 1:{
+ pg.classList.add('frontD')
+ let a=box('covertext');lab(a,'전공과 커피교육　·　16차시')
+ ttl(a,'나도 이제<br><em>예비 바리스타!</em>')
+ txt(a,'첫 출근, 한 잔을 맡다','say');txt(a,'섞인 문제에서 단서를 찾고<br>더 연습할 일 한 가지를 골라요.','goalD')
+ let r=box('hero12');photo(r,'r96');photo(r,'U68');break}
+ case 2:return recall(t,c)
+ case 3:case 29:return order(t,c,i===28)
+ case 28:return revisit(t,c)
+ case 30:return serve(t,c)
+ case 31:return recap(t,c)
+ case 32:return finish(t,c)
+ }
+}
+function customMotion(prev){
+ if(current().qid&&k>0){let a=one(k===1?'.correct':'.msg');animate(a,[{opacity:.55},{opacity:1}],340);return 340}
+ if(prev===1&&i===2&&k===2){animate(one('.ticket'),[{clipPath:'inset(0 0 0 0)',transform:'translateY(0)'},{clipPath:'inset(0 0 78% 0)',transform:'translateY(38%)'}],650);return 650}
+ if(i===29&&k===2&&prev===1){let a=one('.sent16')
+ if(mismatch()){a.style.visibility='visible';animate(a,[{transform:'translateX(-175px)'},{transform:'translateX(-175px)',offset:.36},{transform:'none'}],780)}
+ else animate(a,[{transform:'translateX(-175px)'},{transform:'none'}],600)
+ return mismatch()?780:600}
+}
+function missed(p){let z=rec(p);return z.trials.some(x=>!x.correct&&x.mode!=='공개 후')||z.mocks.includes(false)}
+function shelf(){
+ show(L+'차시 문제은행 · 오답노트',()=>{
+ el('p',(persistent?'이 파일의 필기 기록을 이 브라우저에 보관합니다.':'이 창을 닫으면 기록이 사라집니다.')+' 학생별로 구분하지 않습니다. 묶음 점검은 이번 수업만 집계합니다.','',inside)
+ el('p','자체 연습용입니다. 활동과 시범은 점수에 포함하지 않습니다.','',inside)
+ let r=box('bank10',inside)
+ btn(r,(mock&&!mock.submitted?'이어서 풀기 ':'모의 연습 ')+qs.length+'문항',()=>{if(!mock||mock.submitted)mock={answers:{},submitted:false};runMock()})
+ btn(r,'오답만 재도전',()=>review10(qs.filter(missed),0),'btn10 pale').disabled=!qs.some(missed)
+ if(mock?.submitted)btn(r,'최근 결과',runMock,'btn10 pale')
+ qs.forEach((p,j)=>{
+ let z=rec(p),f=first(p),line=box('bank10',inside)
+ el('p',(j+1)+'. '+p.topic+'　이번 첫 응답 '+(!f?'미기록':f.correct?'정답':'오답')+(missed(p)?'　· 오답 있음':''),'',line)
+ btn(line,'문항 보기',()=>goToPage(pages.indexOf(p)),'btn10 pale');btn(line,'재도전',()=>review10([p],0))
+ let stats=['첫 응답','재시도','힌트 후','공개 후'].map(s=>{let a=z.trials.filter(x=>x.mode===s);return s+' '+a.filter(x=>x.correct).length+'/'+a.length}).join('　')
+ el('p','누적 정답/시도　'+stats+'　힌트 '+(z.hints||0)+'회　변형 '+z.reviews.filter(Boolean).length+'/'+z.reviews.length+'　모의 '+z.mocks.filter(Boolean).length+'/'+z.mocks.length,'small10',inside).style.fontSize='24px'
+ })
+ })
+}
+function review10(list,n,answer=null){
+ const p=list[n],v=p.retry
+ show('변형 재도전　'+(n+1)+' / '+list.length,()=>{
+ el('h3',v.q,'',inside);let r=box('revD',inside);reference(box('refD',r),v.ref)
+ let z=panel(r)
+ v.opts.forEach((s,j)=>{let b=btn(z,(j+1)+'　'+s,()=>{rec(p).reviews.push(v.ids[j]===v.answer);writeLog();review10(list,n,v.ids[j])},'btn10 '+(v.ids[j]===answer?'chosen10':'pale'));b.disabled=answer===v.answer||answer===v.ids[j]})
+ if(answer!=null)el('p',v.answer===answer?'정답　'+v.why:'다시 생각해 봐요. '+p.hint,'',inside)
+ let a=box('bank10',inside);btn(a,'문제은행',shelf);if(n+1<list.length)btn(a,'다음 문제',()=>review10(list,n+1))
+ })
+}
+function runMock(){
+ show(L+'차시 모의 연습',()=>{
+ const m=mock,submitted=m.submitted,correct=p=>p.answer===m.answers[p.qid],missing=()=>qs.find(p=>!m.answers[p.qid])
+ let bar=box('bank10',inside),score=el('p','','',bar)
+ const update=()=>{score.textContent=(submitted?'연습 결과　'+qs.filter(correct).length:'선택　'+Object.keys(m.answers).length)+' / '+qs.length}
+ update()
+ if(submitted){
+ btn(bar,'문제은행',shelf)
+ for(let area of new Set(qs.map(p=>p.area))){let a=qs.filter(p=>p.area===area);el('p',area+'　'+a.filter(correct).length+' / '+a.length,'',inside)}
+ }else btn(bar,'미응답 찾기',()=>{let p=missing();if(p)focusQuestion(p);else submit.focus()})
+ let order=new Map(),focusQuestion=p=>{order.get(p).scrollIntoView({block:'center'});order.get(p).focus({preventScroll:true})}
+ for(let p of qs){
+ let h=el('h3',p.no+'. '+p.q,'',inside);h.tabIndex=-1;order.set(p,h)
+ let r=box('revD',inside);reference(box('refD',r),p.ref);let a=panel(r)
+ p.opts.forEach((s,j)=>{
+ let id=p.ids[j],b=btn(a,(submitted&&m.answers[p.qid]===id?'선택　':'')+(j+1)+'　'+s,()=>{
+ if(m.submitted)return
+ m.answers[p.qid]=id;for(let item of a.children){item.className='btn10 pale';item.setAttribute('aria-pressed','false')}b.className='btn10 chosen10';b.setAttribute('aria-pressed','true');submit.disabled=!!missing();update()
+ },'btn10 '+(m.answers[p.qid]===id?'chosen10':'pale'));b.disabled=submitted;b.setAttribute('aria-pressed',String(m.answers[p.qid]===id))
+ })
+ if(submitted)el('p',(correct(p)?'✓ 정답':'정답 '+(p.ids.indexOf(p.answer)+1)+'번　'+p.clues[p.ids.indexOf(m.answers[p.qid])])+'　'+p.why,'',inside)
+ }
+ let r=box('bank10',inside)
+ if(!submitted)btn(r,'빠진 문항으로',()=>{if(missing())focusQuestion(missing())},'btn10 pale')
+ let submit=btn(r,submitted?'문제은행으로':'제출하고 채점하기',()=>{
+ if(submitted)return shelf()
+ if(m.submitted||missing())return
+ m.submitted=true;qs.forEach(p=>{rec(p).shown=sid;rec(p).mocks.push(correct(p))});writeLog();runMock()
+ });submit.disabled=!!missing()
+ })
+}
+
+// Public web output only. A verified generation stays usable while a candidate is loading.
+let preparing=false
+function statusLabel(label,kind=''){
+ const node=$('ready')
+ node.disabled=kind!=='fail'
+ node.textContent=kind==='fail'?'↻':kind==='ok'?'✓':''
+ node.title=label;node.setAttribute('aria-label',label);node.className=kind
+}
+async function verifyResponse(response,url,isImage,decoded){
+ if(!response?.ok)throw Error('read '+url)
+ if(!isImage){
+  if(!(await response.clone().text()).includes(data.version))throw Error('version')
+  return
+ }
+ const bytes=await response.clone().arrayBuffer()
+ const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('')
+ if(hash.slice(0,16)!==new URL(url,location.href).searchParams.get('v'))throw Error('changed '+url)
+ // Only a completed generation with matching bytes may reuse a prior decode check.
+ if(decoded)return
+ const bitmap=await createImageBitmap(new Blob([bytes]));bitmap.close()
+}
+async function prepare(){
+ if(preparing)return
+ preparing=true;statusLabel('자료 준비 중')
+ try{
+  const base=new URL('./',location.href).href
+  await navigator.serviceWorker.register('./edu-worker.js',{scope:base})
+  await Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('worker timeout')),12000))])
+  if(!navigator.serviceWorker.controller)await new Promise((resolve,reject)=>{
+    navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true})
+    setTimeout(()=>navigator.serviceWorker.controller?resolve():reject(Error('control')),5000)
+  })
+  const prefix='edu:'+base+'|'+data.id+':',name=prefix+data.version
+  const cache=await caches.open(name),old=(await caches.keys()).filter(n=>n.startsWith(prefix)&&n!==name)
+  const page=location.href.split('#')[0]
+  const marker=base+'__ready__'
+  const complete=await (await cache.match(marker))?.text()===data.version
+  const pending=new Set(Object.values(media).map(m=>m.url))
+  let fetchedPage=false,failed=null
+  async function ensure(url,isImage){
+   for(let attempt=0;attempt<3;attempt++){
+    try{
+     let r=await cache.match(url),write=!r
+     if(!r&&isImage&&!attempt)for(const n of old){
+      r=await (await caches.open(n)).match(url)
+      if(r)break
+     }
+     if(!r){
+      r=await fetch(url,{cache:isImage&&!attempt?'force-cache':'reload',signal:AbortSignal.timeout(12000)})
+      if(!isImage)fetchedPage=true
+     }
+     await verifyResponse(r,url,isImage,complete&&!write)
+     if(write)await cache.put(url,r)
+     return
+    }catch(err){
+     if(complete)await cache.delete(marker)
+     await cache.delete(url)
+     if(attempt===2)throw err
+     await new Promise(res=>setTimeout(res,300*(attempt+1)))
+    }
+   }
+  }
+  await ensure(page,false)
+  // A short queue bounds peak decode memory. A detour takes priority at the next slot.
+  async function fill(){
+   while(pending.size&&!failed){
+    const priority=all('img').map(a=>media[a.dataset.asset]?.url).find(x=>pending.has(x))
+    const url=priority||pending.values().next().value
+    pending.delete(url)
+    try{await ensure(url,true)}catch(e){failed=e}
+   }
+  }
+  await Promise.all([fill(),fill()])
+  if(failed)throw failed
+  await cache.put(marker,new Response(data.version))
+  for(const pic of all('img'))if(pic.complete&&!pic.naturalWidth)pic.src=pic.src
+  // A failed upgrade can leave its HTML in the candidate cache. Retire the
+  // previous version only after an online confirmation of the current revision.
+  if(old.length&&!complete&&!fetchedPage){
+   try{
+    const fresh=await fetch(page,{cache:'reload',signal:AbortSignal.timeout(3000)})
+    await verifyResponse(fresh,page,false)
+    fetchedPage=true
+   }catch{} // The last working offline generation is still useful.
+  }
+  if(fetchedPage)for(const n of old){
+   if(await caches.match(marker,{cacheName:n}))await caches.delete(n)
+  }
+  statusLabel('오프라인 준비 완료','ok')
+ }catch(error){
+  statusLabel('오프라인 준비 실패 · 눌러서 재시도','fail')
+  $('ready').onclick=prepare
+ }finally{preparing=false}
+}
+paint()
+// Let the visible cover reach the renderer before background verification.
+// A timeout also starts preparation in a hidden or suspended animation tab.
+let started=false
+function beginPreparation(){
+ if(started)return
+ started=true
+ prepare()
+}
+const cover=one('img')
+if(cover){
+ cover.decode().catch(()=>{}).then(()=>requestAnimationFrame(()=>requestAnimationFrame(beginPreparation)))
+ setTimeout(beginPreparation,220)
+}else beginPreparation()
+
+</script></body></html>
