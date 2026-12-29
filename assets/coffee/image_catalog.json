@@ -102,7 +102,8 @@
     "alt": "레몬",
     "path": "assets/coffee/sensory/lemon.webp",
     "used": [
-      "09"
+      "09",
+      "11"
     ],
     "changes": "수업용 WebP 변환 및 크기 최적화"
   },
@@ -1105,7 +1106,11 @@
     ],
     "alt": "작은 잔에 담긴 에스프레소",
     "path": "assets/coffee/culture/menu-Es0.webp",
-    "changes": "수업용 WebP 변환"
+    "changes": "수업용 WebP 변환",
+    "used": [
+      "03",
+      "11"
+    ]
   },
   "am": {
     "title": "Caffè_americano_in_the_Philippines.jpg",
@@ -2289,6 +2294,185 @@
     "path": "assets/coffee/culture/l02-counter.webp",
     "used": [
       "06"
+    ]
+  },
+  "l11_M199": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pulling_an_espresso_shot_closeup.jpg",
+    "alt": "추출 중인 에스프레소",
+    "author": "HungryHuy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "path": "assets/coffee/extraction/l11-M199.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      1343,
+      2100
+    ]
+  },
+  "l11_M15": {
+    "source": "https://commons.wikimedia.org/wiki/File:Astoria_Calypso.jpg",
+    "alt": "두 그룹이 있는 에스프레소 머신",
+    "author": "Nicholas Gemini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "path": "assets/coffee/equipment/l11-M15.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      2100,
+      1575
+    ]
+  },
+  "l11_machines58": {
+    "title": "Espresso_machine_running.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_machine_running.jpg",
+    "author": "journeys",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "에스프레소가 잔에 떨어지는 모습",
+    "changes": "수업용 크기 조절·WebP 변환",
+    "path": "assets/coffee/extraction/l11-machines58.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      1234,
+      1850
+    ]
+  },
+  "l11_grinders19": {
+    "title": "Coffee_grinder_positioned_in_a_cafe_with_freshly_roasted_beans_ready_for_brewing.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_grinder_positioned_in_a_cafe_with_freshly_roasted_beans_ready_for_brewing.jpg",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "카페에 놓인 전동 그라인더",
+    "changes": "수업용 크기 조절·WebP 변환",
+    "path": "assets/coffee/equipment/l11-grinders19.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      1235,
+      1850
+    ]
+  },
+  "l11_grain": {
+    "title": "Does Coffee Have Terroir and How Should It Be Assessed? · Fig. 4, Foods 11 (2022) 1907",
+    "source": "https://doi.org/10.3390/foods11131907",
+    "author": "S. D. Williams, B. J. Barkla, T. J. Rose & L. Liu (2022)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "체로 크기별로 나눈 커피 입자 사진 · 그림 4",
+    "changes": "그림 4를 WebP로 변환하고 같은 배율로 각 부분 표시",
+    "path": "assets/coffee/grinding/l11-grain.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      1850,
+      1249
+    ]
+  },
+  "l11_M87": {
+    "source": "https://commons.wikimedia.org/wiki/File:Grouphead.jpg",
+    "alt": "그룹헤드 아래의 샤워스크린",
+    "author": "SimonRyan at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "path": "assets/coffee/equipment/l11-M87.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      2100,
+      1817
+    ]
+  },
+  "l11_E62": {
+    "source": "https://commons.wikimedia.org/wiki/File:Portafilter_on_a_tamping_mat.jpg",
+    "alt": "포터필터와 바스켓",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "path": "assets/coffee/equipment/l11-E62.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      2100,
+      1575
+    ]
+  },
+  "l11_E30": {
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_machine_filter_baskets.jpg",
+    "alt": "바스켓 세 개",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "path": "assets/coffee/equipment/l11-E30.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      2100,
+      1575
+    ]
+  },
+  "l11_E49": {
+    "source": "https://commons.wikimedia.org/wiki/File:Just_before_tamping_coffee.jpg",
+    "alt": "커피 가루를 담은 바스켓",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "path": "assets/coffee/extraction/l11-E49.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      2100,
+      1575
+    ]
+  },
+  "l11_E36": {
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_shot.jpg",
+    "alt": "잔에 떠 있는 크레마",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "path": "assets/coffee/extraction/l11-E36.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      2100,
+      1575
+    ]
+  },
+  "l11_E33": {
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_shot_close-up.jpg",
+    "alt": "에스프레소의 미세한 거품",
+    "author": "Deerpeter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "WebP 변환 · 화면에 맞게 크기 조절",
+    "path": "assets/coffee/extraction/l11-E33.webp",
+    "used": [
+      "11"
+    ],
+    "size": [
+      2100,
+      1400
     ]
   }
 }
