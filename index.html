@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="특수학교 전공과 커피교육 16차시 수업 목차">
+  <meta name="description" content="특수학교 전공과 커피교육 16차시 수업 목차와 바리스타 2급 필기 모의시험 10회">
   <title>커피교육 · 전체 차시</title>
   <style>
     :root {
@@ -62,7 +62,7 @@
     .intro {
       display: flex;
       flex-wrap: wrap;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
       gap: 8px 24px;
       margin-bottom: 20px;
@@ -140,6 +140,41 @@
       .lessons { grid-template-columns: 1fr; gap: 10px; }
       .lesson { min-height: 92px; }
     }
+
+    .course-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+    }
+    .exam-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 18px;
+      border-radius: 9px;
+      background: var(--coffee);
+      color: #fff9ef;
+      text-decoration: none;
+      line-height: 1.35;
+      letter-spacing: -.025em;
+    }
+    .exam-link:hover { background: #623c27; }
+    .exam-link:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+    .exam-link strong { font-size: 1.12rem; word-break: keep-all; }
+    .exam-link span { color: #f8d6af; white-space: nowrap; font-size: .95rem; font-weight: 650; }
+    .exam-link svg { flex: none; color: #f8d6af; }
+    @media (max-width: 760px) {
+      .intro { display: grid; grid-template-columns: 1fr auto; gap: 14px 8px; }
+      .course-actions { display: contents; }
+      .exam-link { grid-column: 1 / -1; padding: 13px 15px; gap: 10px; }
+      .exam-link svg { margin-left: auto; }
+    }
+    @media (max-width: 480px) {
+      .exam-link { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; }
+      .exam-link span { grid-column: 1; }
+      .exam-link svg { grid-column: 2; grid-row: 1 / 3; }
+    }
   </style>
 </head>
 <body>
@@ -152,7 +187,14 @@
   <main class="shell">
     <div class="intro">
       <h1>전체 차시</h1>
-      <p class="availability"><strong>16 / 16차시</strong> 공개</p>
+      <div class="course-actions">
+        <p class="availability"><strong>16 / 16차시</strong> 공개</p>
+        <a class="exam-link" href="./exam/">
+          <strong>바리스타 2급 필기 모의시험</strong>
+          <span>10회 · 500문항</span>
+          <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </a>
+      </div>
     </div>
     <ol class="lessons" aria-label="커피교육 차시 목록" role="list">
       <li>

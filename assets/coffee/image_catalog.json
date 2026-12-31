@@ -191,9 +191,20 @@
     "alt": "재스민",
     "path": "assets/coffee/sensory/flower.webp",
     "used": [
-      "09"
+      "09",
+      "exam"
     ],
-    "changes": "수업용 WebP 변환 및 크기 최적화"
+    "changes": "수업용 WebP 변환 및 크기 최적화",
+    "sha256": "312e0943ce6c4c3acf38481b761c8f2ef94fdc6e63f0792cc796367d5ed84a40",
+    "exam": {
+      "id": "flower",
+      "usage": "questions",
+      "questions": [
+        "R01-42",
+        "R03-15",
+        "R09-35"
+      ]
+    }
   },
   "St1": {
     "title": "Fraises_1_Luc_Viatour.jpg",
@@ -973,8 +984,19 @@
     "path": "assets/coffee/culture/l02-london.webp",
     "changes": "WebP 변환 · A Coffee House in the Time of Charles II (1674)",
     "used": [
-      "02"
-    ]
+      "02",
+      "exam"
+    ],
+    "sha256": "5821508007f46dd28a7bb6b520b5672ef4c2249ca3fb32356b8b50375b076b45",
+    "exam": {
+      "id": "l02london",
+      "usage": "questions",
+      "questions": [
+        "R01-41",
+        "R07-17",
+        "R09-09"
+      ]
+    }
   },
   "l02counter": {
     "title": "Two men at coffee shop counter (Unsplash).jpg",
@@ -1287,8 +1309,29 @@
     "used": [
       "04",
       "14",
-      "16"
-    ]
+      "16",
+      "exam"
+    ],
+    "sha256": "f140aae05b743c97eab2216f4f469367e7658f73615abcab2f2616de83d20adb",
+    "exam": {
+      "id": "tree4_f80",
+      "usage": "questions",
+      "questions": [
+        "R01-32",
+        "R01-44",
+        "R02-34",
+        "R03-46",
+        "R04-01",
+        "R04-31",
+        "R05-15",
+        "R06-40",
+        "R06-43",
+        "R06-48",
+        "R07-02",
+        "R07-10",
+        "R08-22"
+      ]
+    }
   },
   "tree4_a7": {
     "title": "Green_arabica_coffee_beans.jpg",
@@ -1395,8 +1438,24 @@
     "path": "assets/coffee/culture/menu-ch.webp",
     "changes": "수업용 WebP 변환",
     "used": [
-      "04"
-    ]
+      "04",
+      "exam"
+    ],
+    "sha256": "e509801702bdb941744def72a5b567f390329811d49e71099b6a9f529eb39867",
+    "exam": {
+      "id": "ch",
+      "usage": "questions",
+      "questions": [
+        "R01-36",
+        "R01-39",
+        "R01-44",
+        "R01-50",
+        "R02-31",
+        "R03-13",
+        "R05-18",
+        "R10-02"
+      ]
+    }
   },
   "tree4_nut": {
     "title": "Peanuts_(Arachis_hypogaea)_-_in_shell,_shell_cracked_open,_shelled,_peeled.jpg",
@@ -1756,8 +1815,20 @@
     "alt": "아메리카노",
     "path": "assets/coffee/culture/menu-am.webp",
     "used": [
-      "05"
-    ]
+      "05",
+      "exam"
+    ],
+    "sha256": "1e97a15fde8cfac606c9e986e778b9a71267ecdcafafdb7735c71577f5f587b9",
+    "exam": {
+      "id": "am",
+      "usage": "questions",
+      "questions": [
+        "R01-45",
+        "R02-36",
+        "R03-18",
+        "R09-41"
+      ]
+    }
   },
   "u5_ar4": {
     "title": "Kona_Coffee_fruits(3).jpg",
@@ -1816,8 +1887,28 @@
     "alt": "콜롬비아 농장의 커피나무",
     "path": "assets/coffee/beans/tree4_b35.webp",
     "used": [
-      "05"
-    ]
+      "05",
+      "exam"
+    ],
+    "sha256": "ca97ef04598d334b84aa889454871b611d2da9cd52115e1edb0b606eb8377065",
+    "exam": {
+      "id": "tree4_b35",
+      "usage": "questions",
+      "questions": [
+        "R02-18",
+        "R03-22",
+        "R03-27",
+        "R05-22",
+        "R07-04",
+        "R07-15",
+        "R08-01",
+        "R08-03",
+        "R08-17",
+        "R10-03",
+        "R10-08",
+        "R10-19"
+      ]
+    }
   },
   "u5_a7": {
     "title": "Green_arabica_coffee_beans.jpg",
@@ -1911,8 +2002,18 @@
     "path": "assets/coffee/beans/u5_packWindow-e5e427fd2ee2.png",
     "changes": "기존 수업 포장지의 글자를 크게 보여 주는 상세 화면",
     "used": [
-      "05"
-    ]
+      "05",
+      "exam"
+    ],
+    "sha256": "e5e427fd2ee262d002a4c8b026a9bdf25e3ae56e3cc4428b042eb91c1625d767",
+    "exam": {
+      "id": "u5_packWindow",
+      "usage": "questions",
+      "questions": [
+        "R04-40",
+        "R04-50"
+      ]
+    }
   },
   "u5_br": {
     "title": "Brazilian_coffee_beans.jpg",
@@ -1971,8 +2072,30 @@
     "alt": "진열된 여러 종류의 커피 봉투",
     "path": "assets/coffee/beans/tree4_pack39.webp",
     "used": [
-      "06"
-    ]
+      "06",
+      "exam"
+    ],
+    "sha256": "1c750040de4e6400ef803604d1dd5b66b910f094ce753d3c6051da1ad5763962",
+    "exam": {
+      "id": "tree4_pack39",
+      "usage": "questions",
+      "questions": [
+        "R01-09",
+        "R01-40",
+        "R02-01",
+        "R02-15",
+        "R03-17",
+        "R03-50",
+        "R05-07",
+        "R05-27",
+        "R06-08",
+        "R07-26",
+        "R08-24",
+        "R09-30",
+        "R09-33",
+        "R10-23"
+      ]
+    }
   },
   "u6_br": {
     "title": "Brazilian_coffee_beans.jpg",
@@ -2049,8 +2172,18 @@
     "path": "assets/coffee/beans/u6_b10-9ee6b4adeeb2.webp",
     "used": [
       "06",
-      "14"
-    ]
+      "14",
+      "exam"
+    ],
+    "sha256": "9ee6b4adeeb24ba685d8e677ebcda74c787c86db2818f975f62ace5fa5d2af75",
+    "exam": {
+      "id": "u6_b10",
+      "usage": "questions",
+      "questions": [
+        "R07-09",
+        "R08-12"
+      ]
+    }
   },
   "u6_ar4": {
     "title": "Kona_Coffee_fruits(3).jpg",
@@ -2159,8 +2292,33 @@
     "alt": "블랙커피",
     "path": "assets/coffee/culture/l02-cup.webp",
     "used": [
-      "06"
-    ]
+      "06",
+      "exam"
+    ],
+    "sha256": "b2a0dc153578638b88529a7bc24e65d28597eed36d45e613dbcd497fedd29db5",
+    "exam": {
+      "id": "l02cup",
+      "usage": "questions",
+      "questions": [
+        "R01-03",
+        "R01-16",
+        "R01-27",
+        "R01-46",
+        "R02-14",
+        "R03-43",
+        "R04-30",
+        "R05-13",
+        "R05-23",
+        "R06-31",
+        "R06-50",
+        "R07-27",
+        "R08-02",
+        "R08-28",
+        "R09-16",
+        "R10-20",
+        "R10-31"
+      ]
+    }
   },
   "atlas6find": {
     "title": "세 나라의 위치",
@@ -2343,12 +2501,38 @@
     "changes": "WebP 변환 · 화면에 맞게 크기 조절",
     "path": "assets/coffee/extraction/l11-M199.webp",
     "used": [
-      "11"
+      "11",
+      "exam"
     ],
     "size": [
       1343,
       2100
-    ]
+    ],
+    "sha256": "0d70b4da15e22f13e32b705d4632aaa05193a895c3989930ae1f87b120f0884e",
+    "exam": {
+      "id": "M199",
+      "usage": "questions",
+      "questions": [
+        "R01-03",
+        "R01-05",
+        "R01-10",
+        "R01-18",
+        "R01-21",
+        "R01-23",
+        "R01-45",
+        "R02-19",
+        "R03-39",
+        "R05-16",
+        "R05-24",
+        "R06-32",
+        "R06-35",
+        "R07-50",
+        "R09-41",
+        "R09-44",
+        "R10-40",
+        "R10-45"
+      ]
+    }
   },
   "l11_M15": {
     "source": "https://commons.wikimedia.org/wiki/File:Astoria_Calypso.jpg",
@@ -2380,12 +2564,22 @@
     "path": "assets/coffee/extraction/l11-machines58.webp",
     "used": [
       "11",
-      "15"
+      "15",
+      "exam"
     ],
     "size": [
       1234,
       1850
-    ]
+    ],
+    "sha256": "7329b18911148b08dd8c7e2507d3cb98cc6981a0db47257ae88b66ec1df7c9dc",
+    "exam": {
+      "id": "l11_machines58",
+      "usage": "questions",
+      "questions": [
+        "R01-07",
+        "R01-45"
+      ]
+    }
   },
   "l11_grinders19": {
     "title": "Coffee_grinder_positioned_in_a_cafe_with_freshly_roasted_beans_ready_for_brewing.jpg",
@@ -2400,12 +2594,25 @@
       "11",
       "14",
       "15",
-      "13"
+      "13",
+      "exam"
     ],
     "size": [
       1235,
       1850
-    ]
+    ],
+    "sha256": "3be3f0d6359e5748a954c1b3c1d38dc0d4be1f27607e4690f4cce29b076abdc4",
+    "exam": {
+      "id": "l11_grinders19",
+      "usage": "questions",
+      "questions": [
+        "R04-17",
+        "R05-33",
+        "R06-38",
+        "R08-38",
+        "R10-38"
+      ]
+    }
   },
   "l11_grain": {
     "title": "Does Coffee Have Terroir and How Should It Be Assessed? · Fig. 4, Foods 11 (2022) 1907",
@@ -2418,12 +2625,30 @@
     "path": "assets/coffee/grinding/l11-grain.webp",
     "used": [
       "11",
-      "15"
+      "15",
+      "exam"
     ],
     "size": [
       1850,
       1249
-    ]
+    ],
+    "sha256": "2f3a7b65c7592c57be50c1d0742a5b5ef6e7123b6f81f5f40986fef68a555bc9",
+    "exam": {
+      "id": "grain",
+      "usage": "questions",
+      "questions": [
+        "R01-05",
+        "R02-13",
+        "R03-08",
+        "R08-34",
+        "R08-42",
+        "R08-43",
+        "R08-49",
+        "R09-46",
+        "R09-48",
+        "R09-49"
+      ]
+    }
   },
   "l11_M87": {
     "source": "https://commons.wikimedia.org/wiki/File:Grouphead.jpg",
@@ -2522,12 +2747,23 @@
     "path": "assets/coffee/extraction/l11-E33.webp",
     "used": [
       "11",
-      "15"
+      "15",
+      "exam"
     ],
     "size": [
       2100,
       1400
-    ]
+    ],
+    "sha256": "e451825721564d0e1c74334fd319eb927182ffd5e03a2ae7947da5950b314c0d",
+    "exam": {
+      "id": "E33",
+      "usage": "questions",
+      "questions": [
+        "R01-44",
+        "R07-38",
+        "R08-37"
+      ]
+    }
   },
   "l14_cup": {
     "title": "Espresso_BW_1.jpg",
@@ -2828,8 +3064,18 @@
     "sha256": "ad2fc80ef724d83752bf52656a9c09e1c5b3316e6c33c01a2d62b389f1736f4c",
     "used": [
       "14",
-      "13"
-    ]
+      "13",
+      "exam"
+    ],
+    "exam": {
+      "id": "l14_N78",
+      "usage": "questions",
+      "questions": [
+        "R01-02",
+        "R02-49",
+        "R06-12"
+      ]
+    }
   },
   "l14_W0": {
     "source": "https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg",
@@ -2847,8 +3093,18 @@
     "used": [
       "14",
       "13",
-      "16"
-    ]
+      "16",
+      "exam"
+    ],
+    "exam": {
+      "id": "W0",
+      "usage": "questions",
+      "questions": [
+        "R04-11",
+        "R05-19",
+        "R05-31"
+      ]
+    }
   },
   "l14_grinders23": {
     "title": "Coffee_machine_grinding_beans_(Unsplash).jpg",
@@ -3004,8 +3260,20 @@
     "sha256": "2d2e4f239c56c9bd46baf87f3079393ca495844e3985a6499ee52c28542a64d4",
     "used": [
       "15",
-      "16"
-    ]
+      "16",
+      "exam"
+    ],
+    "exam": {
+      "id": "presses0",
+      "usage": "questions",
+      "questions": [
+        "R01-05",
+        "R01-47",
+        "R05-24",
+        "R07-39",
+        "R09-40"
+      ]
+    }
   },
   "l15_filters33": {
     "title": "Hario_V60_dripper_(30519007832).jpg",
@@ -3023,8 +3291,22 @@
     "sha256": "0695b4f7e5028d273f45739a4ba6179ed844c39e79d87fd1f61a3f8c3724f1cd",
     "used": [
       "15",
-      "16"
-    ]
+      "16",
+      "exam"
+    ],
+    "exam": {
+      "id": "filters33",
+      "usage": "questions",
+      "questions": [
+        "R01-40",
+        "R02-10",
+        "R03-16",
+        "R03-35",
+        "R04-37",
+        "R10-46",
+        "R10-49"
+      ]
+    }
   },
   "l15_Q": {
     "source": "https://commons.wikimedia.org/wiki/File:Nearly_texturized_milk.jpg",
@@ -3058,8 +3340,17 @@
     "sha256": "e7a4c07998db6de6ea8cd44277a12266b68d508b5eb28d60b4d6d174e883817b",
     "used": [
       "15",
-      "16"
-    ]
+      "16",
+      "exam"
+    ],
+    "exam": {
+      "id": "P",
+      "usage": "questions",
+      "questions": [
+        "R01-12",
+        "R01-46"
+      ]
+    }
   },
   "l15_H107": {
     "source": "https://commons.wikimedia.org/wiki/File:Pouring_Latte_Art.jpg",
@@ -3094,8 +3385,25 @@
     "used": [
       "15",
       "13",
-      "16"
-    ]
+      "16",
+      "exam"
+    ],
+    "exam": {
+      "id": "B4",
+      "usage": "questions",
+      "questions": [
+        "R01-02",
+        "R01-23",
+        "R01-25",
+        "R01-33",
+        "R01-47",
+        "R02-05",
+        "R02-29",
+        "R03-30",
+        "R05-42",
+        "R07-48"
+      ]
+    }
   },
   "l13_R": {
     "source": "https://commons.wikimedia.org/wiki/File:Classic_Cappuccino.jpg",
@@ -3108,12 +3416,22 @@
     "sha256": "ab720ea7930bd871259b90cae26fc9b76974e1f8629d6f2018d76ebd12d1627e",
     "used": [
       "13",
-      "16"
+      "16",
+      "exam"
     ],
     "size": [
       2048,
       1536
-    ]
+    ],
+    "exam": {
+      "id": "R",
+      "usage": "questions",
+      "questions": [
+        "R01-36",
+        "R02-39",
+        "R03-01"
+      ]
+    }
   },
   "l13_M21": {
     "source": "https://commons.wikimedia.org/wiki/File:Barista_prepares_coffee_at_a_busy_cafe_in_the_morning_with_customers_waiting_for_their_orders.jpg",
@@ -3177,12 +3495,22 @@
     "sha256": "5a13fb354c0a11a1c837d244ec5ade19c198935458aecfb6981cbba3a6ec6f9a",
     "used": [
       "13",
-      "16"
+      "16",
+      "exam"
     ],
     "size": [
       1280,
       960
-    ]
+    ],
+    "exam": {
+      "id": "l13_K20",
+      "usage": "questions",
+      "questions": [
+        "R01-33",
+        "R06-42",
+        "R07-19"
+      ]
+    }
   },
   "l13_B9": {
     "source": "https://commons.wikimedia.org/wiki/File:20140418_broom.jpg",
@@ -3212,12 +3540,18 @@
     "sha256": "241dd1875cff85c001f3f2107829915639c3a69e49c51b8465ff5aaacb6b214d",
     "used": [
       "13",
-      "16"
+      "16",
+      "exam"
     ],
     "size": [
       1920,
       1282
-    ]
+    ],
+    "exam": {
+      "id": "U68",
+      "usage": "cover",
+      "questions": []
+    }
   },
   "l13_E48": {
     "source": "https://commons.wikimedia.org/wiki/File:Just_before_pulling_an_espresso_shot.jpg",
@@ -3252,12 +3586,21 @@
     "path": "assets/coffee/equipment/l16-grinders42-8b18986786d0.webp",
     "sha256": "8b18986786d0bef7f2bbc6c24e6f4a14802ab79645215f83a4a8ea5b7dcf76f6",
     "used": [
-      "16"
+      "16",
+      "exam"
     ],
     "size": [
       1233,
       1850
-    ]
+    ],
+    "exam": {
+      "id": "grinders42",
+      "usage": "questions",
+      "questions": [
+        "R01-02",
+        "R01-25"
+      ]
+    }
   },
   "l16_M199": {
     "source": "https://commons.wikimedia.org/wiki/File:Pulling_an_espresso_shot_closeup.jpg",
@@ -3424,12 +3767,21 @@
     "path": "assets/coffee/equipment/l16-E30-add99428d033.webp",
     "sha256": "add99428d03354d1be4b8a1382919350e14db6ed6d8bf9bede43fc515fd4cce7",
     "used": [
-      "16"
+      "16",
+      "exam"
     ],
     "size": [
       2100,
       1575
-    ]
+    ],
+    "exam": {
+      "id": "E30",
+      "usage": "questions",
+      "questions": [
+        "R05-40",
+        "R07-44"
+      ]
+    }
   },
   "l16_B3": {
     "source": "https://commons.wikimedia.org/wiki/File:Steamed_milk.jpg",
@@ -3445,11 +3797,826 @@
     "path": "assets/coffee/equipment/l16-B3-d9617620b2ad.webp",
     "sha256": "d9617620b2ad0e350a83c6ce408e9747ad46ec6c1f27307fa954ef0f3bad70f6",
     "used": [
-      "16"
+      "16",
+      "exam"
     ],
     "size": [
       1920,
       1280
-    ]
+    ],
+    "exam": {
+      "id": "l16_B3",
+      "usage": "questions",
+      "questions": [
+        "R01-23",
+        "R06-22",
+        "R10-48"
+      ]
+    }
+  },
+  "exam_A125": {
+    "title": "우유로 잎 모양을 그린 한 잔",
+    "source": "https://commons.wikimedia.org/wiki/File:Latte_art_1_2018-11-11.jpg",
+    "alt": "우유로 잎 모양을 그린 한 잔",
+    "author": "FASTILY",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      960,
+      1280
+    ],
+    "path": "assets/coffee/extraction/exam-A125-21a990f8e23a.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "21a990f8e23a3e7dfe70c18173bfe27ef02ee97e5227dad1ef72406bb03bb90c",
+    "exam": {
+      "id": "A125",
+      "usage": "questions",
+      "questions": [
+        "R01-11",
+        "R03-01",
+        "R04-44",
+        "R05-36"
+      ]
+    }
+  },
+  "exam_E36": {
+    "title": "잔에 떠 있는 크레마",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_shot.jpg",
+    "alt": "잔에 떠 있는 크레마",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/extraction/exam-E36-f152f9f9859d.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "f152f9f9859d5a6b5b2c8b55c08d18faa5787addb544ebcf01aa1528ff81fa7e",
+    "exam": {
+      "id": "E36",
+      "usage": "questions",
+      "questions": [
+        "R01-07",
+        "R01-18",
+        "R01-21",
+        "R01-44",
+        "R01-45",
+        "R02-39",
+        "R03-49",
+        "R04-25",
+        "R06-29",
+        "R09-39",
+        "R10-42"
+      ]
+    }
+  },
+  "exam_E49": {
+    "title": "커피 가루를 담은 바스켓",
+    "source": "https://commons.wikimedia.org/wiki/File:Just_before_tamping_coffee.jpg",
+    "alt": "탬핑 전 커피 가루를 담은 포터필터",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/extraction/exam-E49-52b998a694fa.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "52b998a694fafc89d63df9772ead9a2923c53ffa1e389081cfd67ec9a84fd353",
+    "exam": {
+      "id": "E49",
+      "usage": "questions",
+      "questions": [
+        "R01-03",
+        "R01-11",
+        "R01-15",
+        "R01-18",
+        "R01-21",
+        "R02-30",
+        "R03-05",
+        "R04-20",
+        "R05-05",
+        "R05-12",
+        "R07-45",
+        "R08-45",
+        "R09-50"
+      ]
+    }
+  },
+  "exam_E62": {
+    "title": "포터필터와 바스켓",
+    "source": "https://commons.wikimedia.org/wiki/File:Portafilter_on_a_tamping_mat.jpg",
+    "alt": "포터필터와 바스켓",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/equipment/exam-E62-0c90e2c0a230.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "0c90e2c0a2308cd8e748b2f5809e6ad765b3b00accb7004e1c88bcb0db881c8d",
+    "exam": {
+      "id": "E62",
+      "usage": "questions",
+      "questions": [
+        "R01-21",
+        "R02-46",
+        "R06-02",
+        "R06-14",
+        "R08-40",
+        "R10-41"
+      ]
+    }
+  },
+  "exam_Es5": {
+    "title": "Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baratza_Encore_burr_coffee_grinder_and_coffee_beans.jpg",
+    "alt": "그라인더와 원두",
+    "author": "massage-techniques",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      960,
+      1280
+    ],
+    "path": "assets/coffee/equipment/exam-Es5-2744dab24136.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "2744dab24136ebf3c7b66128d685c3b4a8e174c9b65c4a9381fdbd7c7e50f72d",
+    "exam": {
+      "id": "Es5",
+      "usage": "questions",
+      "questions": [
+        "R01-05",
+        "R01-25",
+        "R01-47",
+        "R03-25",
+        "R03-47",
+        "R06-49",
+        "R07-49",
+        "R08-41",
+        "R10-26",
+        "R10-35"
+      ]
+    }
+  },
+  "exam_Su1": {
+    "title": "Würfelzucker_--_2018_--_3582.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3582.jpg",
+    "alt": "각설탕",
+    "author": "Dietmar Rabich / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      854
+    ],
+    "path": "assets/coffee/sensory/exam-Su1-afe840e6fd43.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "afe840e6fd43acd5d81e62438667e09d8af80782efb12352f325e953000c75c4",
+    "exam": {
+      "id": "Su1",
+      "usage": "questions",
+      "questions": [
+        "R01-12",
+        "R01-19",
+        "R01-36",
+        "R02-20",
+        "R04-48",
+        "R06-46",
+        "R10-24"
+      ]
+    }
+  },
+  "exam_a5": {
+    "title": "Open_coffee_cherry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Open_coffee_cherry.jpg",
+    "alt": "붉은 껍질을 벌려 꺼낸 씨",
+    "author": "Roger Burger",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/beans/exam-a5-440485ab10fe.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "440485ab10feff7a83fcb212c8194a7d37405fd1eda785b4ab5d63c6d094856f",
+    "exam": {
+      "id": "a5",
+      "usage": "questions",
+      "questions": [
+        "R01-24",
+        "R01-32",
+        "R01-44",
+        "R03-41",
+        "R04-24",
+        "R04-35",
+        "R04-46"
+      ]
+    }
+  },
+  "exam_d25": {
+    "title": "Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg",
+    "alt": "두 상태의 커피를 펼친 건조대",
+    "author": "Tarrazu at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coffee-cherries-green-coffee-tarrazu-costa-rica.jpg",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/beans/exam-d25-cfa4c35ce789.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "cfa4c35ce789963a4217c02158f64230a34651c805bba3d9483404db236dd733",
+    "exam": {
+      "id": "d25",
+      "usage": "questions",
+      "questions": [
+        "R01-01"
+      ]
+    }
+  },
+  "exam_d75": {
+    "title": "WAE_-_Coffee_cherries_drying_in_Wae_Rebo,_Flores,_Indonesia,_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:WAE_-_Coffee_cherries_drying_in_Wae_Rebo%2C_Flores%2C_Indonesia%2C_2019.jpg",
+    "alt": "통째로 말리는 커피 체리",
+    "author": "Josep M. Gracia",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      850
+    ],
+    "path": "assets/coffee/beans/exam-d75-8c7a0b03bf50.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "8c7a0b03bf50fb103a522465a11acae68bdda8ea39a9ea714614d430ac2144d5",
+    "exam": {
+      "id": "d75",
+      "usage": "questions",
+      "questions": [
+        "R01-01",
+        "R01-34",
+        "R01-50",
+        "R02-45",
+        "R03-03",
+        "R04-29",
+        "R06-13",
+        "R07-03",
+        "R07-20",
+        "R08-04",
+        "R08-14",
+        "R09-21"
+      ]
+    }
+  },
+  "exam_d9": {
+    "title": "Coffee_beans_drying_at_Fairview_Estate,_Kiambu,_KE.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_beans_drying_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg",
+    "alt": "과육을 벗긴 커피 건조대",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      854
+    ],
+    "path": "assets/coffee/beans/exam-d9-ddd2a7f9fc80.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "ddd2a7f9fc8069a379780f2561a2203cfef494b980708ca1fc68497aec6d3f80",
+    "exam": {
+      "id": "d9",
+      "usage": "questions",
+      "questions": [
+        "R01-01",
+        "R01-24",
+        "R01-50",
+        "R02-09",
+        "R04-29",
+        "R07-20",
+        "R08-07",
+        "R09-04",
+        "R09-21",
+        "R10-04"
+      ]
+    }
+  },
+  "exam_l11_M15": {
+    "title": "두 그룹이 있는 에스프레소 머신",
+    "source": "https://commons.wikimedia.org/wiki/File:Astoria_Calypso.jpg",
+    "alt": "두 그룹이 있는 에스프레소 머신",
+    "author": "Nicholas Gemini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/equipment/exam-l11-M15-49b698e468d8.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "49b698e468d809a522143573cd4efe286ec683a8d6daebfc7e3233fa4b45afa1",
+    "exam": {
+      "id": "l11_M15",
+      "usage": "questions",
+      "questions": [
+        "R01-07",
+        "R01-09",
+        "R01-21",
+        "R01-25",
+        "R01-47",
+        "R03-33",
+        "R04-45",
+        "R06-33",
+        "R07-37",
+        "R07-42",
+        "R09-38",
+        "R10-39"
+      ]
+    }
+  },
+  "exam_l14_d51": {
+    "title": "Drying_coffee_bean_texture_at_Fairview_Estate,_Kiambu,_KE.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Drying_coffee_bean_texture_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg",
+    "alt": "건조 중인 파치먼트 커피",
+    "author": "Daniel Case",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      721
+    ],
+    "path": "assets/coffee/beans/exam-l14-d51-7056059b0411.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "7056059b0411459c482214f6cc9acac2e87f072d38988d981e6354d618cca1ea",
+    "exam": {
+      "id": "l14_d51",
+      "usage": "questions",
+      "questions": [
+        "R01-01",
+        "R01-24",
+        "R01-32",
+        "R01-44",
+        "R01-50",
+        "R02-22",
+        "R04-47",
+        "R05-41",
+        "R05-46",
+        "R09-15",
+        "R10-01",
+        "R10-17"
+      ]
+    }
+  },
+  "exam_l14_r10": {
+    "title": "385_degrees_cinnamon_roast_coffee.png",
+    "source": "https://commons.wikimedia.org/wiki/File:385_degrees_cinnamon_roast_coffee.png",
+    "alt": "연갈색원두",
+    "author": "Dan Bollinger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      1280
+    ],
+    "path": "assets/coffee/roasting/exam-l14-r10-ef54ec919c75.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "ef54ec919c75834b11804f28d6736d55bc2d0ee5c489eb8c7de410f39f3c0a62",
+    "exam": {
+      "id": "l14_r10",
+      "usage": "questions",
+      "questions": [
+        "R01-16",
+        "R01-18",
+        "R01-31",
+        "R02-11",
+        "R02-42",
+        "R02-43",
+        "R02-48",
+        "R03-19",
+        "R03-34",
+        "R04-21",
+        "R05-03",
+        "R05-35",
+        "R07-36",
+        "R08-26",
+        "R08-32",
+        "R09-23",
+        "R09-31"
+      ]
+    }
+  },
+  "exam_l14_r17": {
+    "title": "460_degrees_french_roast_coffee.png",
+    "source": "https://commons.wikimedia.org/wiki/File:460_degrees_french_roast_coffee.png",
+    "alt": "짙게 볶은 원두",
+    "author": "Dan Bollinger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      1280
+    ],
+    "path": "assets/coffee/roasting/exam-l14-r17-e7a53eb95c0a.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "e7a53eb95c0a799525d868a581935f0c97f7987ce532cd8faaf42bf5f85dbc27",
+    "exam": {
+      "id": "l14_r17",
+      "usage": "questions",
+      "questions": [
+        "R01-16",
+        "R01-18",
+        "R01-31",
+        "R02-11",
+        "R02-21",
+        "R02-28",
+        "R02-42",
+        "R02-43",
+        "R02-48",
+        "R03-19",
+        "R03-34",
+        "R03-42",
+        "R04-21",
+        "R04-26",
+        "R05-03",
+        "R05-20",
+        "R05-30",
+        "R05-35",
+        "R06-26",
+        "R06-30",
+        "R07-23",
+        "R07-36",
+        "R08-25",
+        "R08-26",
+        "R08-27",
+        "R08-32",
+        "R08-36",
+        "R09-23",
+        "R09-24",
+        "R09-31",
+        "R09-32",
+        "R09-36",
+        "R10-32"
+      ]
+    }
+  },
+  "exam_l14_r21": {
+    "title": "A_Toper_coffee_roasting_machine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Toper_coffee_roasting_machine.jpg",
+    "alt": "드럼로스터",
+    "author": "Robert-brook",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      960,
+      1280
+    ],
+    "path": "assets/coffee/roasting/exam-l14-r21-8f61d3952934.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "8f61d3952934c4a7fb15cfbe5de994ab1760e8f05df6a254f228153771cb9b8a",
+    "exam": {
+      "id": "l14_r21",
+      "usage": "questions",
+      "questions": [
+        "R01-03",
+        "R01-22",
+        "R01-40",
+        "R02-33",
+        "R03-10",
+        "R03-12",
+        "R03-44",
+        "R04-33",
+        "R04-36",
+        "R05-04",
+        "R05-34",
+        "R05-44",
+        "R06-11",
+        "R07-24",
+        "R07-30",
+        "R08-30",
+        "R09-26",
+        "R10-27",
+        "R10-28",
+        "R10-30",
+        "R10-36"
+      ]
+    }
+  },
+  "exam_lemon": {
+    "title": "Lemon_-_whole_and_split.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg",
+    "alt": "레몬",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      854
+    ],
+    "path": "assets/coffee/sensory/exam-lemon-4788e5c6423f.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "4788e5c6423f106ed2eaed586ba46b0492efec00c7769f12eaca3157316f25a0",
+    "exam": {
+      "id": "lemon",
+      "usage": "questions",
+      "questions": [
+        "R01-27",
+        "R01-30",
+        "R01-42",
+        "R01-46",
+        "R05-17",
+        "R06-28",
+        "R10-25"
+      ]
+    }
+  },
+  "exam_r14": {
+    "title": "425_degrees_city_roast_coffee.png",
+    "source": "https://commons.wikimedia.org/wiki/File:425_degrees_city_roast_coffee.png",
+    "alt": "중간 정도로 볶은 원두",
+    "author": "Dan Bollinger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      1280
+    ],
+    "path": "assets/coffee/roasting/exam-r14-daaae3cea0d4.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "daaae3cea0d4ba47564acb77dbbe0bc773e58b1adeba852512f47b6c48fe48b6",
+    "exam": {
+      "id": "r14",
+      "usage": "questions",
+      "questions": [
+        "R01-03",
+        "R01-15",
+        "R01-31",
+        "R02-11",
+        "R02-24",
+        "R02-42",
+        "R02-43",
+        "R02-48",
+        "R03-19",
+        "R03-28",
+        "R03-34",
+        "R04-06",
+        "R04-12",
+        "R04-15",
+        "R04-18",
+        "R04-21",
+        "R05-03",
+        "R05-35",
+        "R05-38",
+        "R06-06",
+        "R06-20",
+        "R06-37",
+        "R07-28",
+        "R07-33",
+        "R07-35",
+        "R07-36",
+        "R08-26",
+        "R08-29",
+        "R08-32",
+        "R08-35",
+        "R09-27",
+        "R09-31",
+        "R09-34",
+        "R10-29",
+        "R10-33",
+        "R10-34"
+      ]
+    }
+  },
+  "exam_r20": {
+    "title": "75_degrees_green_coffee.png",
+    "source": "https://commons.wikimedia.org/wiki/File:75_degrees_green_coffee.png",
+    "alt": "생두",
+    "author": "Dan Bollinger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      1280
+    ],
+    "path": "assets/coffee/roasting/exam-r20-65b778f95a55.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "65b778f95a55fec1c2fac82e26232331d27676cbe22dadd09e8901d0ca9e98c2",
+    "exam": {
+      "id": "r20",
+      "usage": "questions",
+      "questions": [
+        "R01-03",
+        "R01-15",
+        "R01-22",
+        "R01-34",
+        "R01-50",
+        "R02-21",
+        "R02-27",
+        "R02-28",
+        "R02-35",
+        "R03-06",
+        "R03-09",
+        "R03-42",
+        "R03-48",
+        "R04-13",
+        "R04-23",
+        "R04-26",
+        "R04-32",
+        "R05-06",
+        "R05-20",
+        "R05-30",
+        "R06-03",
+        "R06-19",
+        "R06-24",
+        "R06-26",
+        "R06-30",
+        "R07-05",
+        "R07-12",
+        "R07-22",
+        "R07-23",
+        "R08-18",
+        "R08-20",
+        "R08-25",
+        "R08-27",
+        "R08-36",
+        "R09-19",
+        "R09-24",
+        "R09-32",
+        "R09-36",
+        "R10-18",
+        "R10-32"
+      ]
+    }
+  },
+  "exam_rust": {
+    "title": "Hemileia vastatrix - coffee leaf rust",
+    "source": "https://commons.wikimedia.org/wiki/File:Hemileia_vastatrix_-_coffee_leaf_rust.jpg",
+    "alt": "커피 잎녹병의 주황빛 반점",
+    "author": "Smartse",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/beans/exam-rust-e698edc1720e.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "e698edc1720e23f5b0f791f7b4e5d8f1746c4469d08f3bb7d1cf7d9f24daa9af",
+    "exam": {
+      "id": "rust",
+      "usage": "questions",
+      "questions": [
+        "R01-20",
+        "R02-12"
+      ]
+    }
+  },
+  "exam_tree4_a7": {
+    "title": "Green_arabica_coffee_beans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_arabica_coffee_beans.jpg",
+    "alt": "볶기 전 아라비카 생두",
+    "author": "Roger Burger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      960,
+      1280
+    ],
+    "path": "assets/coffee/beans/exam-tree4-a7-3090f299d1a4.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "3090f299d1a4f56a517e5debcf4feb087efb01741c08549f68e8dac80fd7e575",
+    "exam": {
+      "id": "tree4_a7",
+      "usage": "questions",
+      "questions": [
+        "R01-19"
+      ]
+    }
+  },
+  "exam_tree4_f74": {
+    "title": "Coffee_cherries_of_varying_ripeness,_on_a_tree_in_Colombia_(by_Brian_Smith).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_cherries_of_varying_ripeness%2C_on_a_tree_in_Colombia_%28by_Brian_Smith%29.jpg",
+    "alt": "한 가지에 달린 여러 색의 커피 열매",
+    "author": "Brian Smith / USFWS",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/beans/exam-tree4-f74-d9fa6182f1ba.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "d9fa6182f1ba3d84f8e17513057ebdfa4b3b55cf7cfac84e2815d62f58ca589d",
+    "exam": {
+      "id": "tree4_f74",
+      "usage": "questions",
+      "questions": [
+        "R01-34",
+        "R01-39",
+        "R02-25",
+        "R04-04",
+        "R05-32",
+        "R06-09",
+        "R06-36",
+        "R07-07",
+        "R08-10"
+      ]
+    }
+  },
+  "exam_tree4_rob1": {
+    "title": "Coffea_canephora_berries.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffea_canephora_berries.JPG",
+    "alt": "카네포라종 커피나무의 초록 열매",
+    "author": "Ksd5",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "긴 변 조절 · WebP 변환",
+    "size": [
+      1280,
+      960
+    ],
+    "path": "assets/coffee/beans/exam-tree4-rob1-fc294f6a56ef.webp",
+    "used": [
+      "exam"
+    ],
+    "sha256": "fc294f6a56ef46b950a228920a4cfb6050f9135b2d022a7670cca7e714d8d301",
+    "exam": {
+      "id": "tree4_rob1",
+      "usage": "questions",
+      "questions": [
+        "R01-38",
+        "R04-14",
+        "R06-27",
+        "R08-09",
+        "R09-03",
+        "R09-13"
+      ]
+    }
   }
 }
