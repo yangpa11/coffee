@@ -3742,8 +3742,6 @@
     "alt": "커핑 평가자의 손",
     "changes": "수업용 크기 조정 · WebP 변환 · 원본과 같은 조건",
     "pages": [
-      "L16-13",
-      "L16-28",
       "L16-31"
     ],
     "path": "assets/coffee/sensory/l16-Co5-a05196ccacd3.webp",
@@ -4618,5 +4616,65 @@
         "R09-13"
       ]
     }
+  },
+  "cupRow4": {
+    "title": "Kaffekoppning_-_Ystad_-_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaffekoppning_-_Ystad_-_2026.jpg",
+    "author": "Foto: Jonn Leffmann / Wikipedia",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "size": [
+      1900,
+      713
+    ],
+    "originalSize": [
+      1900,
+      713
+    ],
+    "alt": "원두 봉지 앞에 나란히 놓인 커핑 잔",
+    "changes": "WebP 형식 변환 · 원본 구도 및 해상도 유지",
+    "path": "assets/coffee/sensory/ystad-row.webp",
+    "sha256": "901d70d7810a5adae3e7026d97a1cd4ca825e53796490522c69355a07829e562",
+    "used": [
+      "09",
+      "15",
+      "16"
+    ],
+    "pages": [
+      "L09-15",
+      "L15-12",
+      "L16-20",
+      "L16-28"
+    ]
+  },
+  "cupSpoon4": {
+    "title": "Kaffekoppning_-_Ystad-2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaffekoppning_-_Ystad-2026.jpg",
+    "author": "Foto: Jonn Leffmann / Wikipedia",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "size": [
+      1900,
+      1170
+    ],
+    "originalSize": [
+      1900,
+      1170
+    ],
+    "alt": "커핑 잔에서 스푼으로 커피를 뜨는 손",
+    "changes": "WebP 형식 변환 · 원본 구도 및 해상도 유지",
+    "path": "assets/coffee/sensory/ystad-spoon.webp",
+    "sha256": "891404887fb0a57b9dc0c006caec468d286627d0aa0f497b4f7e284534c75f90",
+    "used": [
+      "09",
+      "15",
+      "16"
+    ],
+    "pages": [
+      "L09-17",
+      "L15-29",
+      "L16-13",
+      "L16-28"
+    ]
   }
 }
